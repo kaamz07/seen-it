@@ -1,14 +1,14 @@
 "use client";
 
-import { motion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { spring } from "@/lib/motion";
 import { Icon, Pressable, Thumb } from "../ui";
 import {
-  DescribeInput,
   EXAMPLES,
   exampleLabel,
   ImageError,
   LoopSlider,
+  PLACEHOLDERS,
   TextLoop,
   TONE_DOT,
   type CaptureControls,
@@ -85,27 +85,62 @@ export function VariantC({ c }: { c: CaptureControls }) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ ...spring.smooth, delay: 0.08 }}
-          className="rounded-[28px] bg-surface p-2 shadow-e1"
+          className="rounded-chip bg-surface p-1 shadow-e1 focus-within:ring-2 focus-within:ring-accent"
         >
-          <DescribeInput c={c} className="rounded-[20px] pl-4" buttonClassName="bg-accent text-on-accent" />
-          <div className="mt-1 grid grid-cols-2 gap-2">
-            <Pressable
-              onClick={c.openCamera}
-              disabled={c.busy}
-              className="flex h-14 items-center justify-center gap-2 rounded-[20px] bg-ink text-label text-bg"
-            >
-              <Icon name="camera" size={20} />
-              Take a photo
-            </Pressable>
+          <form onSubmit={c.submit} className="flex h-14 items-center gap-1 px-1">
+            <div className="relative ml-4 min-w-0 flex-1">
+              <input
+                value={c.text}
+                onChange={(e) => c.setText(e.target.value)}
+                aria-label="Describe what you saw"
+                enterKeyHint="search"
+                autoComplete="off"
+                maxLength={300}
+                className="w-full bg-transparent text-body text-ink outline-none"
+              />
+              {c.text ? null : (
+                <span className="pointer-events-none absolute inset-0 flex items-center text-body text-ink-3" aria-hidden>
+                  <TextLoop items={PLACEHOLDERS} interval={2800} />
+                </span>
+              )}
+            </div>
             <Pressable
               onClick={c.openUpload}
               disabled={c.busy}
-              className="flex h-14 items-center justify-center gap-2 rounded-[20px] bg-surface-2 text-label text-ink"
+              aria-label="Upload a photo or screenshot"
+              className="flex size-11 shrink-0 items-center justify-center rounded-full text-ink-2"
             >
-              <Icon name="image" size={20} />
-              {c.busy ? "Preparing" : "Upload"}
+              <Icon name="image" size={22} />
             </Pressable>
-          </div>
+            <Pressable
+              onClick={c.openCamera}
+              disabled={c.busy}
+              aria-label="Take a photo"
+              className="flex size-11 shrink-0 items-center justify-center rounded-full text-ink-2"
+            >
+              <Icon name="camera" size={22} />
+            </Pressable>
+            <AnimatePresence initial={false}>
+              {c.text.trim() ? (
+                <motion.span
+                  key="send"
+                  initial={{ width: 0, scale: 0.5, opacity: 0 }}
+                  animate={{ width: 44, scale: 1, opacity: 1 }}
+                  exit={{ width: 0, scale: 0.5, opacity: 0 }}
+                  transition={spring.snappy}
+                  className="shrink-0"
+                >
+                  <Pressable
+                    type="submit"
+                    aria-label="Search"
+                    className="flex size-11 items-center justify-center rounded-full bg-accent text-on-accent"
+                  >
+                    <Icon name="arrow-up" size={20} />
+                  </Pressable>
+                </motion.span>
+              ) : null}
+            </AnimatePresence>
+          </form>
         </motion.div>
         <div className="mt-3">
           <ImageError show={c.imageError} />
