@@ -10,6 +10,9 @@ import { dedupeCrossPosts, maxVisualScore, pickPinned, rankResults, toVideoMatch
 import { understandInput } from "./understand";
 import { buildVerdict, sponsoredIdSet } from "./verdict";
 
+/** Bumped when a saved result could hold something newer code would not return (v2: product page guard). */
+const RESULTS_CACHE = "results-v2";
+
 export const SEARCH_LIMIT = 24;
 export const DETAIL_LIMIT = 6;
 const MAX_IMAGE_BASE64_CHARS = 8_000_000;
@@ -60,7 +63,7 @@ export async function runSearch(req: SearchRequest, emit: Emit, opts: PipelineOp
   const step = (id: StepId, status: "start" | "done") => emit({ type: "step", step: id, status });
 
   if (!opts.noResultCache) {
-    const hit = cacheGet<SearchResult>("results", hash);
+    const hit = cacheGet<SearchResult>(RESULTS_CACHE, hash);
     if (hit) {
       const result: SearchResult = { ...hit, meta: { source: "cache", creditsConsumed: 0, tookMs: Date.now() - started } };
       emit({ type: "understanding", understanding: result.understanding });
@@ -159,7 +162,7 @@ export async function runSearch(req: SearchRequest, emit: Emit, opts: PipelineOp
     meta: { source: "live", creditsConsumed: credits, tookMs: Date.now() - started },
   };
   console.log(`[search] ${hash} credits=${credits} processTotal=${creditsRunningTotal()} tookMs=${result.meta.tookMs}`);
-  cacheSet("results", hash, resultCacheKey(req), result);
+  cacheSet(RESULTS_CACHE, hash, resultCacheKey(req), result);
   emit({ type: "done", result });
   return result;
 }
