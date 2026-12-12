@@ -45,6 +45,7 @@ export function Results({ state, onBack, onRetry, onRename }: Props) {
     scroller.current?.scrollTo({ top: 0 });
   };
   const [open, setOpen] = useState<VideoMatch | null>(null);
+  const [hidePaid, setHidePaid] = useState(false);
   const failedEarly = state.phase === "error" && !state.hasResults;
 
   return (
@@ -99,9 +100,15 @@ export function Results({ state, onBack, onRetry, onRename }: Props) {
           <AnimatePresence mode="wait" initial={false}>
             <motion.div key={tab} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={fade}>
               {tab === "videos" ? (
-                <Videos state={state} onOpen={setOpen} onBack={onBack} onRetry={onRetry} />
+                <Videos state={state} hidePaid={hidePaid} onOpen={setOpen} onBack={onBack} onRetry={onRetry} />
               ) : (
-                <VerdictView state={state} onRetry={onRetry} onSeeVideos={() => setTab("videos")} />
+                <VerdictView
+                  state={state}
+                  hidePaid={hidePaid}
+                  onHidePaid={setHidePaid}
+                  onRetry={onRetry}
+                  onSeeVideos={() => setTab("videos")}
+                />
               )}
             </motion.div>
           </AnimatePresence>
@@ -181,17 +188,26 @@ function QueryPill({ state, onRename }: { state: SearchState; onRename: (name: s
 
 function Videos({
   state,
+  hidePaid,
   onOpen,
   onBack,
   onRetry,
 }: {
   state: SearchState;
+  /** Set by the "Hide paid videos" switch on the verdict. */
+  hidePaid: boolean;
   onOpen: (v: VideoMatch) => void;
   onBack: () => void;
   onRetry: () => void;
 }) {
   const [filter, setFilter] = useState<Platform | "all">("all");
-  const { pinned, matches } = state;
+  const hasAny = state.pinned != null || state.matches.length > 0;
+  const pinned = hidePaid && state.pinned?.sponsored ? null : state.pinned;
+  const matches = useMemo(
+    () => (hidePaid ? state.matches.filter((m) => !m.sponsored) : state.matches),
+    [hidePaid, state.matches],
+  );
+  const hidden = (state.pinned ? 1 : 0) + state.matches.length - (pinned ? 1 : 0) - matches.length;
 
   const platforms = useMemo(() => {
     const counts = new Map<Platform, number>();
@@ -209,7 +225,7 @@ function Videos({
     );
   }
 
-  if (!pinned && matches.length === 0) {
+  if (!hasAny) {
     return (
       <StateCard
         icon="search"
@@ -232,6 +248,13 @@ function Videos({
             Try again
           </Pressable>
         </div>
+      ) : null}
+
+      {hidden > 0 ? (
+        <p className="rounded-control bg-surface px-4 py-3 text-label font-normal text-ink-2 shadow-e1" role="status">
+          {hidden} paid {hidden === 1 ? "video is" : "videos are"} hidden. Turn off &ldquo;Hide paid videos&rdquo; under Verdict to see{" "}
+          {hidden === 1 ? "it" : "them"}.
+        </p>
       ) : null}
 
       {pinned ? <PinnedCard video={pinned} onOpen={() => onOpen(pinned)} /> : null}

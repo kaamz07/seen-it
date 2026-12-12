@@ -5,7 +5,8 @@ import type { Llm } from "./llm";
 import type { OrianeContent } from "./oriane-types";
 import { buildSearchQuery } from "./query";
 import { dedupeCrossPosts, findMatchLine, isAbout, sampleFrames, pickPinned, rankResults, relevanceScore, toVideoMatch } from "./rank";
-import { guessBrandDomain, rankProductPages, toProductInfo } from "./product";
+import { guessBrandDomain, matchesThing, rankProductPages, toProductInfo } from "./product";
+import { CHIP_FIXTURES } from "../../../fixtures/chips";
 import { detectSponsored } from "./sponsored";
 import { finalizeUnderstanding } from "./understand";
 import { embedUrl, postUrl, urlAtTimestamp } from "./urls";
@@ -190,6 +191,28 @@ test("product: only the brand's own domain is official, price needs an amount an
   const noCurrency = toProductInfo(own, { price: 35, currency: null });
   assert.deepEqual([noCurrency.price, noCurrency.currency, noCurrency.name], [null, null, "The Quencher"]);
   assert.equal(toProductInfo(own, null).url, "https://www.stanley1913.com/products/quencher");
+});
+
+test("product: a page must match the brand and the category, or nothing is shown", () => {
+  const prime = { name: "Prime energy drink", brand: "Prime", category: "energy drink" };
+  const video = { url: "https://www.primevideo.com/detail/The-Boys/0KRGHGZCHKS920ZQGY5LBRF7MA", site: "primevideo.com", title: "Prime Video: The Boys - Season 1" };
+  assert.equal(matchesThing(prime, video, null), false);
+  assert.equal(matchesThing(prime, video, { name: "The Boys" }), false);
+  const drink = { url: "https://drinkprime.com/products/blue-raspberry", site: "drinkprime.com", title: "Blue Raspberry" };
+  assert.equal(matchesThing(prime, drink, null), false, "unsure: nothing says what it is");
+  assert.equal(matchesThing(prime, drink, { name: "PRIME Energy Blue Raspberry" }), true);
+  const dyson = { name: "Dyson Airwrap", brand: "Dyson", category: "hair styling tool" };
+  assert.equal(matchesThing(dyson, { url: "https://www.dyson.com/vacuum-cleaners/cordless/v15", site: "dyson.com", title: "Dyson V15 Detect" }, null), false);
+  assert.equal(matchesThing(dyson, { url: "https://www.dyson.com/hair-care/hair-stylers/airwrap", site: "dyson.com", title: null }, null), true);
+  assert.equal(matchesThing(dyson, { url: "https://www.amazon.com/dp/B0", site: "amazon.com", title: "Hair styling tool, 6-in-1" }, null), false, "category without the brand");
+  assert.equal(matchesThing({ ...dyson, brand: null }, { url: "https://www.dyson.com/airwrap", site: "dyson.com", title: "Dyson Airwrap" }, null), false);
+});
+
+test("product: every product card saved with the example chips passes the guard", () => {
+  for (const [id, r] of Object.entries(CHIP_FIXTURES)) {
+    if (!r.product) continue;
+    assert.equal(matchesThing(r.understanding, { ...r.product, title: null }, { name: r.product.name }), true, id);
+  }
 });
 
 test("match line comes from the real transcript chunk", () => {

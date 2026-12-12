@@ -1,6 +1,6 @@
 "use client";
 
-import { animate, motion, useInView, useReducedMotion } from "motion/react";
+import { AnimatePresence, animate, motion, useInView, useReducedMotion } from "motion/react";
 import { useEffect, useRef, type ReactNode } from "react";
 import type { Claim, Meter, ProductInfo, SplitSide, Tone, Verdict } from "@/lib/contract";
 import { formatCount, formatPrice, formatTime, PLATFORM_LABEL } from "@/lib/client/format";
@@ -22,10 +22,14 @@ function toneOf(score: number): Tone {
 
 export function VerdictView({
   state,
+  hidePaid,
+  onHidePaid,
   onRetry,
   onSeeVideos,
 }: {
   state: SearchState;
+  hidePaid: boolean;
+  onHidePaid: (hide: boolean) => void;
   onRetry: () => void;
   onSeeVideos: () => void;
 }) {
@@ -66,7 +70,15 @@ export function VerdictView({
   if (verdict.status === "insufficient") {
     return <Insufficient verdict={verdict} found={found} product={state.product} onSeeVideos={onSeeVideos} />;
   }
-  return <VerdictOk verdict={verdict} product={state.product} />;
+  return (
+    <VerdictOk
+      verdict={verdict}
+      product={state.product}
+      name={state.understanding?.name ?? null}
+      hidePaid={hidePaid}
+      onHidePaid={onHidePaid}
+    />
+  );
 }
 
 function Card({ children, className = "", index = 0 }: { children: ReactNode; className?: string; index?: number }) {
@@ -181,11 +193,146 @@ function Insufficient({
   );
 }
 
-function VerdictOk({ verdict, product }: { verdict: Extract<Verdict, { status: "ok" }>; product: ProductInfo | null }) {
+/** A side needs this many videos, and a measured score, before a number is shown for it. */
+const MIN_SIDE_VIDEOS = 3;
+const sideScore = (side: SplitSide) => (side.videos >= MIN_SIDE_VIDEOS ? side.creatorsScore : null);
+
+/** Rolls from the last number shown to the new one. */
+function RollingNumber({ value }: { value: number }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const shown = useRef(value);
+  const reduced = useReducedMotion();
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || reduced || shown.current === value) {
+      shown.current = value;
+      return;
+    }
+    const controls = animate(shown.current, value, {
+      ...spring.gentle,
+      onUpdate: (v) => {
+        shown.current = v;
+        el.textContent = String(Math.round(v));
+      },
+      onComplete: () => {
+        shown.current = value;
+        el.textContent = String(value);
+      },
+    });
+    return () => controls.stop();
+  }, [value, reduced]);
+  return <span ref={ref}>{value}</span>;
+}
+
+function GapSide({ label, side, dot, muted = false }: { label: string; side: SplitSide; dot: string; muted?: boolean }) {
+  const score = sideScore(side);
+  return (
+    <div className={muted ? "opacity-40" : ""}>
+      <p className="flex items-center gap-2 text-caption text-ink-2">
+        <span className={`size-2 shrink-0 rounded-full ${dot}`} />
+        {label}
+      </p>
+      {score != null ? (
+        <p className="tabular mt-1 font-mono text-display text-ink">{score}</p>
+      ) : (
+        <p className="mt-2 text-label font-normal text-ink-2">Too few videos to score</p>
+      )}
+      <p className="mt-1 text-caption font-normal text-ink-3">
+        {side.videos} {side.videos === 1 ? "video" : "videos"}
+      </p>
+    </div>
+  );
+}
+
+/** Opens the verdict: what paid creators say against everyone else, and a switch to leave the paid ones out. */
+function PaidGap({
+  verdict,
+  name,
+  hidePaid,
+  onHidePaid,
+}: {
+  verdict: Extract<Verdict, { status: "ok" }>;
+  name: string | null;
+  hidePaid: boolean;
+  onHidePaid: (hide: boolean) => void;
+}) {
+  const { organic, sponsored } = verdict.split;
+  const score = hidePaid ? sideScore(organic) : verdict.creators.score;
+  const tone = score != null ? TONE[toneOf(score)] : null;
+  return (
+    <Card>
+      {name ? <h2 className="text-heading text-ink">{name}</h2> : null}
+      <div className="mt-4 grid grid-cols-2 gap-4">
+        <GapSide label="Paid creators" side={sponsored} dot="bg-sponsored" muted={hidePaid} />
+        <GapSide label="Everyone else" side={organic} dot="bg-accent" />
+      </div>
+
+      <div className="mt-5 border-t border-line pt-4">
+        <div className="flex items-baseline justify-between gap-3">
+          <p className="text-label text-ink">{hidePaid ? "Score without paid videos" : "Score with all videos"}</p>
+          <p className="tabular font-mono text-heading text-ink" aria-live="polite">
+            {score != null ? <RollingNumber value={score} /> : <span className="text-ink-3">&ndash;</span>}
+            {score != null ? <span className="text-caption text-ink-3"> / 100</span> : null}
+          </p>
+        </div>
+        <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-surface-2">
+          {score != null && tone ? (
+            <motion.div
+              className={`h-full w-full origin-left rounded-full ${tone.dot}`}
+              initial={{ scaleX: 0 }}
+              animate={{ scaleX: score / 100 }}
+              transition={spring.gentle}
+            />
+          ) : null}
+        </div>
+        <AnimatePresence initial={false}>
+          {score == null ? (
+            <motion.p
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              className="mt-2 text-caption font-normal text-ink-2"
+            >
+              {hidePaid ? "Too few unpaid videos to score." : "No signal in these videos."}
+            </motion.p>
+          ) : null}
+        </AnimatePresence>
+      </div>
+
+      <button
+        type="button"
+        role="switch"
+        aria-checked={hidePaid}
+        onClick={() => onHidePaid(!hidePaid)}
+        className="mt-4 flex min-h-12 w-full items-center justify-between gap-3 rounded-control bg-bg px-4 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+      >
+        <span className="text-label text-ink">Hide paid videos</span>
+        <span className={`flex h-7 w-12 shrink-0 items-center rounded-full p-0.5 transition-colors ${hidePaid ? "justify-end bg-ink" : "justify-start bg-line"}`}>
+          <motion.span layout transition={spring.snappy} className="size-6 rounded-full bg-surface shadow-e1" />
+        </span>
+      </button>
+    </Card>
+  );
+}
+
+function VerdictOk({
+  verdict,
+  product,
+  name,
+  hidePaid,
+  onHidePaid,
+}: {
+  verdict: Extract<Verdict, { status: "ok" }>;
+  product: ProductInfo | null;
+  name: string | null;
+  hidePaid: boolean;
+  onHidePaid: (hide: boolean) => void;
+}) {
   const tone = TONE[verdict.tone];
   return (
     <div className="flex flex-col gap-4">
-      <Card>
+      <PaidGap verdict={verdict} name={name} hidePaid={hidePaid} onHidePaid={onHidePaid} />
+      <Card index={1}>
         <p className={`flex items-center gap-2 text-label ${tone.text}`}>
           <span className={`size-2 rounded-full ${tone.dot}`} />
           {tone.label}
@@ -208,10 +355,14 @@ function VerdictOk({ verdict, product }: { verdict: Extract<Verdict, { status: "
 
       <Card index={2} className="!p-0">
         <h3 className="px-5 pt-5 text-heading text-ink">Organic vs sponsored</h3>
-        <SplitBar organic={verdict.split.organic.videos} sponsored={verdict.split.sponsored.videos} />
+        <SplitBar organic={verdict.split.organic.videos} sponsored={hidePaid ? 0 : verdict.split.sponsored.videos} />
         <SplitRow label="Organic" side={verdict.split.organic} dot="bg-accent" />
-        <div className="mx-5 h-px bg-line" />
-        <SplitRow label="Sponsored" side={verdict.split.sponsored} dot="bg-sponsored" />
+        {hidePaid ? null : (
+          <>
+            <div className="mx-5 h-px bg-line" />
+            <SplitRow label="Sponsored" side={verdict.split.sponsored} dot="bg-sponsored" />
+          </>
+        )}
       </Card>
 
       <ClaimList title="What people liked" kind="pro" claims={verdict.pros} index={3} />
