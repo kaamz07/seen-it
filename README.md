@@ -8,7 +8,7 @@ Point the camera at a thing, upload a screenshot, or type what you remember. See
 
 ## Flows
 
-1. **Capture**: camera (`getUserMedia`, with a file-input fallback), photo upload, or text. Six example chips load instantly from committed fixtures.
+1. **Capture**: camera (`getUserMedia`, with a file-input fallback), photo upload, or text. Ten example chips load instantly from committed fixtures.
 2. **Results**: a pinned "Is this the one you saw?" card with frame strip and the matching line, then a grid of other matches labelled Seen or Mentioned, with a platform filter.
 3. **Verdict**: one verdict line, "Creators say" and "Comments say" meters, organic vs sponsored split, three pros and three cons. Every claim carries a real quote that opens its source video. With fewer than five videos about the thing, it says there is not enough data instead.
 
@@ -46,7 +46,7 @@ ORIANE_API_KEY=... ANTHROPIC_API_KEY=... npm run dev
 ```
 
 - `npm test` runs the pure-logic tests (ranking, sponsored detection, quote verification, scoring).
-- `npm run fixtures` re-runs the real pipeline for the six chips and rewrites `fixtures/chips/`. Responses are cached in `fixtures/cache/`, so an unchanged re-run costs no credits.
+- `npm run fixtures` re-runs the real pipeline for the example chips and rewrites `fixtures/chips/`. Responses are cached in `fixtures/cache/`, so an unchanged re-run costs no credits.
 - `NEXT_PUBLIC_USE_MOCK=1` runs the interface on sample data without keys.
 
 ## Known limits

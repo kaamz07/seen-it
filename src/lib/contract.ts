@@ -3,7 +3,7 @@
  * The UI imports only from this file; server code produces exactly these shapes.
  *
  * Routes
- *   GET  /api/chips        -> ChipsResponse           (the six example chips)
+ *   GET  /api/chips        -> ChipsResponse           (the example chips)
  *   GET  /api/chips/:id    -> SearchResult            (served from committed fixtures, < 1s)
  *   POST /api/search       -> NDJSON stream of SearchEvent, one JSON object per line
  *                             body: SearchRequest
@@ -194,6 +194,10 @@ export const CHIPS: Chip[] = [
   { id: "dubai-chocolate", label: "Dubai chocolate bar", kind: "thing", query: "Dubai chocolate bar" },
   { id: "labubu", label: "Labubu", kind: "thing", query: "Labubu" },
   { id: "owala-bottle", label: "Owala bottle", kind: "thing", query: "Owala bottle" },
+  { id: "ninja-creami", label: "Ninja Creami", kind: "thing", query: "The Ninja Creami ice cream maker" },
+  { id: "meta-rayban", label: "Meta Ray-Ban glasses", kind: "thing", query: "Meta Ray-Ban glasses that record video" },
+  { id: "red-light-mask", label: "Red light face mask", kind: "thing", query: "That viral red light face mask everyone is wearing" },
+  { id: "sol-de-janeiro", label: "Sol de Janeiro mist", kind: "thing", query: "The pink Sol de Janeiro body mist" },
   {
     id: "describe-it",
     label: "That video where…",
