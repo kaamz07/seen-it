@@ -99,11 +99,6 @@ export function matchesThing(
   return wanted.some((w) => found.has(w));
 }
 
-/** A product card saved before the guard existed is checked again before it is shown. */
-export function recheckProduct(u: Understanding, product: ProductInfo | null | undefined): ProductInfo | null {
-  return product && matchesThing(u, { ...product, title: null }, { name: product.name }) ? product : null;
-}
-
 function toNumber(v: number | string | null | undefined): number | null {
   if (v == null || v === "") return null;
   const n = typeof v === "number" ? v : Number(String(v).replace(/[^0-9.]/g, ""));

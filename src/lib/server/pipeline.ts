@@ -1,6 +1,6 @@
 import "server-only";
 import type { SearchEvent, SearchRequest, SearchResult, StepId, Understanding, VideoMatch } from "@/lib/contract";
-import { findProduct, recheckProduct } from "./product";
+import { findProduct } from "./product";
 import { cacheGet, cacheSet, requestHash } from "./cache";
 import { anthropicLlm, type Llm } from "./llm";
 import { createAsset, creditsRunningTotal, OrianeError, searchContents } from "./oriane";
@@ -62,11 +62,7 @@ export async function runSearch(req: SearchRequest, emit: Emit, opts: PipelineOp
   if (!opts.noResultCache) {
     const hit = cacheGet<SearchResult>("results", hash);
     if (hit) {
-      const result: SearchResult = {
-        ...hit,
-        product: recheckProduct(hit.understanding, hit.product),
-        meta: { source: "cache", creditsConsumed: 0, tookMs: Date.now() - started },
-      };
+      const result: SearchResult = { ...hit, meta: { source: "cache", creditsConsumed: 0, tookMs: Date.now() - started } };
       emit({ type: "understanding", understanding: result.understanding });
       emit({ type: "results", pinned: result.pinned, matches: result.matches });
       emit({ type: "product", product: result.product ?? null });
