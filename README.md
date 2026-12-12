@@ -42,7 +42,7 @@ Verified API notes are in `docs/oriane-notes.md`.
 
 ```
 npm install
-ORIANE_API_KEY=... ANTHROPIC_API_KEY=... npm run dev
+ORIANE_API_KEY=... ANTHROPIC_API_KEY=... CONTEXT_DEV_API_KEY=... npm run dev
 ```
 
 - `npm test` runs the pure-logic tests (ranking, sponsored detection, quote verification, scoring).

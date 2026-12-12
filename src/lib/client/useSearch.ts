@@ -2,6 +2,7 @@
 
 import { useCallback, useReducer, useRef } from "react";
 import type {
+  ProductInfo,
   SearchEvent,
   SearchRequest,
   SearchResult,
@@ -35,6 +36,7 @@ export interface SearchState {
   pinned: VideoMatch | null;
   matches: VideoMatch[];
   verdict: Verdict | null;
+  product: ProductInfo | null;
   error: { kind: ErrorKind; message: string | null } | null;
 }
 
@@ -50,6 +52,7 @@ export const initialState: SearchState = {
   pinned: null,
   matches: [],
   verdict: null,
+  product: null,
   error: null,
 };
 
@@ -69,6 +72,7 @@ function fromResult(state: SearchState, r: SearchResult): SearchState {
     pinned: r.pinned,
     matches: r.matches,
     verdict: r.verdict,
+    product: r.product ?? null,
     error: null,
   };
 }
@@ -92,6 +96,8 @@ function reducer(state: SearchState, action: Action): SearchState {
           return { ...state, understanding: e.understanding };
         case "results":
           return { ...state, hasResults: true, pinned: e.pinned, matches: e.matches };
+        case "product":
+          return { ...state, product: e.product };
         case "verdict":
           return { ...state, verdict: e.verdict };
         case "done":

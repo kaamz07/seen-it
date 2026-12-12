@@ -1019,9 +1019,19 @@
    "views": 15257421
   }
  },
+ "product": {
+  "url": "https://www.ninjakitchen.com/products/ninja-creami-7-in-1-ice-cream-maker-zidNC301?ScCid=99290e22-124e-470d-aaee-2d08aceb7758",
+  "site": "ninjakitchen.com",
+  "official": true,
+  "name": "Ninja CREAMi® 7-in-1 Ice Cream Maker in Cloud Silver",
+  "price": 199.99,
+  "currency": "USD",
+  "regularPrice": null,
+  "availability": "in_stock"
+ },
  "meta": {
   "source": "fixture",
   "creditsConsumed": 0,
-  "tookMs": 24
+  "tookMs": 31303
  }
 }

@@ -820,9 +820,19 @@
    "views": 2341885
   }
  },
+ "product": {
+  "url": "https://www.stanley1913.com/products/adventure-quencher-travel-tumbler-40-oz",
+  "site": "stanley1913.com",
+  "official": true,
+  "name": "The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ",
+  "price": 50,
+  "currency": "USD",
+  "regularPrice": null,
+  "availability": "in_stock"
+ },
  "meta": {
   "source": "fixture",
-  "creditsConsumed": 866,
-  "tookMs": 21263
+  "creditsConsumed": 0,
+  "tookMs": 48
  }
 }

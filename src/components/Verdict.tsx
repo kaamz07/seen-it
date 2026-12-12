@@ -2,8 +2,8 @@
 
 import { animate, motion, useInView, useReducedMotion } from "motion/react";
 import { useEffect, useRef, type ReactNode } from "react";
-import type { Claim, Meter, SplitSide, Tone, Verdict } from "@/lib/contract";
-import { formatCount, formatTime, PLATFORM_LABEL } from "@/lib/client/format";
+import type { Claim, Meter, ProductInfo, SplitSide, Tone, Verdict } from "@/lib/contract";
+import { formatCount, formatPrice, formatTime, PLATFORM_LABEL } from "@/lib/client/format";
 import type { SearchState } from "@/lib/client/useSearch";
 import { spring, STAGGER_SECONDS } from "@/lib/motion";
 import { errorCopy } from "./Results";
@@ -51,7 +51,7 @@ export function VerdictView({
   }
   const found = state.matches.length + (state.pinned ? 1 : 0);
   if (verdict.status === "not_applicable" && found === 0) {
-    return <Insufficient verdict={{ status: "insufficient", totals: { videos: 0, views: 0 } }} found={0} onSeeVideos={onSeeVideos} />;
+    return <Insufficient verdict={{ status: "insufficient", totals: { videos: 0, views: 0 } }} found={0} product={null} onSeeVideos={onSeeVideos} />;
   }
   if (verdict.status === "not_applicable") {
     return (
@@ -63,8 +63,10 @@ export function VerdictView({
       />
     );
   }
-  if (verdict.status === "insufficient") return <Insufficient verdict={verdict} found={found} onSeeVideos={onSeeVideos} />;
-  return <VerdictOk verdict={verdict} />;
+  if (verdict.status === "insufficient") {
+    return <Insufficient verdict={verdict} found={found} product={state.product} onSeeVideos={onSeeVideos} />;
+  }
+  return <VerdictOk verdict={verdict} product={state.product} />;
 }
 
 function Card({ children, className = "", index = 0 }: { children: ReactNode; className?: string; index?: number }) {
@@ -80,12 +82,63 @@ function Card({ children, className = "", index = 0 }: { children: ReactNode; cl
   );
 }
 
+const AVAILABILITY: Record<string, string> = {
+  in_stock: "In stock",
+  out_of_stock: "Out of stock",
+  limited_availability: "Limited stock",
+  preorder: "Pre-order",
+  backorder: "Back-order",
+  discontinued: "Discontinued",
+};
+
+/** Link to the product page, with the price when the page states one. */
+function ProductCard({ product, index }: { product: ProductInfo; index: number }) {
+  const stock = product.availability ? AVAILABILITY[product.availability] : null;
+  return (
+    <motion.a
+      href={product.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      initial={{ opacity: 0, y: 12 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ ...spring.smooth, delay: index * STAGGER_SECONDS }}
+      className="flex items-center gap-4 rounded-card bg-surface p-5 shadow-e1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+    >
+      <div className="min-w-0 flex-1">
+        <p className="text-caption text-ink-3">{product.official ? "Official page" : "Product page"}</p>
+        {product.price != null && product.currency ? (
+          <p className="tabular mt-1 flex items-baseline gap-2 font-mono text-heading text-ink">
+            {formatPrice(product.price, product.currency)}
+            {product.regularPrice != null ? (
+              <s className="text-label font-normal text-ink-3">{formatPrice(product.regularPrice, product.currency)}</s>
+            ) : null}
+          </p>
+        ) : (
+          <p className="mt-1 truncate text-label text-ink">{product.name ?? product.site}</p>
+        )}
+        {product.price != null && product.name ? (
+          <p className="mt-1 truncate text-label font-normal text-ink">{product.name}</p>
+        ) : null}
+        <p className="mt-1 truncate text-caption font-normal text-ink-2">
+          {product.site}
+          {stock ? ` · ${stock}` : ""}
+        </p>
+      </div>
+      <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-bg text-ink">
+        <Icon name="external" size={18} />
+      </span>
+    </motion.a>
+  );
+}
+
 function Insufficient({
   verdict,
   found,
+  product,
   onSeeVideos,
 }: {
   verdict: Extract<Verdict, { status: "insufficient" }>;
+  product: ProductInfo | null;
   /** Videos shown under Videos, whether or not they count toward a verdict. */
   found: number;
   onSeeVideos: () => void;
@@ -110,6 +163,7 @@ function Insufficient({
         </p>
         <Totals videos={verdict.totals.videos} views={verdict.totals.views} />
       </Card>
+      {product ? <ProductCard product={product} index={1} /> : null}
       <div className="flex flex-col gap-4 opacity-50" aria-hidden>
         <Card index={1}>
           <MeterRow label="Creators say" meter={null} />
@@ -127,7 +181,7 @@ function Insufficient({
   );
 }
 
-function VerdictOk({ verdict }: { verdict: Extract<Verdict, { status: "ok" }> }) {
+function VerdictOk({ verdict, product }: { verdict: Extract<Verdict, { status: "ok" }>; product: ProductInfo | null }) {
   const tone = TONE[verdict.tone];
   return (
     <div className="flex flex-col gap-4">
@@ -142,6 +196,8 @@ function VerdictOk({ verdict }: { verdict: Extract<Verdict, { status: "ok" }> })
           Written by AI using only the transcripts and comments of these videos.
         </p>
       </Card>
+
+      {product ? <ProductCard product={product} index={1} /> : null}
 
       <Card index={1}>
         <MeterRow label="Creators say" meter={verdict.creators} />

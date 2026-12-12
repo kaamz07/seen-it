@@ -1,5 +1,6 @@
 import "server-only";
 import type { SearchEvent, SearchRequest, SearchResult, StepId, Understanding, VideoMatch } from "@/lib/contract";
+import { findProduct } from "./product";
 import { cacheGet, cacheSet, requestHash } from "./cache";
 import { anthropicLlm, type Llm } from "./llm";
 import { createAsset, creditsRunningTotal, OrianeError, searchContents } from "./oriane";
@@ -64,6 +65,7 @@ export async function runSearch(req: SearchRequest, emit: Emit, opts: PipelineOp
       const result: SearchResult = { ...hit, meta: { source: "cache", creditsConsumed: 0, tookMs: Date.now() - started } };
       emit({ type: "understanding", understanding: result.understanding });
       emit({ type: "results", pinned: result.pinned, matches: result.matches });
+      emit({ type: "product", product: result.product ?? null });
       emit({ type: "verdict", verdict: result.verdict });
       emit({ type: "done", result });
       return result;
@@ -77,6 +79,9 @@ export async function runSearch(req: SearchRequest, emit: Emit, opts: PipelineOp
   const understanding: Understanding = await understandInput(req, llm);
   emit({ type: "understanding", understanding });
   step("understand", "done");
+
+  // Runs beside the video search, so it adds no waiting time. Never rejects.
+  const productLookup = findProduct(understanding);
 
   step("asset", "start");
   const asset = await createAsset(
@@ -141,6 +146,8 @@ export async function runSearch(req: SearchRequest, emit: Emit, opts: PipelineOp
   });
   emit({ type: "verdict", verdict });
   step("verdict", "done");
+  const product = await productLookup;
+  emit({ type: "product", product });
 
   const result: SearchResult = {
     id: hash,
@@ -148,6 +155,7 @@ export async function runSearch(req: SearchRequest, emit: Emit, opts: PipelineOp
     pinned,
     matches,
     verdict,
+    product,
     meta: { source: "live", creditsConsumed: credits, tookMs: Date.now() - started },
   };
   console.log(`[search] ${hash} credits=${credits} processTotal=${creditsRunningTotal()} tookMs=${result.meta.tookMs}`);
