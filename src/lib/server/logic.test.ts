@@ -5,7 +5,7 @@ import type { Llm } from "./llm";
 import type { OrianeContent } from "./oriane-types";
 import { buildSearchQuery } from "./query";
 import { dedupeCrossPosts, findMatchLine, isAbout, sampleFrames, pickPinned, rankResults, relevanceScore, toVideoMatch } from "./rank";
-import { guessBrandDomain, matchesThing, rankProductPages, toProductInfo } from "./product";
+import { guessBrandDomain, matchesThing, rankProductPages, recheckProduct, toProductInfo } from "./product";
 import { CHIP_FIXTURES } from "../../../fixtures/chips";
 import { detectSponsored } from "./sponsored";
 import { finalizeUnderstanding } from "./understand";
@@ -211,8 +211,12 @@ test("product: a page must match the brand and the category, or nothing is shown
 test("product: every product card saved with the example chips passes the guard", () => {
   for (const [id, r] of Object.entries(CHIP_FIXTURES)) {
     if (!r.product) continue;
-    assert.equal(matchesThing(r.understanding, { ...r.product, title: null }, { name: r.product.name }), true, id);
+    assert.equal(recheckProduct(r.understanding, r.product), r.product, id);
   }
+  const dyson = CHIP_FIXTURES["dyson-airwrap"];
+  const wrong = { ...dyson.product!, url: "https://www.dyson.com/vacuum-cleaners/v15", name: "Dyson V15 Detect" };
+  assert.equal(recheckProduct(dyson.understanding, wrong), null, "a saved card the guard rejects is dropped");
+  assert.equal(recheckProduct(dyson.understanding, null), null);
 });
 
 test("match line comes from the real transcript chunk", () => {
