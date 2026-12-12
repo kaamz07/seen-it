@@ -166,7 +166,115 @@ body {
   }
 }
 
+/* First-screen variants: each repaints the same tokens. */
+.theme-a {
+  --bg: #0a0a0c;
+  --surface: #18181b;
+  --surface-2: #26262b;
+  --ink: #f6f5f1;
+  --ink-2: #aaa9a4;
+  --ink-3: #74736f;
+  --line: rgba(255, 255, 255, 0.1);
+  --accent: #d6ff3f;
+  --on-accent: #0a0a0c;
+  --good: #3dd6a0;
+  --mixed: #f2c14e;
+  --bad: #ff7a6e;
+  --shadow-e1: 0 0 0 1px var(--line);
+}
+.theme-b {
+  --bg: #f2ede3;
+  --surface: #fffdf8;
+  --surface-2: #e6dfd1;
+  --ink: #1a1612;
+  --ink-2: #6a6257;
+  --ink-3: #a39a8c;
+  --line: rgba(26, 22, 18, 0.1);
+  --accent: #ff4a1c;
+  --on-accent: #ffffff;
+  --good: #12805c;
+  --mixed: #b07a00;
+  --bad: #c2362b;
+  --shadow-e1: 0 1px 2px rgba(60, 40, 10, 0.06), 0 10px 28px rgba(60, 40, 10, 0.1);
+}
+.theme-c {
+  --bg: #f4efff;
+  --surface: #ffffff;
+  --surface-2: #ece6fb;
+  --ink: #15102b;
+  --ink-2: #554e75;
+  --ink-3: #9c96b6;
+  --line: rgba(21, 16, 43, 0.1);
+  --accent: #5b3dff;
+  --on-accent: #ffffff;
+  --good: #12805c;
+  --mixed: #b07a00;
+  --bad: #c2362b;
+  --shadow-e1: 0 1px 2px rgba(40, 20, 120, 0.06), 0 10px 28px rgba(40, 20, 120, 0.12);
+}
+
+/* A band of light that crosses the main button now and then. */
+.sheen {
+  left: -40%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  animation: sheen 3.6s ease-in-out infinite;
+}
+@keyframes sheen {
+  0%,
+  55% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(520%);
+  }
+}
+
+/* The sweep inside the viewfinder. */
+.scan-line {
+  top: 0;
+  background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.28));
+  border-bottom: 2px solid rgba(255, 255, 255, 0.9);
+  animation: scan 1.5s cubic-bezier(0.4, 0, 0.2, 1) 1 both;
+}
+@keyframes scan {
+  0% {
+    top: 0;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    top: calc(100% - 4rem);
+    opacity: 0;
+  }
+}
+
+/* Soft colour fields that wander slowly. */
+.blob {
+  opacity: 0.5;
+  filter: blur(70px);
+  animation: blob 18s ease-in-out infinite alternate;
+}
+@keyframes blob {
+  to {
+    transform: translate(40px, 50px) scale(1.15);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .sheen,
+  .scan-line,
+  .blob {
+    animation: none;
+  }
+  .sheen,
+  .scan-line {
+    display: none;
+  }
   .skeleton::after,
   .pulse-ring,
   .step-glow {

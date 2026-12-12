@@ -5,15 +5,20 @@ import { useCallback, useEffect, useRef, useState, type ChangeEvent, type FormEv
 import { CHIPS, type Chip } from "@/lib/contract";
 import { prepareFile, prepareVideoFrame, type PreparedImage } from "@/lib/client/image";
 import { fade, spring, STAGGER_SECONDS } from "@/lib/motion";
+import type { CaptureControls, Variant } from "./capture/shared";
+import { VariantA } from "./capture/VariantA";
+import { VariantB } from "./capture/VariantB";
+import { VariantC } from "./capture/VariantC";
 import { Icon, Pressable } from "./ui";
 
 interface Props {
   onChip: (chip: Chip) => void;
   onText: (text: string) => void;
   onImage: (image: PreparedImage) => void;
+  variant?: Variant;
 }
 
-export function Capture({ onChip, onText, onImage }: Props) {
+export function Capture({ onChip, onText, onImage, variant = "classic" }: Props) {
   const [text, setText] = useState("");
   const [cameraOpen, setCameraOpen] = useState(false);
   const [imageError, setImageError] = useState(false);
@@ -49,11 +54,54 @@ export function Capture({ onChip, onText, onImage }: Props) {
     if (value) onText(value);
   };
 
+  const c: CaptureControls = {
+    text,
+    setText,
+    submit,
+    openCamera,
+    openUpload: () => uploadRef.current?.click(),
+    busy,
+    imageError,
+    onChip,
+  };
+
   return (
-    <main className="no-scrollbar flex flex-1 flex-col overflow-y-auto px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[max(3rem,env(safe-area-inset-top))]">
+    <div className={`relative flex min-h-0 flex-1 flex-col ${variant === "classic" ? "" : `theme-${variant}`}`}>
       <input ref={uploadRef} type="file" accept="image/*" hidden onChange={handleFile} />
       <input ref={captureRef} type="file" accept="image/*" capture="environment" hidden onChange={handleFile} />
 
+      {variant === "a" ? (
+        <VariantA c={c} />
+      ) : variant === "b" ? (
+        <VariantB c={c} />
+      ) : variant === "c" ? (
+        <VariantC c={c} />
+      ) : (
+        <Classic c={c} />
+      )}
+
+      <AnimatePresence>
+        {cameraOpen ? (
+          <CameraView
+            onClose={() => setCameraOpen(false)}
+            onShot={(img) => {
+              setCameraOpen(false);
+              onImage(img);
+            }}
+            onUseSystemCamera={() => captureRef.current?.click()}
+            onUpload={() => uploadRef.current?.click()}
+          />
+        ) : null}
+      </AnimatePresence>
+    </div>
+  );
+}
+
+/** The first screen as it is live today. */
+function Classic({ c }: { c: CaptureControls }) {
+  const { text, setText, submit, openCamera, busy, imageError, onChip } = c;
+  return (
+    <main className="no-scrollbar flex flex-1 flex-col overflow-y-auto px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[max(3rem,env(safe-area-inset-top))]">
       <p className="text-label text-ink-2">Seen It</p>
       <h1 className="mt-2 text-display text-ink">What did you see?</h1>
       <p className="mt-2 text-body text-ink-2">Show it or describe it. See the videos, and whether it&apos;s worth it.</p>
@@ -73,7 +121,7 @@ export function Capture({ onChip, onText, onImage }: Props) {
           </Pressable>
         </div>
         <Pressable
-          onClick={() => uploadRef.current?.click()}
+          onClick={() => c.openUpload()}
           disabled={busy}
           className="flex h-11 items-center gap-2 rounded-chip bg-surface px-4 text-label text-ink shadow-e1"
         >
@@ -140,19 +188,6 @@ export function Capture({ onChip, onText, onImage }: Props) {
         </Pressable>
       </form>
 
-      <AnimatePresence>
-        {cameraOpen ? (
-          <CameraView
-            onClose={() => setCameraOpen(false)}
-            onShot={(img) => {
-              setCameraOpen(false);
-              onImage(img);
-            }}
-            onUseSystemCamera={() => captureRef.current?.click()}
-            onUpload={() => uploadRef.current?.click()}
-          />
-        ) : null}
-      </AnimatePresence>
     </main>
   );
 }
