@@ -1,9 +1,9 @@
 # Seen It: design system
 
-Mobbin collection (private, 30 screens): https://mobbin.com/collections/77485c52-698b-4896-88a9-954f16036829/mobile/screens
+Mobbin collection (private, 32 screens): https://mobbin.com/collections/77485c52-698b-4896-88a9-954f16036829/mobile/screens
 
 Patterns are adapted, never copied. No branding, icons, or assets from any referenced app are used.
-Flighty and Arc Search returned no screens on Mobbin, so they are not cited.
+Flighty returns no screens or flows from Mobbin's search (iOS and web), so it is not cited.
 
 ## 1. References by flow
 
@@ -42,6 +42,8 @@ Flighty and Arc Search returned no screens on Mobbin, so they are not cited.
 | [Hers loading results](https://mobbin.com/screens/44f7a26e-46b8-4512-a432-598171fb7885) | Step pills that tick off one by one under a segmented progress bar. |
 | [CapCut processing](https://mobbin.com/screens/292da231-da03-40fe-a540-7c5c7f88db54) | Vertical stepper: done steps dim, current step glows, future steps muted. |
 | [ChatGPT research plan](https://mobbin.com/screens/1b34f932-9df1-4d93-8e27-c9a7ac490ba5) | Steps are written in plain language about this query, not generic "Loading". |
+| [Arc Search "Reading 9 web pages"](https://mobbin.com/screens/dcd4aa61-5754-4bab-9573-de8c820a6241) | Loading shows the real sources being read, fading in as a list, under the query as the title. |
+| [Arc Search summarizing](https://mobbin.com/screens/eab25767-7bce-4b7b-a338-5c2f459ae3cd) | The thing being analysed stays visible as a small card while one status line sits under it. |
 | [Revolut Business no results](https://mobbin.com/screens/52ede146-a46a-46aa-954a-23290f455865) | Empty state is a single card: glyph, one line, one action. |
 | [Tabby no results](https://mobbin.com/screens/1718d054-28a9-46c1-86e6-13beb717f970) | Empty state names the cause (filters) and offers "Clear all". |
 | [Oura can't load](https://mobbin.com/screens/9dbf6e35-9643-449f-9d0f-c89cc6248a49) | Error: calm title, one sentence, one pill "Try again". No illustration, no error codes. |
