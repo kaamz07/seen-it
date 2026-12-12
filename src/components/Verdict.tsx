@@ -1,0 +1,363 @@
+"use client";
+
+import { animate, motion, useInView, useReducedMotion } from "motion/react";
+import { useEffect, useRef, type ReactNode } from "react";
+import type { Claim, Meter, SplitSide, Tone, Verdict } from "@/lib/contract";
+import { formatCount, formatTime, PLATFORM_LABEL } from "@/lib/client/format";
+import type { SearchState } from "@/lib/client/useSearch";
+import { spring, STAGGER_SECONDS } from "@/lib/motion";
+import { errorCopy } from "./Results";
+import { CurrentStep, Steps } from "./Steps";
+import { Icon, Pressable, Skeleton, StateCard } from "./ui";
+
+const TONE: Record<Tone, { label: string; dot: string; text: string }> = {
+  good: { label: "Worth it", dot: "bg-good", text: "text-good" },
+  mixed: { label: "Mixed", dot: "bg-mixed", text: "text-mixed" },
+  bad: { label: "Skip it", dot: "bg-bad", text: "text-bad" },
+};
+
+function toneOf(score: number): Tone {
+  return score >= 67 ? "good" : score >= 40 ? "mixed" : "bad";
+}
+
+export function VerdictView({
+  state,
+  onRetry,
+  onSeeVideos,
+}: {
+  state: SearchState;
+  onRetry: () => void;
+  onSeeVideos: () => void;
+}) {
+  const { verdict } = state;
+  if (!verdict) {
+    if (state.phase === "error" && state.error) {
+      return (
+        <StateCard
+          icon="alert"
+          {...errorCopy(state.error.kind, state.error.message)}
+          title="The verdict didn't finish"
+          action={{ label: "Try again", onClick: onRetry }}
+          secondary={state.hasResults ? { label: "See the videos", onClick: onSeeVideos } : undefined}
+        />
+      );
+    }
+    return (
+      <div className="flex flex-col gap-4">
+        {state.mode === "live" ? state.hasResults ? <CurrentStep steps={state.steps} /> : <Steps steps={state.steps} /> : null}
+        <VerdictSkeleton />
+      </div>
+    );
+  }
+  if (verdict.status === "not_applicable") {
+    return (
+      <StateCard
+        icon="film"
+        title="No verdict for this one"
+        body="You're looking for one video, not a thing to weigh up. Your matches are under Videos."
+        action={{ label: "See the videos", onClick: onSeeVideos }}
+      />
+    );
+  }
+  if (verdict.status === "insufficient") return <Insufficient verdict={verdict} onSeeVideos={onSeeVideos} />;
+  return <VerdictOk verdict={verdict} />;
+}
+
+function Card({ children, className = "", index = 0 }: { children: ReactNode; className?: string; index?: number }) {
+  return (
+    <motion.section
+      initial={{ opacity: 0, y: 12 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ ...spring.smooth, delay: index * STAGGER_SECONDS }}
+      className={`rounded-card bg-surface p-5 shadow-e1 ${className}`}
+    >
+      {children}
+    </motion.section>
+  );
+}
+
+function Insufficient({ verdict, onSeeVideos }: { verdict: Extract<Verdict, { status: "insufficient" }>; onSeeVideos: () => void }) {
+  const n = verdict.totals.videos;
+  return (
+    <div className="flex flex-col gap-4">
+      <Card>
+        <p className="flex items-center gap-2 text-label text-ink-2">
+          <span className="size-2 rounded-full bg-ink-3" />
+          Not enough to judge
+        </p>
+        <p className="tabular mt-3 font-mono text-display text-ink-3" aria-hidden>
+          &ndash;
+        </p>
+        <p className="mt-3 text-body text-ink">
+          {n === 0
+            ? "No videos matched, so there is nothing to base a verdict on."
+            : `Only ${n} ${n === 1 ? "video" : "videos"} matched. A verdict needs at least 5.`}
+        </p>
+        <Totals videos={verdict.totals.videos} views={verdict.totals.views} />
+      </Card>
+      <div className="flex flex-col gap-4 opacity-50" aria-hidden>
+        <Card index={1}>
+          <MeterRow label="Creators say" meter={null} />
+          <div className="mt-5">
+            <MeterRow label="Comments say" meter={null} />
+          </div>
+        </Card>
+      </div>
+      {n > 0 ? (
+        <Pressable onClick={onSeeVideos} className="h-12 rounded-chip bg-ink text-label text-bg">
+          See the videos
+        </Pressable>
+      ) : null}
+    </div>
+  );
+}
+
+function VerdictOk({ verdict }: { verdict: Extract<Verdict, { status: "ok" }> }) {
+  const tone = TONE[verdict.tone];
+  return (
+    <div className="flex flex-col gap-4">
+      <Card>
+        <p className={`flex items-center gap-2 text-label ${tone.text}`}>
+          <span className={`size-2 rounded-full ${tone.dot}`} />
+          {tone.label}
+        </p>
+        <h2 className="mt-3 text-title text-ink">{verdict.line}</h2>
+        <Totals videos={verdict.totals.videos} views={verdict.totals.views} />
+        <p className="mt-3 text-caption font-normal text-ink-3">
+          Written by AI using only the transcripts and comments of these videos.
+        </p>
+      </Card>
+
+      <Card index={1}>
+        <MeterRow label="Creators say" meter={verdict.creators} />
+        <div className="mt-5">
+          <MeterRow label="Comments say" meter={verdict.comments} />
+        </div>
+      </Card>
+
+      <Card index={2} className="!p-0">
+        <h3 className="px-5 pt-5 text-heading text-ink">Organic vs sponsored</h3>
+        <SplitBar organic={verdict.split.organic.videos} sponsored={verdict.split.sponsored.videos} />
+        <SplitRow label="Organic" side={verdict.split.organic} dot="bg-accent" />
+        <div className="mx-5 h-px bg-line" />
+        <SplitRow label="Sponsored" side={verdict.split.sponsored} dot="bg-sponsored" />
+      </Card>
+
+      <ClaimList title="What people liked" kind="pro" claims={verdict.pros} index={3} />
+      <ClaimList title="What went wrong" kind="con" claims={verdict.cons} index={4} />
+    </div>
+  );
+}
+
+function Totals({ videos, views }: { videos: number; views: number }) {
+  return (
+    <dl className="mt-5 grid grid-cols-2 divide-x divide-line border-t border-line pt-4">
+      <div>
+        <dd className="tabular font-mono text-heading text-ink">
+          <CountUp value={videos} />
+        </dd>
+        <dt className="text-caption text-ink-2">videos analysed</dt>
+      </div>
+      <div className="pl-4">
+        <dd className="tabular font-mono text-heading text-ink">
+          <CountUp value={views} compact />
+        </dd>
+        <dt className="text-caption text-ink-2">views analysed</dt>
+      </div>
+    </dl>
+  );
+}
+
+/** Counts up from 0 once in view. The final text is always the exact formatted value. */
+function CountUp({ value, compact = false }: { value: number; compact?: boolean }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const inView = useInView(ref, { once: true });
+  const reduced = useReducedMotion();
+  const final = compact ? (formatCount(value) ?? "") : String(value);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !inView || reduced) return;
+    const controls = animate(0, value, {
+      ...spring.gentle,
+      onUpdate: (v) => {
+        el.textContent = compact ? (formatCount(Math.round(v)) ?? "") : String(Math.round(v));
+      },
+      onComplete: () => {
+        el.textContent = final;
+      },
+    });
+    return () => controls.stop();
+  }, [inView, reduced, value, compact, final]);
+  return <span ref={ref}>{final}</span>;
+}
+
+function MeterRow({ label, meter }: { label: string; meter: Meter | null }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const inView = useInView(ref, { once: true });
+  const score = meter?.score ?? null;
+  const tone = score != null ? TONE[toneOf(score)] : null;
+  return (
+    <div ref={ref}>
+      <div className="flex items-baseline justify-between gap-3">
+        <p className="flex min-w-0 items-center gap-2 text-label text-ink">
+          {label}
+          {meter?.source === "llm" ? (
+            <span className="rounded-chip bg-surface-2 px-2 py-0.5 text-caption text-ink-2">Scored by AI</span>
+          ) : null}
+        </p>
+        <p className="tabular font-mono text-heading text-ink">
+          {score != null ? <CountUp value={score} /> : <span className="text-ink-3">&ndash;</span>}
+          {score != null ? <span className="text-caption text-ink-3"> / 100</span> : null}
+        </p>
+      </div>
+      <div
+        className="mt-2 h-1.5 overflow-hidden rounded-full bg-surface-2"
+        role="meter"
+        aria-label={label}
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={score ?? undefined}
+      >
+        {score != null && tone ? (
+          <motion.div
+            className={`h-full w-full origin-left rounded-full ${tone.dot}`}
+            initial={{ scaleX: 0 }}
+            animate={{ scaleX: inView ? score / 100 : 0 }}
+            transition={spring.gentle}
+          />
+        ) : null}
+      </div>
+      {meter ? (
+        <p className="mt-1.5 text-caption font-normal text-ink-3">
+          {score == null
+            ? "No signal in these videos"
+            : `From ${meter.sampleSize} ${meter.sampleSize === 1 ? "video" : "videos"}`}
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
+function SplitBar({ organic, sponsored }: { organic: number; sponsored: number }) {
+  const total = organic + sponsored;
+  if (total === 0) return null;
+  return (
+    <div className="mx-5 mt-4 flex h-1.5 gap-0.5 overflow-hidden rounded-full" aria-hidden>
+      <span className="rounded-full bg-accent" style={{ flexGrow: organic }} />
+      <span className="rounded-full bg-sponsored" style={{ flexGrow: sponsored }} />
+    </div>
+  );
+}
+
+function SplitRow({ label, side, dot }: { label: string; side: SplitSide; dot: string }) {
+  return (
+    <div className="flex items-center gap-3 px-5 py-4">
+      <span className={`size-2 shrink-0 rounded-full ${dot}`} />
+      <div className="min-w-0 flex-1">
+        <p className="text-label text-ink">{label}</p>
+        <p className="tabular text-caption font-normal text-ink-2">
+          {side.videos} {side.videos === 1 ? "video" : "videos"} · {formatCount(side.views)} views
+        </p>
+      </div>
+      <p className="text-right">
+        <span className="tabular block font-mono text-body text-ink">
+          {side.creatorsScore != null ? side.creatorsScore : <span className="text-ink-3">&ndash;</span>}
+        </span>
+        <span className="block text-caption font-normal text-ink-3">creators score</span>
+      </p>
+    </div>
+  );
+}
+
+function ClaimList({ title, kind, claims, index }: { title: string; kind: "pro" | "con"; claims: Claim[]; index: number }) {
+  return (
+    <motion.section
+      initial={{ opacity: 0, y: 12 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ ...spring.smooth, delay: index * STAGGER_SECONDS }}
+    >
+      <h3 className="px-1 text-heading text-ink">{title}</h3>
+      {claims.length === 0 ? (
+        <p className="mt-2 rounded-card bg-surface p-5 text-label font-normal text-ink-2 shadow-e1">
+          {kind === "pro" ? "Nobody in these videos said anything clearly positive." : "Nobody in these videos said anything clearly negative."}
+        </p>
+      ) : (
+        <ul className="mt-3 flex flex-col gap-3">
+          {claims.map((c, i) => (
+            <li key={`${c.videoId}-${i}`}>
+              <ClaimCard claim={c} kind={kind} />
+            </li>
+          ))}
+        </ul>
+      )}
+    </motion.section>
+  );
+}
+
+function ClaimCard({ claim, kind }: { claim: Claim; kind: "pro" | "con" }) {
+  return (
+    <motion.a
+      href={claim.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      whileTap={{ scale: 0.97 }}
+      transition={spring.snappy}
+      className="block rounded-card bg-surface p-4 shadow-e1"
+    >
+      <p className="flex items-start gap-3 text-body font-medium text-ink">
+        <span
+          className={`mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full ${
+            kind === "pro" ? "bg-good/15 text-good" : "bg-bad/15 text-bad"
+          }`}
+        >
+          <Icon name={kind === "pro" ? "plus" : "minus"} size={14} strokeWidth={2.4} />
+        </span>
+        {claim.text}
+      </p>
+      <blockquote className="ml-8 mt-2 border-l-2 border-line pl-3 text-label font-normal text-ink-2">
+        &ldquo;{claim.quote}&rdquo;
+      </blockquote>
+      <p className="ml-8 mt-3 flex items-center gap-1.5 text-caption text-ink-2">
+        <span className="min-w-0 truncate">
+          @{claim.profileHandle} · {PLATFORM_LABEL[claim.platform]} ·{" "}
+          {claim.source === "comment" ? (
+            "comment"
+          ) : claim.timestampSeconds != null ? (
+            <span className="tabular font-mono">{formatTime(claim.timestampSeconds)}</span>
+          ) : (
+            "transcript"
+          )}
+        </span>
+        <Icon name="external" size={13} className="shrink-0 text-ink-3" />
+      </p>
+    </motion.a>
+  );
+}
+
+function VerdictSkeleton() {
+  return (
+    <div className="flex flex-col gap-4" aria-hidden>
+      <div className="rounded-card bg-surface p-5 shadow-e1">
+        <Skeleton className="h-4 w-20 rounded-chip" />
+        <Skeleton className="mt-4 h-7 w-full rounded-chip" />
+        <Skeleton className="mt-2 h-7 w-2/3 rounded-chip" />
+        <div className="mt-5 grid grid-cols-2 gap-4 border-t border-line pt-4">
+          <Skeleton className="h-10 rounded-tile" />
+          <Skeleton className="h-10 rounded-tile" />
+        </div>
+      </div>
+      <div className="rounded-card bg-surface p-5 shadow-e1">
+        {[0, 1].map((i) => (
+          <div key={i} className={i ? "mt-5" : ""}>
+            <div className="flex justify-between">
+              <Skeleton className="h-5 w-28 rounded-chip" />
+              <Skeleton className="h-5 w-12 rounded-chip" />
+            </div>
+            <Skeleton className="mt-3 h-1.5 w-full rounded-full" />
+          </div>
+        ))}
+      </div>
+      <Skeleton className="h-32 rounded-card" />
+    </div>
+  );
+}
