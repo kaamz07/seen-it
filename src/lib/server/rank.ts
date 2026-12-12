@@ -100,6 +100,9 @@ export function wordOverlap(c: OrianeContent, phrases: string[]): number {
   return hits / words.length;
 }
 
+/** Larger than any score a video can reach without naming the thing. */
+export const NAMED_PHOTO_BOOST = 20;
+
 export interface Ranked {
   content: OrianeContent;
   about: boolean;
@@ -118,9 +121,18 @@ export function rankResults(results: OrianeContent[], u: Understanding): Ranked[
   return results
     .map((content, index) => {
       const both = content.matchedQueries.includes("seen") && content.matchedQueries.includes("mentioned");
+      const about = u.name ? isAbout(content, u.variants) : false;
+      // A real-life photo carries its background with it, so look-alikes of the
+      // whole scene can outrank the thing itself. Once the photo has a name,
+      // videos that name it come before videos that only look similar.
+      const namedPhoto = u.input === "image" && about ? NAMED_PHOTO_BOOST : 0;
       const score =
-        orderWeight * ((n - index) / n) + relevanceScore(content, terms) + (both ? 2 : 0) + (u.name ? 0 : 6 * wordOverlap(content, u.keyPhrases));
-      return { content, about: u.name ? isAbout(content, u.variants) : false, score, index };
+        orderWeight * ((n - index) / n) +
+        relevanceScore(content, terms) +
+        (both ? 2 : 0) +
+        (u.name ? 0 : 6 * wordOverlap(content, u.keyPhrases)) +
+        namedPhoto;
+      return { content, about, score, index };
     })
     .sort((a, b) => b.score - a.score || a.index - b.index)
     .map(({ content, about, score }) => ({ content, about, score }));
@@ -137,13 +149,16 @@ export function maxVisualScore(c: OrianeContent): number | null {
 
 /**
  * Pin: best visual similarity for a photo; rank score (transcript relevance)
- * plus visual similarity for a description.
+ * plus visual similarity for a description. For a photo, videos that name the
+ * thing are considered first; pure look-alikes pin only when none do.
  */
-export function pickPinned<T extends { score: number; visualScore: number | null }>(
-  top: T[],
+export function pickPinned<T extends { score: number; visualScore: number | null; about?: boolean }>(
+  candidates: T[],
   input: "image" | "text",
 ): T | null {
-  if (top.length === 0) return null;
+  if (candidates.length === 0) return null;
+  const named = input === "image" ? candidates.filter((t) => t.about) : [];
+  const top = named.length > 0 ? named : candidates;
   const value = (t: T) => (input === "image" ? (t.visualScore ?? -1) * 100 + t.score * 0.01 : t.score + 3 * (t.visualScore ?? 0));
   return top.reduce((best, t) => (value(t) > value(best) ? t : best), top[0]);
 }

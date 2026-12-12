@@ -154,6 +154,20 @@ test("ranking: pin by visual score for photos, relevance plus visual for text", 
   assert.equal(pickPinned([], "text"), null);
 });
 
+test("ranking: a named photo puts videos that name the thing before look-alikes", () => {
+  const photo = { ...thing, input: "image" as const };
+  const lookalike = video({ id: "lookalike", caption: "my desk setup", matchedQueries: ["seen"] });
+  const named = video({ id: "named", caption: "Stanley Quencher review", matchedQueries: ["mentioned"] });
+  const ranked = rankResults([lookalike, lookalike, lookalike, named].map((v, i) => ({ ...v, id: i === 3 ? "named" : `l${i}` })), photo);
+  assert.equal(ranked[0].content.id, "named");
+  const cards = [
+    { id: "lookalike", score: 8, visualScore: 1, about: false },
+    { id: "named", score: 25, visualScore: 0.7, about: true },
+  ];
+  assert.equal(pickPinned(cards, "image")!.id, "named");
+  assert.equal(pickPinned([cards[0]], "image")!.id, "lookalike");
+});
+
 test("match line comes from the real transcript chunk", () => {
   const v = video({
     media: [{ type: "video", duration: 20, transcript: "hi. my stanley cup is great", transcriptChunks: [{ startSeconds: 0, text: "hi." }, { startSeconds: 4.2, text: "my stanley cup is great" }] }],
@@ -303,7 +317,8 @@ test("query: named seen and mentioned subqueries, mention needs a loose visual m
   assert.equal(query.queries![1].filters!.visualSimilarity!.includes.values[0].minScore, 0.6);
   assert.deepEqual(query.queries![1].queries![0].filters!.transcript!.includesExactly!.values, thing.variants);
   const detail = buildSearchQuery({ ...thing, input: "image" }, "ast_x", ["cnt_a"]);
-  assert.equal(detail.sort, "visualSimilarity:desc");
+  assert.equal(detail.sort, "transcriptRelevance:desc,visualSimilarity:desc");
+  assert.equal(buildSearchQuery({ ...thing, input: "image", name: null, variants: [] }, "ast_x").sort, "visualSimilarity:desc");
   assert.deepEqual(detail.query.queries![0].filters!.id, { includes: ["cnt_a"], operator: "or" });
 });
 
