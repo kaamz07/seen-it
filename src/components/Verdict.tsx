@@ -75,6 +75,7 @@ export function VerdictView({
       verdict={verdict}
       product={state.product}
       name={state.understanding?.name ?? null}
+      paidIds={new Set([state.pinned, ...state.matches].flatMap((v) => (v?.sponsored ? [v.id] : [])))}
       hidePaid={hidePaid}
       onHidePaid={onHidePaid}
     />
@@ -319,16 +320,20 @@ function VerdictOk({
   verdict,
   product,
   name,
+  paidIds,
   hidePaid,
   onHidePaid,
 }: {
   verdict: Extract<Verdict, { status: "ok" }>;
   product: ProductInfo | null;
   name: string | null;
+  /** Ids of the sponsored videos, so their quotes go when paid videos are hidden. */
+  paidIds: Set<string>;
   hidePaid: boolean;
   onHidePaid: (hide: boolean) => void;
 }) {
   const tone = TONE[verdict.tone];
+  const unpaid = (claims: Claim[]) => (hidePaid ? claims.filter((c) => !paidIds.has(c.videoId)) : claims);
   return (
     <div className="flex flex-col gap-4">
       <PaidGap verdict={verdict} name={name} hidePaid={hidePaid} onHidePaid={onHidePaid} />
@@ -365,8 +370,8 @@ function VerdictOk({
         )}
       </Card>
 
-      <ClaimList title="What people liked" kind="pro" claims={verdict.pros} index={3} />
-      <ClaimList title="What went wrong" kind="con" claims={verdict.cons} index={4} />
+      <ClaimList title="What people liked" kind="pro" claims={unpaid(verdict.pros)} index={3} />
+      <ClaimList title="What went wrong" kind="con" claims={unpaid(verdict.cons)} index={4} />
     </div>
   );
 }
