@@ -45,7 +45,9 @@ export function Results({ state, onBack, onRetry, onRename }: Props) {
     scroller.current?.scrollTo({ top: 0 });
   };
   const [open, setOpen] = useState<VideoMatch | null>(null);
-  const [hidePaid, setHidePaid] = useState(false);
+  const [hidePaidOn, setHidePaid] = useState(false);
+  // The switch is only on a full verdict; without one there is no way to turn it off.
+  const hidePaid = hidePaidOn && state.verdict?.status === "ok";
   const failedEarly = state.phase === "error" && !state.hasResults;
 
   return (
