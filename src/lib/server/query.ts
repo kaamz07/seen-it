@@ -53,7 +53,8 @@ export function buildSearchQuery(u: Understanding, assetId: string, ids?: string
     });
   }
 
-  const sort =
-    u.input === "image" || !u.name ? "visualSimilarity:desc" : "transcriptRelevance:desc,visualSimilarity:desc";
+  // A named thing, typed or photographed, is ordered by how clearly videos talk
+  // about it, then by look. Only an unnamed photo or scene is ordered by look alone.
+  const sort = u.name ? "transcriptRelevance:desc,visualSimilarity:desc" : "visualSimilarity:desc";
   return { query: { operator: "or", queries }, sort };
 }
