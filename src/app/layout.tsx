@@ -23,10 +23,20 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-      <body className="min-h-full">
-        {/* Centred phone column: full-bleed on mobile, a 430px device frame on desktop. */}
-        <div className="mx-auto flex min-h-dvh w-full max-w-[430px] flex-col bg-bg sm:my-6 sm:min-h-[calc(100dvh-3rem)] sm:overflow-hidden sm:rounded-[40px] sm:shadow-e1 sm:ring-1 sm:ring-line">
-          {children}
+      <body className="h-full sm:bg-surface-2">
+        <div className="mx-auto flex h-dvh w-full items-center justify-center lg:max-w-[980px] lg:justify-between lg:gap-16 lg:px-10">
+          {/* Desktop only: the pitch sits to the left of the phone column. */}
+          <aside className="hidden max-w-[400px] lg:block">
+            <p className="text-label text-ink-2">Seen It</p>
+            <p className="mt-4 text-display text-ink">Show it or describe it.</p>
+            <p className="mt-4 text-heading font-normal text-ink-2">
+              See the videos, and whether it&apos;s worth it.
+            </p>
+          </aside>
+          {/* Phone column: full-bleed on mobile, a 430px device frame on desktop. Screens scroll inside it. */}
+          <div className="relative flex h-dvh w-full max-w-[430px] shrink-0 flex-col overflow-hidden bg-bg sm:h-[min(calc(100dvh-3rem),900px)] sm:rounded-[40px] sm:shadow-e1 sm:ring-1 sm:ring-line">
+            {children}
+          </div>
         </div>
       </body>
     </html>
