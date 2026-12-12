@@ -1,6 +1,7 @@
 import "server-only";
 import type { ProductInfo, Understanding } from "@/lib/contract";
 import { cacheGet, cacheSet, requestHash } from "./cache";
+import { normalize, squash } from "./text";
 
 const BASE = "https://api.context.dev/v1";
 const TIMEOUT_MS = 20_000;
@@ -65,6 +66,37 @@ export function rankProductPages(results: WebSearchResult[], brandDomain: string
     .map((p, i) => ({ p, i }))
     .sort((a, b) => rank(b.p) - rank(a.p) || a.i - b.i)
     .map(({ p }) => p);
+}
+
+const GENERIC = new Set(["the", "and", "for", "with", "new", "official", "product", "page", "series", "edition", "tool", "set"]);
+const stem = (word: string) => word.replace(/(?:ing|ers|er|es|s)$/, "");
+const words = (text: string) => normalize(text).split(" ").filter((w) => w.length > 2 && !GENERIC.has(w)).map(stem);
+
+/**
+ * True only when the page plausibly is the thing: its site, title or product
+ * name carries the brand, and its title, product name or address carries a word
+ * of the category or of the thing's own name. A shared brand word alone is not
+ * enough: "Prime" the drink is not Prime Video.
+ */
+export function matchesThing(
+  u: Pick<Understanding, "name" | "brand" | "category">,
+  page: Pick<ProductPage, "url" | "site" | "title">,
+  scraped: ScrapedProduct | null,
+): boolean {
+  if (!u.brand) return false;
+  const brand = squash(u.brand);
+  let path = "";
+  try {
+    path = decodeURIComponent(new URL(page.url).pathname);
+  } catch {
+    return false;
+  }
+  const text = [page.title, scraped?.name].filter(Boolean).join(" ");
+  if (brand.length < 2 || !(squash(page.site).includes(brand) || squash(text).includes(brand))) return false;
+  const brandWords = new Set(words(u.brand));
+  const wanted = words(`${u.category ?? ""} ${u.name ?? ""}`).filter((w) => !brandWords.has(w));
+  const found = new Set(words(`${text} ${path}`));
+  return wanted.some((w) => found.has(w));
 }
 
 function toNumber(v: number | string | null | undefined): number | null {
@@ -134,7 +166,7 @@ const SCRAPE_ATTEMPTS = 2;
 
 /**
  * Official page and price for a named thing, through Context.dev. Null when
- * there is no key, no named brand, or the lookup fails: the verdict never waits on it.
+ * there is no key, no named brand, no page that matches the brand and category, or the lookup fails: the verdict never waits on it.
  */
 export async function findProduct(u: Understanding): Promise<ProductInfo | null> {
   const key = process.env.CONTEXT_DEV_API_KEY;
@@ -163,12 +195,14 @@ export async function findProduct(u: Understanding): Promise<ProductInfo | null>
           key,
           Math.min(left, BUDGET_MS),
         );
-        if (res.product?.data?.isProductPage) return toProductInfo(page, res.product.data.product ?? null);
+        const scraped = res.product?.data?.isProductPage ? (res.product.data.product ?? null) : null;
+        if (scraped && matchesThing(u, page, scraped)) return toProductInfo(page, scraped);
       } catch (error) {
         console.error("[product] scrape failed", String(error));
       }
     }
-    return toProductInfo(pool[0], null);
+    const fallback = pool.find((p) => matchesThing(u, p, null));
+    return fallback ? toProductInfo(fallback, null) : null;
   } catch (error) {
     console.error("[product] lookup failed", error);
     return null;
