@@ -911,6 +911,7 @@
  "verdict": {
   "status": "not_applicable"
  },
+ "product": null,
  "meta": {
   "source": "fixture",
   "creditsConsumed": 0,

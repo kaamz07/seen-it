@@ -623,9 +623,19 @@
    "views": 2571839
   }
  },
+ "product": {
+  "url": "https://owalalife.com/products/freesip",
+  "site": "owalalife.com",
+  "official": true,
+  "name": "FreeSip® Water Bottle",
+  "price": 34.99,
+  "currency": "USD",
+  "regularPrice": null,
+  "availability": "in_stock"
+ },
  "meta": {
   "source": "fixture",
-  "creditsConsumed": 578,
-  "tookMs": 15783
+  "creditsConsumed": 0,
+  "tookMs": 31
  }
 }

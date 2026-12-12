@@ -754,9 +754,19 @@
    "views": 16581929
   }
  },
+ "product": {
+  "url": "https://soldejaneiro.com/products/cheirosa-62-hair-body-fragrance-mist",
+  "site": "soldejaneiro.com",
+  "official": true,
+  "name": "Cheirosa 62™ Perfume Mist",
+  "price": 39,
+  "currency": "USD",
+  "regularPrice": null,
+  "availability": "in_stock"
+ },
  "meta": {
   "source": "fixture",
   "creditsConsumed": 0,
-  "tookMs": 48
+  "tookMs": 46
  }
 }

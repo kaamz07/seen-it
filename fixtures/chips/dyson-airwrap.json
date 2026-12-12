@@ -1,1048 +1,1058 @@
 {
- "id": "dyson-airwrap",
- "understanding": {
-  "input": "text",
-  "name": "Dyson Airwrap",
-  "brand": "Dyson",
-  "category": "hair styling tool",
-  "variants": [
-   "Dyson Airwrap",
-   "Dyson Air Wrap",
-   "Dyson hair wrap",
-   "Airwrap styler",
-   "Dyson hair styler",
-   "Dyson Airwrap curler"
+  "id": "dyson-airwrap",
+  "understanding": {
+    "input": "text",
+    "name": "Dyson Airwrap",
+    "brand": "Dyson",
+    "category": "hair styling tool",
+    "variants": [
+      "Dyson Airwrap",
+      "Dyson Air Wrap",
+      "Dyson hair wrap",
+      "Airwrap styler",
+      "Dyson hair styler",
+      "Dyson Airwrap curler"
+    ],
+    "visualDescription": "A video frame of a Dyson Airwrap multi-styler with its curved barrel attachments being wrapped around sections of hair in a bathroom or vanity setting.",
+    "isVideoHunt": false,
+    "keyPhrases": [
+      "Dyson Airwrap",
+      "Airwrap tutorial",
+      "hair wrap styling"
+    ]
+  },
+  "pinned": {
+    "id": "cnt_b6cf2a4e167f3649272a8f09c7be",
+    "platform": "instagram",
+    "platformId": "DeKbutVJFqD",
+    "profileHandle": "cnnunderscored",
+    "profileDisplayName": "CNN Underscored",
+    "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/cnnunderscored/pfp.webp",
+    "url": "https://www.instagram.com/reel/DeKbutVJFqD/",
+    "embedUrl": "https://www.instagram.com/reel/DeKbutVJFqD/embed/",
+    "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeKbutVJFqD/thumbnail.webp",
+    "title": null,
+    "caption": "Comment SHOP and we’ll send you the Airwrap Prime Day deal! \n\nWondering whether the Dyson Airwrap or the new Dyson Airsmooth is worth your money? 👀 We put them head-to-head to see who should buy which tool. And if you’ve had your eye on the Airwrap, it’s currently on sale for Prime Big Deal Days. ✨",
+    "publishedAt": "2026-10-06T18:31:50.000Z",
+    "durationSeconds": 13.5,
+    "viewsCount": 109595,
+    "likesCount": 251,
+    "commentsCount": 80,
+    "match": [
+      "seen",
+      "mentioned"
+    ],
+    "visualScore": 0.9130645394325256,
+    "sponsored": false,
+    "sponsoredReasons": [],
+    "matchLine": {
+      "text": "$650 Dyson Airwrap versus the $250 Dyson AirSmooth. I started with my hair about 70% dry and used both on high. The Airwrap pulled more at my hair but made a bouncier curl at the end. The AirSmooth glided way more easily but overall the blowout was a little bit more flat. Which would you buy?",
+      "source": "transcript",
+      "startSeconds": 0
+    },
+    "frames": [
+      {
+        "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeKbutVJFqD/1_1.40.b53acaaf6f7b3739c5ff1749ab2ec0c7.2668822_2722723.webp",
+        "timestampSeconds": 1.4,
+        "visualScore": 0.8651390075683594
+      },
+      {
+        "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeKbutVJFqD/2_3.20.b53acaaf6f7b3739c5ff1749ab2ec0c7.2722724_2781501.webp",
+        "timestampSeconds": 3.2,
+        "visualScore": 0.8301023244857788
+      },
+      {
+        "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeKbutVJFqD/3_5.40.b53acaaf6f7b3739c5ff1749ab2ec0c7.2781502_2830597.webp",
+        "timestampSeconds": 5.4,
+        "visualScore": 0.9130645394325256
+      },
+      {
+        "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeKbutVJFqD/4_7.40.b53acaaf6f7b3739c5ff1749ab2ec0c7.2830598_2878881.webp",
+        "timestampSeconds": 7.4,
+        "visualScore": 0.6500034332275391
+      },
+      {
+        "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeKbutVJFqD/5_8.80.b53acaaf6f7b3739c5ff1749ab2ec0c7.2878882_2918807.webp",
+        "timestampSeconds": 8.8,
+        "visualScore": null
+      }
+    ]
+  },
+  "matches": [
+    {
+      "id": "cnt_9c34e232a8dd4bc1fefb4c4a2988",
+      "platform": "instagram",
+      "platformId": "Dd7hQjbGGru",
+      "profileHandle": "rebeccakennedynyc",
+      "profileDisplayName": "Rebecca Kennedy: RKsolid",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/rebeccakennedynyc/pfp.webp",
+      "url": "https://www.instagram.com/reel/Dd7hQjbGGru/",
+      "embedUrl": "https://www.instagram.com/reel/Dd7hQjbGGru/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd7hQjbGGru/thumbnail.webp",
+      "title": null,
+      "caption": "Me 🤝 my @dyson airwrap 🤝 the round brush attachment\nㅤ\nTruly, what's not to love about it! 30-minutes (or less somtimes) and a full voluminous blow out. I love my blow driers, dont get me wrong, but this is my favorite tried and true product.\nㅤ\nTBH might even try it on @andyspeer hair it's that good👀",
+      "publishedAt": "2026-09-30T23:31:26.000Z",
+      "durationSeconds": 36.617,
+      "viewsCount": 80657,
+      "likesCount": 653,
+      "commentsCount": 39,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": 0.6969197988510132,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "mentions @dyson"
+      ],
+      "matchLine": {
+        "text": "People be hating on the Dyson Airwrap.",
+        "source": "transcript",
+        "startSeconds": 0.007
+      },
+      "frames": [
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd7hQjbGGru/1_1.53.f145d1c86e0e037b38194a82e3bbd251.797026_844279.webp",
+          "timestampSeconds": 1.53,
+          "visualScore": 0.6969197988510132
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd7hQjbGGru/2_5.10.f145d1c86e0e037b38194a82e3bbd251.844280_877571.webp",
+          "timestampSeconds": 5.1,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd7hQjbGGru/3_15.50.f145d1c86e0e037b38194a82e3bbd251.877572_910977.webp",
+          "timestampSeconds": 15.5,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd7hQjbGGru/4_21.63.f145d1c86e0e037b38194a82e3bbd251.910978_942559.webp",
+          "timestampSeconds": 21.63,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd7hQjbGGru/5_27.80.f145d1c86e0e037b38194a82e3bbd251.942560_976457.webp",
+          "timestampSeconds": 27.8,
+          "visualScore": null
+        }
+      ]
+    },
+    {
+      "id": "cnt_29ca000378009250bcfd7da27ea1",
+      "platform": "tiktok",
+      "platformId": "7706175287368682774",
+      "profileHandle": "gemmaalster",
+      "profileDisplayName": "Gemmaalster",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/gemmaalster/pfp.webp",
+      "url": "https://www.tiktok.com/@gemmaalster/video/7706175287368682774",
+      "embedUrl": "https://www.tiktok.com/player/v1/7706175287368682774",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7706175287368682774/thumbnail.webp",
+      "title": null,
+      "caption": "DYSON AIRWRAP 150,000 GIVEAWAY 🩷 Later this week I’ll be launching my giveaway on the other app and one of you is going to win a brand-new pink Dyson Airwrap i.d.! 150,000 of you 🥹 I honestly still can’t get my head around that. I feel so happy and ridiculously lucky that I get to do this as my job. Every time you watch a video, send me a message or tell me I made you laugh on a day you needed it, it reminds me how much I love what I do. Thank you for being here and making this possible for me. I use my Airwrap every single day, so when I thought about what I’d actually love to give back to one of you, this was the first thing that came to mind. And obviously it had to be pink 💕 Keep an eye out later this week for the giveaway post and all the details on how to enter! I’m running this giveaway independently, with no sponsorship or affiliation with Dyson or Instagram.",
+      "publishedAt": "2026-11-09T14:16:01.000Z",
+      "durationSeconds": 81,
+      "viewsCount": 24300,
+      "likesCount": 1081,
+      "commentsCount": 249,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": 0.6298390030860901,
+      "sponsored": false,
+      "sponsoredReasons": [],
+      "matchLine": {
+        "text": "this i don't even have this i have got an eight year old dyson air wrap that constantly breaks",
+        "source": "transcript",
+        "startSeconds": 50.24
+      },
+      "frames": [
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/1_2.83.1eda6eda67f86409297e36ebb0bb4710.252432_297429.webp",
+          "timestampSeconds": 2.83,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/2_6.83.1eda6eda67f86409297e36ebb0bb4710.297430_331465.webp",
+          "timestampSeconds": 6.83,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/4_37.20.1eda6eda67f86409297e36ebb0bb4710.369004_407239.webp",
+          "timestampSeconds": 37.2,
+          "visualScore": 0.6298390030860901
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/5_51.80.1eda6eda67f86409297e36ebb0bb4710.407240_446073.webp",
+          "timestampSeconds": 51.8,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/7_59.40.1eda6eda67f86409297e36ebb0bb4710.487286_526337.webp",
+          "timestampSeconds": 59.4,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/8_71.23.1eda6eda67f86409297e36ebb0bb4710.526338_564607.webp",
+          "timestampSeconds": 71.23,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/10_79.00.1eda6eda67f86409297e36ebb0bb4710.602060_636615.webp",
+          "timestampSeconds": 79,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/11_79.80.1eda6eda67f86409297e36ebb0bb4710.636616_640685.webp",
+          "timestampSeconds": 79.8,
+          "visualScore": null
+        }
+      ]
+    },
+    {
+      "id": "cnt_a64e96b0810905a4b88b4b59fbc4",
+      "platform": "instagram",
+      "platformId": "Dd0ylfwgROI",
+      "profileHandle": "dyson_it",
+      "profileDisplayName": "Dyson Italia",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dyson_it/pfp.webp",
+      "url": "https://www.instagram.com/reel/Dd0ylfwgROI/",
+      "embedUrl": "https://www.instagram.com/reel/Dd0ylfwgROI/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd0ylfwgROI/thumbnail.webp",
+      "title": null,
+      "caption": "Valorizza ogni styling con Dyson Airwrap Co-anda2x™.​\n​​\nIl nostro multi-styler più potente, per asciugare, creare ricci e onde, lisciare, definire e donare volume.​\n​\n​Ricci più definiti. Asciugatura più rapida. Styling più lisci.​\n\n#Dyson #DysonBeauty #DysonAirwrap #Airwrap​",
+      "publishedAt": "2026-09-28T08:48:00.000Z",
+      "durationSeconds": 15.018,
+      "viewsCount": 26135,
+      "likesCount": 232,
+      "commentsCount": 25,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": 0.8156872987747192,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "posted by @dyson_it"
+      ],
+      "matchLine": {
+        "text": "The Dyson Airwrap Coanda 2X dries faster, curls with more tension and hold,",
+        "source": "transcript",
+        "startSeconds": 0.031
+      },
+      "frames": [
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/1_2.38.0f3f6a59b7456e05ccb412cc8f5edc6f.1958414_1985311.webp",
+          "timestampSeconds": 2.38,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/5_3.50.0f3f6a59b7456e05ccb412cc8f5edc6f.2069096_2106335.webp",
+          "timestampSeconds": 3.5,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/10_4.17.0f3f6a59b7456e05ccb412cc8f5edc6f.2156704_2170281.webp",
+          "timestampSeconds": 4.17,
+          "visualScore": 0.8156872987747192
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/12_5.46.0f3f6a59b7456e05ccb412cc8f5edc6f.2185722_2233649.webp",
+          "timestampSeconds": 5.46,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/16_7.88.0f3f6a59b7456e05ccb412cc8f5edc6f.2339354_2373713.webp",
+          "timestampSeconds": 7.88,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/20_11.04.0f3f6a59b7456e05ccb412cc8f5edc6f.2468258_2494271.webp",
+          "timestampSeconds": 11.04,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/23_12.17.0f3f6a59b7456e05ccb412cc8f5edc6f.2568216_2594291.webp",
+          "timestampSeconds": 12.17,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/27_13.71.0f3f6a59b7456e05ccb412cc8f5edc6f.2669156_2673171.webp",
+          "timestampSeconds": 13.71,
+          "visualScore": null
+        }
+      ]
+    },
+    {
+      "id": "cnt_8f293555a24843dc7f188bf15ec6",
+      "platform": "instagram",
+      "platformId": "DgeZNO4t3ic",
+      "profileHandle": "kinjalshuklabhanushali",
+      "profileDisplayName": "Kinjal Mahesh Bhanushali",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/kinjalshuklabhanushali/pfp.webp",
+      "url": "https://www.instagram.com/reel/DgeZNO4t3ic/",
+      "embedUrl": "https://www.instagram.com/reel/DgeZNO4t3ic/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgeZNO4t3ic/thumbnail.webp",
+      "title": null,
+      "caption": "Okay, my hair has options now and I’m clearly going to use ALL of them! 💜 The new Dyson Airwrap Co-anda2x™️ is here to make every hair mood happen. Curls, waves or sleek hair? Pick my next hair era in the comments!\n\n@dyson_india @dyson",
+      "publishedAt": "2026-12-03T05:43:42.000Z",
+      "durationSeconds": 30.903,
+      "viewsCount": 320654,
+      "likesCount": 3,
+      "commentsCount": 12,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": 0.7949011921882629,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "mentions @dyson_india",
+        "mentions @dyson"
+      ],
+      "matchLine": {
+        "text": "If you have been thinking to upgrade your Dyson Airwrap, now is the time because the new Dyson Airwrap",
+        "source": "transcript",
+        "startSeconds": 0
+      },
+      "frames": [
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/1_2.20.6a1d8637ee93a6ed5ac4e3ab84a95b75.651180_693917.webp",
+          "timestampSeconds": 2.2,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/3_5.80.6a1d8637ee93a6ed5ac4e3ab84a95b75.726200_740059.webp",
+          "timestampSeconds": 5.8,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/6_9.40.6a1d8637ee93a6ed5ac4e3ab84a95b75.812140_849727.webp",
+          "timestampSeconds": 9.4,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/8_12.40.6a1d8637ee93a6ed5ac4e3ab84a95b75.885630_958673.webp",
+          "timestampSeconds": 12.4,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/10_15.20.6a1d8637ee93a6ed5ac4e3ab84a95b75.1019820_1054653.webp",
+          "timestampSeconds": 15.2,
+          "visualScore": 0.707622766494751
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/12_20.80.6a1d8637ee93a6ed5ac4e3ab84a95b75.1099432_1142463.webp",
+          "timestampSeconds": 20.8,
+          "visualScore": 0.7949011921882629
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/15_25.80.6a1d8637ee93a6ed5ac4e3ab84a95b75.1212656_1229975.webp",
+          "timestampSeconds": 25.8,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/17_29.80.6a1d8637ee93a6ed5ac4e3ab84a95b75.1271146_1272849.webp",
+          "timestampSeconds": 29.8,
+          "visualScore": null
+        }
+      ]
+    },
+    {
+      "id": "cnt_a34d569aa56ce2923a81c849af28",
+      "platform": "instagram",
+      "platformId": "DgfNy7Sy2Bs",
+      "profileHandle": "chandnigirdhar",
+      "profileDisplayName": "Chandni Girdhar",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/chandnigirdhar/pfp.webp",
+      "url": "https://www.instagram.com/reel/DgfNy7Sy2Bs/",
+      "embedUrl": "https://www.instagram.com/reel/DgfNy7Sy2Bs/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgfNy7Sy2Bs/thumbnail.webp",
+      "title": null,
+      "caption": "Good hair days, just got an upgrade! ✨ Meet the new @dyson_india @dysonbeauty Airwrap Co-anda2x — where innovation meets effortless styling , the best upgrade I ever needed & this is your sign to take this beauty home too 🎀\n\n#AirwrapCoanda2x #DysonIndia #chandnigirdhar \n\nDyson Airwrap Co-anda2x, Dyson hair styling, latest Dyson Airwrap launch, multi-styler hair tool, Coanda technology, frizz-free hair styling, salon-like blowout at home, effortless curls, voluminous blowout, smooth shiny hair, luxury haircare, hair styling routine, Dyson beauty India, Dyson Airwrap review, heat-controlled hair styling, everyday hair transformation.",
+      "publishedAt": "2026-12-03T13:20:41.000Z",
+      "durationSeconds": 40.799,
+      "viewsCount": 85958,
+      "likesCount": 775,
+      "commentsCount": 61,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": 0.6853678822517395,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "mentions @dyson_india",
+        "mentions @dysonbeauty"
+      ],
+      "matchLine": {
+        "text": "needed by Dyson. I don't think Dyson Airwrap could get any better and here we are introducing",
+        "source": "transcript",
+        "startSeconds": 6.2
+      },
+      "frames": [
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/2_2.00.936ec47f7b4606c095623b1b4b7fae23.1552288_1573563.webp",
+          "timestampSeconds": 2,
+          "visualScore": 0.6853678822517395
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/7_8.40.936ec47f7b4606c095623b1b4b7fae23.1656410_1672751.webp",
+          "timestampSeconds": 8.4,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/13_14.60.936ec47f7b4606c095623b1b4b7fae23.1762406_1787611.webp",
+          "timestampSeconds": 14.6,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/19_18.80.936ec47f7b4606c095623b1b4b7fae23.1905240_1920381.webp",
+          "timestampSeconds": 18.8,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/24_23.60.936ec47f7b4606c095623b1b4b7fae23.2005482_2024935.webp",
+          "timestampSeconds": 23.6,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/30_29.00.936ec47f7b4606c095623b1b4b7fae23.2181646_2221733.webp",
+          "timestampSeconds": 29,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/36_35.00.936ec47f7b4606c095623b1b4b7fae23.2364036_2399931.webp",
+          "timestampSeconds": 35,
+          "visualScore": null
+        },
+        {
+          "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/42_40.60.936ec47f7b4606c095623b1b4b7fae23.2481844_2488509.webp",
+          "timestampSeconds": 40.6,
+          "visualScore": null
+        }
+      ]
+    },
+    {
+      "id": "cnt_ecc515c463f783afa021e689de94",
+      "platform": "instagram",
+      "platformId": "DfXlEYqDc_G",
+      "profileHandle": "dysonbeauty",
+      "profileDisplayName": "Dyson Beauty",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dysonbeauty/pfp.webp",
+      "url": "https://www.instagram.com/reel/DfXlEYqDc_G/",
+      "embedUrl": "https://www.instagram.com/reel/DfXlEYqDc_G/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfXlEYqDc_G/thumbnail.webp",
+      "title": null,
+      "caption": "This season, I don’t want silk duvet sets or designer candles.\n\nThe only thing on my wish list is a Dyson Airwrap i.d.™ multi-styler. With over 11 litres per second of airflow, for precision-styling without extreme heat. And anti-snag loop bristles, that feel comfortable on my scalp. \n\nIn special edition Plum and copper. Is that too much to ask?\n\n#Dyson #DysonBeauty #PlumCopper #Gifting #Wishlists",
+      "publishedAt": "2026-11-06T08:00:04.000Z",
+      "durationSeconds": 15.017,
+      "viewsCount": 66814181,
+      "likesCount": 24143,
+      "commentsCount": 59,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "posted by @dysonbeauty"
+      ],
+      "matchLine": {
+        "text": "All I want is over 11 liters per second of airflow. Powerful airflow. 11 liters. Anti-snake blue bristles. In plum. Plum. Plum. And copper. All I want is a Dyson Airwrap ID.",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_82fb8d3ab17f448ea5cc66a78237",
+      "platform": "instagram",
+      "platformId": "DfuU-5BRylh",
+      "profileHandle": "dyson_pl",
+      "profileDisplayName": "Dyson Polska",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dyson_pl/pfp.webp",
+      "url": "https://www.instagram.com/reel/DfuU-5BRylh/",
+      "embedUrl": "https://www.instagram.com/reel/DfuU-5BRylh/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfuU-5BRylh/thumbnail.webp",
+      "title": null,
+      "caption": "W tym sezonie zamiast jedwabnej pościeli i designerskich świec wybieram coś innego.\n\nWszystko czego pragnę, to...\nMultistyler Dyson Airwrap i.d.™. Przepływ ponad 11 litrów powietrza na sekundę zapewnia precyzyjną stylizację bez ekstremalnie wysokiej temperatury. Szczotka zapobiegająca plątaniu włosów ogranicza zahaczanie i jest przyjemna dla skóry głowy.\n\nTeraz w limitowanej kolekcji w kolorze Śliwka i Miedź.\n\nCzy proszę o zbyt wiele?",
+      "publishedAt": "2026-11-14T13:36:44.000Z",
+      "durationSeconds": 14.979,
+      "viewsCount": 33047,
+      "likesCount": 41,
+      "commentsCount": 5,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "posted by @dyson_pl"
+      ],
+      "matchLine": {
+        "text": "All I want is over 11 liters per second of airflow. Powerful airflow. 11 liters. Anti-snake blue bristles. In plum. Plum. Plum. And copper. All I want is a Dyson Airwrap ID.",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_d40f2da8a1a2e1b81887b89059ec",
+      "platform": "instagram",
+      "platformId": "DdO6hPWuTXq",
+      "profileHandle": "kellyscleankitchen",
+      "profileDisplayName": "Kelly Scott",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/kellyscleankitchen/pfp.webp",
+      "url": "https://www.instagram.com/reel/DdO6hPWuTXq/",
+      "embedUrl": "https://www.instagram.com/reel/DdO6hPWuTXq/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdO6hPWuTXq/thumbnail.webp",
+      "title": null,
+      "caption": "How I do my bouncy blowouts full tutorial is up on my YouTube!\n\nThis past year I put down my air wrap and taught myself how to do a good ole fashion blowout with a blow dryer and round brush! I had international travels where my Dyson air wrap wouldn’t work so I was determined to perfect it this way. And I was shocked that I actually like this method WAY better. Yes it is more difficult to get down, but I feel it look smoother and more defined.\n\nComment “LINK” and I will DM you the link to the full YouTube tutorial!\n\n#blowout #haircare #hairroutine",
+      "publishedAt": "2026-09-13T15:47:34.000Z",
+      "durationSeconds": 36.104,
+      "viewsCount": 78239,
+      "likesCount": 688,
+      "commentsCount": 127,
+      "match": [
+        "seen",
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": false,
+      "sponsoredReasons": [],
+      "matchLine": {
+        "text": "So I used to be team Dyson Airwrap until I taught myself how to do my own blowouts. And now there's no going back. A fresh blowout",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_bf6e3e38c81f810f91c070e5f713",
+      "platform": "tiktok",
+      "platformId": "7709168067066203415",
+      "profileHandle": "dyson_pl",
+      "profileDisplayName": "Dyson Polska",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/dyson_pl/pfp.webp",
+      "url": "https://www.tiktok.com/@dyson_pl/video/7709168067066203415",
+      "embedUrl": "https://www.tiktok.com/player/v1/7709168067066203415",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7709168067066203415/thumbnail.webp",
+      "title": null,
+      "caption": "Proszę, w tym roku bez kolejnych bransoletek i wisiorków - nawet tych z litego złota. Wszystko czego pragnę to...  Multistyler Dyson Airwrap Co-anda 2x™. Silnik Hyperdymium™ 2 zapewnia moc potrzebną do tworzenia loków, szybszego suszenia i uzyskiwania idealnych fryzur. Specjalna edycja w kolorystyce Śliwka/Miedź to wymarzony prezent - dla bliskiej osoby albo dla siebie.",
+      "publishedAt": "2026-11-17T15:49:31.000Z",
+      "durationSeconds": 0,
+      "viewsCount": 271000,
+      "likesCount": 37,
+      "commentsCount": 0,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "posted by @dyson_pl"
+      ],
+      "matchLine": {
+        "text": "All I want is... Pressure. Hyperdemia motor. Hyperdemia motor. Spinning up to 140,000 RPM. 140,000. In plum. Plum. In copper. All I want is a Dyson Airwrap Coanda 2X.",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_c300841e8455f8c60d09c402bcdb",
+      "platform": "instagram",
+      "platformId": "DgcqE_gTAdN",
+      "profileHandle": "theankitarai",
+      "profileDisplayName": "Ankita Rai Tiwari",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/theankitarai/pfp.webp",
+      "url": "https://www.instagram.com/reel/DgcqE_gTAdN/",
+      "embedUrl": "https://www.instagram.com/reel/DgcqE_gTAdN/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgcqE_gTAdN/thumbnail.webp",
+      "title": null,
+      "caption": "The all-new Dyson Airwrap Co-anda2x is finally here, India! 🤍\n\nAnd after trying out this latest upgrade at home, I have to say… Dyson has taken the Airwrap experience up a notch!\n\n2x air pressure, a powerful new motor and smarter styling technology. Everything you love about the Airwrap, now taken further. ✨\n\nNow tell me, are you ready for your next hair upgrade? And what’s the first hairstyle you’d try with it? 👀\n\n@dyson_india @dysonbeauty\n\n#AirwrapCoanda2x #DysonIndia",
+      "publishedAt": "2026-12-02T13:28:31.000Z",
+      "durationSeconds": 38.765,
+      "viewsCount": 87472,
+      "likesCount": 319,
+      "commentsCount": 19,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "mentions @dyson_india",
+        "mentions @dysonbeauty"
+      ],
+      "matchLine": {
+        "text": "The Dyson Airwrap just got a 2x upgrade and I'm calling it the best airwrap ever. you",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_b8b8d841fa3ef84987024e0d91cd",
+      "platform": "instagram",
+      "platformId": "De9_w5BBWPe",
+      "profileHandle": "sallykim7",
+      "profileDisplayName": "SALLY HYUNJI KIM",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/sallykim7/pfp.webp",
+      "url": "https://www.instagram.com/reel/De9_w5BBWPe/",
+      "embedUrl": "https://www.instagram.com/reel/De9_w5BBWPe/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De9_w5BBWPe/thumbnail.webp",
+      "title": null,
+      "caption": "The perfect gift for the holidays ESP in this new limited edition plum and copper colorway!! #ad @dysonusa #DysonBeauty @sephora #sephorasquad",
+      "publishedAt": "2026-10-26T19:08:49.000Z",
+      "durationSeconds": 51.733,
+      "viewsCount": 34428,
+      "likesCount": 1044,
+      "commentsCount": 13,
+      "match": [
+        "seen",
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "#ad",
+        "mentions @dysonusa",
+        "ad"
+      ],
+      "matchLine": {
+        "text": "anything, you guys always ask me what my hair routine is and 99% of the time, it's always the Dyson Airwrap. I've been using it for years now, but I just got an upgrade. This is a new Dyson Airwrap",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_e48278e7d9a62a0e66cd82380ee8",
+      "platform": "instagram",
+      "platformId": "Dgfsp14Sa4z",
+      "profileHandle": "kanika868",
+      "profileDisplayName": "Kirandeep Kaur",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/kanika868/pfp.webp",
+      "url": "https://www.instagram.com/reel/Dgfsp14Sa4z/",
+      "embedUrl": "https://www.instagram.com/reel/Dgfsp14Sa4z/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgfsp14Sa4z/thumbnail.webp",
+      "title": null,
+      "caption": "A first look at the all-new Dyson Airwrap Co-anda2x! ✨ Loved exploring the technology, trying the attachments and experiencing the magic of effortless styling. One device, endless possibilities! 🤍 @dyson_india \n\n#DysonIndia #AirwrapCoanda2x #collaboration",
+      "publishedAt": "2026-12-03T17:51:03.000Z",
+      "durationSeconds": 44.233,
+      "viewsCount": 100106,
+      "likesCount": 4622,
+      "commentsCount": 25,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "#collaboration",
+        "mentions @dyson_india"
+      ],
+      "matchLine": {
+        "text": "landed at the Dyson launch and I'm super excited to explore what's new. Meet the all new Dyson Airwrap Kanda 2X. Doesn't it look amazing? First impressions, absolutely loving this gorgeous new",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_d00abfdb9716c4878f750d43ee86",
+      "platform": "instagram",
+      "platformId": "DgmGwEWm2ki",
+      "profileHandle": "51_east",
+      "profileDisplayName": "Fifty One East",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/51_east/pfp.webp",
+      "url": "https://www.instagram.com/reel/DgmGwEWm2ki/",
+      "embedUrl": "https://www.instagram.com/reel/DgmGwEWm2ki/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgmGwEWm2ki/thumbnail.webp",
+      "title": null,
+      "caption": "✨ .كل ما أريده هو دقة فائقة وسرعة مذهلة\n\nبفضل محرك Hyperdymium™ الذي يدور بسرعة تصل إلى 140,000 دورة في الدقيقة، أصبح جهاز Dyson Airwrap Co-anda2x™ متوفرًا الآن بإصدار جديد مذهل بلوني Plum وCopper.\n\nارتقِ بتجربة تصفيف شعرك إلى مستوى جديد.\n#فيفتي_ون_إيست \n-\nAll I want is high-speed precision. ✨ \n\nPowered by a Hyperdymium™ motor spinning up to 140,000 rpm, the Dyson Airwrap Co-anda2x™ is now available in the stunning new Plum and Copper edition.\n\nElevate your styling routine.\n#51EastBeauty #Dyson #DysonArabia",
+      "publishedAt": "2026-12-06T05:29:50.000Z",
+      "durationSeconds": 15.017,
+      "viewsCount": 49682,
+      "likesCount": 40,
+      "commentsCount": 0,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": false,
+      "sponsoredReasons": [],
+      "matchLine": {
+        "text": "All I want is... Pressure. A hyperdimia motor. A hyperdimia motor. Spinning up to 140,000 RPM. 140,000. In plum. Plum. In copper. All I want is a Dyson Airwrap Coanda 2X.",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_6636036976bdd85e05c72979caec",
+      "platform": "instagram",
+      "platformId": "DdeDMTuxrQ4",
+      "profileHandle": "gracieabercrombie",
+      "profileDisplayName": "Gracie Abercrombie",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/gracieabercrombie/pfp.webp",
+      "url": "https://www.instagram.com/reel/DdeDMTuxrQ4/",
+      "embedUrl": "https://www.instagram.com/reel/DdeDMTuxrQ4/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdeDMTuxrQ4/thumbnail.webp",
+      "title": null,
+      "caption": "Chic as freak 90s blowouts foreverrrrrr \n\n#hairhealth #90sblowout #dysonairwrap",
+      "publishedAt": "2026-09-19T12:52:57.000Z",
+      "durationSeconds": 87.444,
+      "viewsCount": 44299,
+      "likesCount": 584,
+      "commentsCount": 21,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "mentions @dysonbeauty"
+      ],
+      "matchLine": {
+        "text": "And I'm just excited now because now that I'm not living in Florida, I can actually use my Dyson Airwrap and my curls last and it just makes my hair look so much thicker. I'm actually going to the",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_bd6f7023166cfe44088ea9097542",
+      "platform": "instagram",
+      "platformId": "DgfGttoILoK",
+      "profileHandle": "sassyshifsays",
+      "profileDisplayName": "Shifa Merchant",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/sassyshifsays/pfp.webp",
+      "url": "https://www.instagram.com/reel/DgfGttoILoK/",
+      "embedUrl": "https://www.instagram.com/reel/DgfGttoILoK/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgfGttoILoK/thumbnail.webp",
+      "title": null,
+      "caption": "@dyson_india’s latest hair innovation - Say Hello to Dyson Airwrap Coanda2x 💫😻\nIt comes with 2x air pressure which delivers powerful airflow for faster drying and effortless styling, making it\neasier to achieve your desired look. Plus, it comes with multiple attachments and your festive szn hair game is about to be next level with this. Conical Coanda2x curling barrel makes curling\nfaster and easier.\nI saw the MAGIC unveil in person in #Delhi and also witnessed a Live Hair Styling Demonstration by none other than @danielcbauer ♥️\nI tried styling my hair straight and curls & loveddd the hold, that too I didn’t use any hair serum or product. \n\nMind is blownnnn. 😻♥️\n\n{Hosted}\n\n#DysonIndia #AirwrapCoanda2x #collaboration",
+      "publishedAt": "2026-12-03T12:25:18.000Z",
+      "durationSeconds": 66.5,
+      "viewsCount": 290314,
+      "likesCount": 3,
+      "commentsCount": 21,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "#collaboration",
+        "mentions @dyson_india"
+      ],
+      "matchLine": {
+        "text": "newest hair innovation. Say hello to their latest launch. A first look experience of the new Dyson Airwrap Coanda 2X. Check out the colorway and the luxe product design and finish. It also comes with",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_ef329633f0962175a4581953a3cd",
+      "platform": "tiktok",
+      "platformId": "7704721272915184910",
+      "profileHandle": "poppyandpeonies",
+      "profileDisplayName": "Poppy & Peonies",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/poppyandpeonies/pfp.webp",
+      "url": "https://www.tiktok.com/@poppyandpeonies/video/7704721272915184910",
+      "embedUrl": "https://www.tiktok.com/player/v1/7704721272915184910",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7704721272915184910/thumbnail.webp",
+      "title": null,
+      "caption": "Introducing our new Mane Character Case! Perfect for keeping your hair styling essentials organized at home or on the go 🎀💗 (P.S it's also the perfect gift under $65 for you or someone on your list 😉) #poppyandpeonies #hairaccessories #hairtok #giftideasforher",
+      "publishedAt": "2026-11-05T17:00:00.000Z",
+      "durationSeconds": 29,
+      "viewsCount": 275200,
+      "likesCount": 1274,
+      "commentsCount": 82,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": false,
+      "sponsoredReasons": [],
+      "matchLine": {
+        "text": "case. And if you are someone who travels or you need to organize your hair straightener, your Dyson Airwrap, your hairdryer, your curling iron, this is for you. Let me show you inside. Okay, check out",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_679b3640e376b7db1c729f098b4d",
+      "platform": "instagram",
+      "platformId": "DelhL8cBP2r",
+      "profileHandle": "nishita_baruah",
+      "profileDisplayName": "Nishita Baruah | Fashion, Beauty & Lifestyle",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/nishita_baruah/pfp.webp",
+      "url": "https://www.instagram.com/reel/DelhL8cBP2r/",
+      "embedUrl": "https://www.instagram.com/reel/DelhL8cBP2r/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DelhL8cBP2r/thumbnail.webp",
+      "title": null,
+      "caption": "Whether you’re dressing up for pandal hopping or a Pujo night out, make every hair flip count! \nThis festive season, let @dyson_india help you create hair looks that turn heads, from sleek, straight styles to bouncy, salon-worthy blowouts🫶\n\n📍 Dyson Store, City Centre Mall, Guwahati\n\nDrop by to explore Dyson’s hair styling tools, try them out, and find your perfect festive look.🧚🏾\n\n#GRWMD #PujoReady #DysonAirwrapid #FestiveReady #collaboration",
+      "publishedAt": "2026-10-17T07:02:07.000Z",
+      "durationSeconds": 44.534,
+      "viewsCount": 73091,
+      "likesCount": 3,
+      "commentsCount": 15,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "#collaboration",
+        "mentions @dyson_india"
+      ],
+      "matchLine": {
+        "text": "something for my Pujo hair styling. I asked for a demo of the Dyson Air Straight and the Dyson Airwrap ID. Now finally it was time for my hair to get styled. I love how my hair went from curly",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_3df13a3c96231bc45ca3410da2fe",
+      "platform": "instagram",
+      "platformId": "DgcxHJaNom7",
+      "profileHandle": "dishabatra08",
+      "profileDisplayName": "DISHA BATRA",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dishabatra08/pfp.webp",
+      "url": "https://www.instagram.com/reel/DgcxHJaNom7/",
+      "embedUrl": "https://www.instagram.com/reel/DgcxHJaNom7/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgcxHJaNom7/thumbnail.webp",
+      "title": null,
+      "caption": "Lowkey SHOCKEDD👀⭐️ \n\nDyson dropped the BEST AIRWRAP EVERR!! Guilt-free styling, always..\n\nIt’s the Airwrap Co-anda 2X, it now has a straightener attachement and the styling is faster than before✨\n\nNow the airwrap feels complete, I can curl, straighten, smoothen and even get a voluminous bouncy blowout. Thankyou @dyson_india @dysonhairpro \n\n#AirwrapCoanda2x #DysonIndia #Collab #hairstyle",
+      "publishedAt": "2026-12-02T14:28:15.000Z",
+      "durationSeconds": 37.545,
+      "viewsCount": 204470,
+      "likesCount": 3133,
+      "commentsCount": 72,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "#collab",
+        "mentions @dyson_india",
+        "mentions @dysonhairpro"
+      ],
+      "matchLine": {
+        "text": "As a Dyson girly, I am officially shocked because what do you mean by Dyson Airwrap has a straightener attachment? It's to be Dyson's best and the most insane Airwrap launch",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_02df09436501d811c91e2016c0b6",
+      "platform": "instagram",
+      "platformId": "Dd1bMZSS3ND",
+      "profileHandle": "akshitaa.a",
+      "profileDisplayName": "AKSHITA ROHILLA",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/akshitaa.a/pfp.webp",
+      "url": "https://www.instagram.com/reel/Dd1bMZSS3ND/",
+      "embedUrl": "https://www.instagram.com/reel/Dd1bMZSS3ND/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd1bMZSS3ND/thumbnail.webp",
+      "title": null,
+      "caption": "Nothing quite compares to a first, My First Dyson 🩵🥂🫶🏻 \nFeeling a 11/10 with her by my side😚\n\n#DysonBeauty #Airwrapid #MyFirstDyson #Dyson India # Collaboration\n\n @dyson_india @dysonbeauty",
+      "publishedAt": "2026-09-28T14:47:51.000Z",
+      "durationSeconds": 51.2,
+      "viewsCount": 20349,
+      "likesCount": 546,
+      "commentsCount": 10,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "mentions @dyson_india",
+        "mentions @dysonbeauty"
+      ],
+      "matchLine": {
+        "text": "Happy birthday to me! I got the Dyson Airwrap ID for myself! I have waited so long for this! I'm so overstimulated right now, it's not even",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_b45d29e05cfdeeb823270142cde5",
+      "platform": "instagram",
+      "platformId": "DgiMmfXoMGe",
+      "profileHandle": "jennyreimold",
+      "profileDisplayName": "Jenny Reimold",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/jennyreimold/pfp.webp",
+      "url": "https://www.instagram.com/p/DgiMmfXoMGe/",
+      "embedUrl": "https://www.instagram.com/p/DgiMmfXoMGe/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgiMmfXoMGe/thumbnail.webp",
+      "title": null,
+      "caption": "Part 2 of my gifting Super Bowl... the TEEN GIRL GIFT GUIDE!! Note that most of this is on sale right now including the Air Wrap, low-rise jeans and the photo hanger! \n\nComment LINKS to shop for the girls who want it all !",
+      "publishedAt": "2026-12-04T17:03:36.000Z",
+      "durationSeconds": 10.333,
+      "viewsCount": null,
+      "likesCount": 994,
+      "commentsCount": 2250,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": false,
+      "sponsoredReasons": [],
+      "matchLine": {
+        "text": "less expensive, and it's pink. For more of a big ticket gift, my girls are asking for the Dyson Airwrap. Normally I wouldn't buy it full price, but it is like $150 off today on Sephora if that helps.",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    },
+    {
+      "id": "cnt_dea8f734a22dfb631a383d39ed8a",
+      "platform": "instagram",
+      "platformId": "DgYL0kPxSA3",
+      "profileHandle": "dyson_india",
+      "profileDisplayName": "Dyson India",
+      "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dyson_india/pfp.webp",
+      "url": "https://www.instagram.com/reel/DgYL0kPxSA3/",
+      "embedUrl": "https://www.instagram.com/reel/DgYL0kPxSA3/embed/",
+      "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYL0kPxSA3/thumbnail.webp",
+      "title": null,
+      "caption": "Power up every style with Airwrap Co-anda2x™. \n\nOur most powerful multi-styler, to dry, curl, wave, straighten, smooth, and volumize.\n\nFaster drying. Better curling. Straighter styles. \n\n#AirwrapCoanda2x #DysonIndia #DysonBeauty",
+      "publishedAt": "2026-12-01T08:30:03.000Z",
+      "durationSeconds": 28.01,
+      "viewsCount": 82034,
+      "likesCount": 1047,
+      "commentsCount": 114,
+      "match": [
+        "mentioned"
+      ],
+      "visualScore": null,
+      "sponsored": true,
+      "sponsoredReasons": [
+        "posted by @dyson_india"
+      ],
+      "matchLine": {
+        "text": "The new Dyson Airwrap Coanda 2X with 2 times more air pressure, dries faster in less time, straightens your hair",
+        "source": "transcript",
+        "startSeconds": null
+      },
+      "frames": []
+    }
   ],
-  "visualDescription": "A video frame of a Dyson Airwrap multi-styler with its curved barrel attachments being wrapped around sections of hair in a bathroom or vanity setting.",
-  "isVideoHunt": false,
-  "keyPhrases": [
-   "Dyson Airwrap",
-   "Airwrap tutorial",
-   "hair wrap styling"
-  ]
- },
- "pinned": {
-  "id": "cnt_b6cf2a4e167f3649272a8f09c7be",
-  "platform": "instagram",
-  "platformId": "DeKbutVJFqD",
-  "profileHandle": "cnnunderscored",
-  "profileDisplayName": "CNN Underscored",
-  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/cnnunderscored/pfp.webp",
-  "url": "https://www.instagram.com/reel/DeKbutVJFqD/",
-  "embedUrl": "https://www.instagram.com/reel/DeKbutVJFqD/embed/",
-  "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeKbutVJFqD/thumbnail.webp",
-  "title": null,
-  "caption": "Comment SHOP and we’ll send you the Airwrap Prime Day deal! \n\nWondering whether the Dyson Airwrap or the new Dyson Airsmooth is worth your money? 👀 We put them head-to-head to see who should buy which tool. And if you’ve had your eye on the Airwrap, it’s currently on sale for Prime Big Deal Days. ✨",
-  "publishedAt": "2026-10-06T18:31:50.000Z",
-  "durationSeconds": 13.5,
-  "viewsCount": 109595,
-  "likesCount": 251,
-  "commentsCount": 80,
-  "match": [
-   "seen",
-   "mentioned"
-  ],
-  "visualScore": 0.9130645394325256,
-  "sponsored": false,
-  "sponsoredReasons": [],
-  "matchLine": {
-   "text": "$650 Dyson Airwrap versus the $250 Dyson AirSmooth. I started with my hair about 70% dry and used both on high. The Airwrap pulled more at my hair but made a bouncier curl at the end. The AirSmooth glided way more easily but overall the blowout was a little bit more flat. Which would you buy?",
-   "source": "transcript",
-   "startSeconds": 0
-  },
-  "frames": [
-   {
-    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeKbutVJFqD/1_1.40.b53acaaf6f7b3739c5ff1749ab2ec0c7.2668822_2722723.webp",
-    "timestampSeconds": 1.4,
-    "visualScore": 0.8651390075683594
-   },
-   {
-    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeKbutVJFqD/2_3.20.b53acaaf6f7b3739c5ff1749ab2ec0c7.2722724_2781501.webp",
-    "timestampSeconds": 3.2,
-    "visualScore": 0.8301023244857788
-   },
-   {
-    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeKbutVJFqD/3_5.40.b53acaaf6f7b3739c5ff1749ab2ec0c7.2781502_2830597.webp",
-    "timestampSeconds": 5.4,
-    "visualScore": 0.9130645394325256
-   },
-   {
-    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeKbutVJFqD/4_7.40.b53acaaf6f7b3739c5ff1749ab2ec0c7.2830598_2878881.webp",
-    "timestampSeconds": 7.4,
-    "visualScore": 0.6500034332275391
-   },
-   {
-    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeKbutVJFqD/5_8.80.b53acaaf6f7b3739c5ff1749ab2ec0c7.2878882_2918807.webp",
-    "timestampSeconds": 8.8,
-    "visualScore": null
-   }
-  ]
- },
- "matches": [
-  {
-   "id": "cnt_9c34e232a8dd4bc1fefb4c4a2988",
-   "platform": "instagram",
-   "platformId": "Dd7hQjbGGru",
-   "profileHandle": "rebeccakennedynyc",
-   "profileDisplayName": "Rebecca Kennedy: RKsolid",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/rebeccakennedynyc/pfp.webp",
-   "url": "https://www.instagram.com/reel/Dd7hQjbGGru/",
-   "embedUrl": "https://www.instagram.com/reel/Dd7hQjbGGru/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd7hQjbGGru/thumbnail.webp",
-   "title": null,
-   "caption": "Me 🤝 my @dyson airwrap 🤝 the round brush attachment\nㅤ\nTruly, what's not to love about it! 30-minutes (or less somtimes) and a full voluminous blow out. I love my blow driers, dont get me wrong, but this is my favorite tried and true product.\nㅤ\nTBH might even try it on @andyspeer hair it's that good👀",
-   "publishedAt": "2026-09-30T23:31:26.000Z",
-   "durationSeconds": 36.617,
-   "viewsCount": 80657,
-   "likesCount": 653,
-   "commentsCount": 39,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": 0.6969197988510132,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "mentions @dyson"
-   ],
-   "matchLine": {
-    "text": "People be hating on the Dyson Airwrap.",
-    "source": "transcript",
-    "startSeconds": 0.007
-   },
-   "frames": [
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd7hQjbGGru/1_1.53.f145d1c86e0e037b38194a82e3bbd251.797026_844279.webp",
-     "timestampSeconds": 1.53,
-     "visualScore": 0.6969197988510132
+  "verdict": {
+    "status": "ok",
+    "line": "Mostly yes: creators love the styling results, though one older unit keeps breaking and it pulls hair.",
+    "tone": "good",
+    "creators": {
+      "score": 81,
+      "source": "oriane",
+      "sampleSize": 22
     },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd7hQjbGGru/2_5.10.f145d1c86e0e037b38194a82e3bbd251.844280_877571.webp",
-     "timestampSeconds": 5.1,
-     "visualScore": null
+    "comments": {
+      "score": 82,
+      "source": "oriane",
+      "sampleSize": 8
     },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd7hQjbGGru/3_15.50.f145d1c86e0e037b38194a82e3bbd251.877572_910977.webp",
-     "timestampSeconds": 15.5,
-     "visualScore": null
+    "split": {
+      "organic": {
+        "videos": 6,
+        "views": 537016,
+        "creatorsScore": 70
+      },
+      "sponsored": {
+        "videos": 16,
+        "views": 68568195,
+        "creatorsScore": 94
+      }
     },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd7hQjbGGru/4_21.63.f145d1c86e0e037b38194a82e3bbd251.910978_942559.webp",
-     "timestampSeconds": 21.63,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd7hQjbGGru/5_27.80.f145d1c86e0e037b38194a82e3bbd251.942560_976457.webp",
-     "timestampSeconds": 27.8,
-     "visualScore": null
+    "pros": [
+      {
+        "text": "Favorite way to blow dry hair",
+        "quote": "It is hands down my favorite way to blow dry my hair.",
+        "videoId": "cnt_9c34e232a8dd4bc1fefb4c4a2988",
+        "profileHandle": "rebeccakennedynyc",
+        "platform": "instagram",
+        "source": "transcript",
+        "timestampSeconds": 1.947,
+        "url": "https://www.instagram.com/reel/Dd7hQjbGGru/"
+      },
+      {
+        "text": "Makes a bouncier curl",
+        "quote": "made a bouncier curl at the end",
+        "videoId": "cnt_b6cf2a4e167f3649272a8f09c7be",
+        "profileHandle": "cnnunderscored",
+        "platform": "instagram",
+        "source": "transcript",
+        "timestampSeconds": 0,
+        "url": "https://www.instagram.com/reel/DeKbutVJFqD/"
+      },
+      {
+        "text": "Good for volume",
+        "quote": "you would really like it too for volume",
+        "videoId": "cnt_9c34e232a8dd4bc1fefb4c4a2988",
+        "profileHandle": "rebeccakennedynyc",
+        "platform": "instagram",
+        "source": "transcript",
+        "timestampSeconds": 33.147,
+        "url": "https://www.instagram.com/reel/Dd7hQjbGGru/"
+      }
+    ],
+    "cons": [
+      {
+        "text": "Older unit constantly breaks",
+        "quote": "eight year old dyson air wrap that constantly breaks",
+        "videoId": "cnt_29ca000378009250bcfd7da27ea1",
+        "profileHandle": "gemmaalster",
+        "platform": "tiktok",
+        "source": "transcript",
+        "timestampSeconds": 50.24,
+        "url": "https://www.tiktok.com/@gemmaalster/video/7706175287368682774"
+      },
+      {
+        "text": "Pulled more at hair",
+        "quote": "The Airwrap pulled more at my hair",
+        "videoId": "cnt_b6cf2a4e167f3649272a8f09c7be",
+        "profileHandle": "cnnunderscored",
+        "platform": "instagram",
+        "source": "transcript",
+        "timestampSeconds": 0,
+        "url": "https://www.instagram.com/reel/DeKbutVJFqD/"
+      },
+      {
+        "text": "Costs far more than AirSmooth",
+        "quote": "$650 Dyson Airwrap versus the $250 Dyson AirSmooth",
+        "videoId": "cnt_b6cf2a4e167f3649272a8f09c7be",
+        "profileHandle": "cnnunderscored",
+        "platform": "instagram",
+        "source": "transcript",
+        "timestampSeconds": 0,
+        "url": "https://www.instagram.com/reel/DeKbutVJFqD/"
+      }
+    ],
+    "totals": {
+      "videos": 22,
+      "views": 69105211
     }
-   ]
   },
-  {
-   "id": "cnt_29ca000378009250bcfd7da27ea1",
-   "platform": "tiktok",
-   "platformId": "7706175287368682774",
-   "profileHandle": "gemmaalster",
-   "profileDisplayName": "Gemmaalster",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/gemmaalster/pfp.webp",
-   "url": "https://www.tiktok.com/@gemmaalster/video/7706175287368682774",
-   "embedUrl": "https://www.tiktok.com/player/v1/7706175287368682774",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7706175287368682774/thumbnail.webp",
-   "title": null,
-   "caption": "DYSON AIRWRAP 150,000 GIVEAWAY 🩷 Later this week I’ll be launching my giveaway on the other app and one of you is going to win a brand-new pink Dyson Airwrap i.d.! 150,000 of you 🥹 I honestly still can’t get my head around that. I feel so happy and ridiculously lucky that I get to do this as my job. Every time you watch a video, send me a message or tell me I made you laugh on a day you needed it, it reminds me how much I love what I do. Thank you for being here and making this possible for me. I use my Airwrap every single day, so when I thought about what I’d actually love to give back to one of you, this was the first thing that came to mind. And obviously it had to be pink 💕 Keep an eye out later this week for the giveaway post and all the details on how to enter! I’m running this giveaway independently, with no sponsorship or affiliation with Dyson or Instagram.",
-   "publishedAt": "2026-11-09T14:16:01.000Z",
-   "durationSeconds": 81,
-   "viewsCount": 24300,
-   "likesCount": 1081,
-   "commentsCount": 249,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": 0.6298390030860901,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "this i don't even have this i have got an eight year old dyson air wrap that constantly breaks",
-    "source": "transcript",
-    "startSeconds": 50.24
-   },
-   "frames": [
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/1_2.83.1eda6eda67f86409297e36ebb0bb4710.252432_297429.webp",
-     "timestampSeconds": 2.83,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/2_6.83.1eda6eda67f86409297e36ebb0bb4710.297430_331465.webp",
-     "timestampSeconds": 6.83,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/4_37.20.1eda6eda67f86409297e36ebb0bb4710.369004_407239.webp",
-     "timestampSeconds": 37.2,
-     "visualScore": 0.6298390030860901
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/5_51.80.1eda6eda67f86409297e36ebb0bb4710.407240_446073.webp",
-     "timestampSeconds": 51.8,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/7_59.40.1eda6eda67f86409297e36ebb0bb4710.487286_526337.webp",
-     "timestampSeconds": 59.4,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/8_71.23.1eda6eda67f86409297e36ebb0bb4710.526338_564607.webp",
-     "timestampSeconds": 71.23,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/10_79.00.1eda6eda67f86409297e36ebb0bb4710.602060_636615.webp",
-     "timestampSeconds": 79,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7706175287368682774/11_79.80.1eda6eda67f86409297e36ebb0bb4710.636616_640685.webp",
-     "timestampSeconds": 79.8,
-     "visualScore": null
-    }
-   ]
+  "product": {
+    "url": "https://www.dyson.com/hair-care/hair-stylers/airwrap/complete-long-nickel-copper",
+    "site": "dyson.com",
+    "official": true,
+    "name": "Dyson Airwrap™ multi-styler and dryer Straight+Wavy (Nickel/Copper)",
+    "price": 599.99,
+    "currency": "USD",
+    "regularPrice": null,
+    "availability": "out_of_stock"
   },
-  {
-   "id": "cnt_a64e96b0810905a4b88b4b59fbc4",
-   "platform": "instagram",
-   "platformId": "Dd0ylfwgROI",
-   "profileHandle": "dyson_it",
-   "profileDisplayName": "Dyson Italia",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dyson_it/pfp.webp",
-   "url": "https://www.instagram.com/reel/Dd0ylfwgROI/",
-   "embedUrl": "https://www.instagram.com/reel/Dd0ylfwgROI/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd0ylfwgROI/thumbnail.webp",
-   "title": null,
-   "caption": "Valorizza ogni styling con Dyson Airwrap Co-anda2x™.​\n​​\nIl nostro multi-styler più potente, per asciugare, creare ricci e onde, lisciare, definire e donare volume.​\n​\n​Ricci più definiti. Asciugatura più rapida. Styling più lisci.​\n\n#Dyson #DysonBeauty #DysonAirwrap #Airwrap​",
-   "publishedAt": "2026-09-28T08:48:00.000Z",
-   "durationSeconds": 15.018,
-   "viewsCount": 26135,
-   "likesCount": 232,
-   "commentsCount": 25,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": 0.8156872987747192,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "posted by @dyson_it"
-   ],
-   "matchLine": {
-    "text": "The Dyson Airwrap Coanda 2X dries faster, curls with more tension and hold,",
-    "source": "transcript",
-    "startSeconds": 0.031
-   },
-   "frames": [
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/1_2.38.0f3f6a59b7456e05ccb412cc8f5edc6f.1958414_1985311.webp",
-     "timestampSeconds": 2.38,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/5_3.50.0f3f6a59b7456e05ccb412cc8f5edc6f.2069096_2106335.webp",
-     "timestampSeconds": 3.5,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/10_4.17.0f3f6a59b7456e05ccb412cc8f5edc6f.2156704_2170281.webp",
-     "timestampSeconds": 4.17,
-     "visualScore": 0.8156872987747192
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/12_5.46.0f3f6a59b7456e05ccb412cc8f5edc6f.2185722_2233649.webp",
-     "timestampSeconds": 5.46,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/16_7.88.0f3f6a59b7456e05ccb412cc8f5edc6f.2339354_2373713.webp",
-     "timestampSeconds": 7.88,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/20_11.04.0f3f6a59b7456e05ccb412cc8f5edc6f.2468258_2494271.webp",
-     "timestampSeconds": 11.04,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/23_12.17.0f3f6a59b7456e05ccb412cc8f5edc6f.2568216_2594291.webp",
-     "timestampSeconds": 12.17,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/Dd0ylfwgROI/27_13.71.0f3f6a59b7456e05ccb412cc8f5edc6f.2669156_2673171.webp",
-     "timestampSeconds": 13.71,
-     "visualScore": null
-    }
-   ]
-  },
-  {
-   "id": "cnt_8f293555a24843dc7f188bf15ec6",
-   "platform": "instagram",
-   "platformId": "DgeZNO4t3ic",
-   "profileHandle": "kinjalshuklabhanushali",
-   "profileDisplayName": "Kinjal Mahesh Bhanushali",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/kinjalshuklabhanushali/pfp.webp",
-   "url": "https://www.instagram.com/reel/DgeZNO4t3ic/",
-   "embedUrl": "https://www.instagram.com/reel/DgeZNO4t3ic/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgeZNO4t3ic/thumbnail.webp",
-   "title": null,
-   "caption": "Okay, my hair has options now and I’m clearly going to use ALL of them! 💜 The new Dyson Airwrap Co-anda2x™️ is here to make every hair mood happen. Curls, waves or sleek hair? Pick my next hair era in the comments!\n\n@dyson_india @dyson",
-   "publishedAt": "2026-12-03T05:43:42.000Z",
-   "durationSeconds": 30.903,
-   "viewsCount": 320654,
-   "likesCount": 3,
-   "commentsCount": 12,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": 0.7949011921882629,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "mentions @dyson_india",
-    "mentions @dyson"
-   ],
-   "matchLine": {
-    "text": "If you have been thinking to upgrade your Dyson Airwrap, now is the time because the new Dyson Airwrap",
-    "source": "transcript",
-    "startSeconds": 0
-   },
-   "frames": [
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/1_2.20.6a1d8637ee93a6ed5ac4e3ab84a95b75.651180_693917.webp",
-     "timestampSeconds": 2.2,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/3_5.80.6a1d8637ee93a6ed5ac4e3ab84a95b75.726200_740059.webp",
-     "timestampSeconds": 5.8,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/6_9.40.6a1d8637ee93a6ed5ac4e3ab84a95b75.812140_849727.webp",
-     "timestampSeconds": 9.4,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/8_12.40.6a1d8637ee93a6ed5ac4e3ab84a95b75.885630_958673.webp",
-     "timestampSeconds": 12.4,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/10_15.20.6a1d8637ee93a6ed5ac4e3ab84a95b75.1019820_1054653.webp",
-     "timestampSeconds": 15.2,
-     "visualScore": 0.707622766494751
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/12_20.80.6a1d8637ee93a6ed5ac4e3ab84a95b75.1099432_1142463.webp",
-     "timestampSeconds": 20.8,
-     "visualScore": 0.7949011921882629
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/15_25.80.6a1d8637ee93a6ed5ac4e3ab84a95b75.1212656_1229975.webp",
-     "timestampSeconds": 25.8,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgeZNO4t3ic/17_29.80.6a1d8637ee93a6ed5ac4e3ab84a95b75.1271146_1272849.webp",
-     "timestampSeconds": 29.8,
-     "visualScore": null
-    }
-   ]
-  },
-  {
-   "id": "cnt_a34d569aa56ce2923a81c849af28",
-   "platform": "instagram",
-   "platformId": "DgfNy7Sy2Bs",
-   "profileHandle": "chandnigirdhar",
-   "profileDisplayName": "Chandni Girdhar",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/chandnigirdhar/pfp.webp",
-   "url": "https://www.instagram.com/reel/DgfNy7Sy2Bs/",
-   "embedUrl": "https://www.instagram.com/reel/DgfNy7Sy2Bs/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgfNy7Sy2Bs/thumbnail.webp",
-   "title": null,
-   "caption": "Good hair days, just got an upgrade! ✨ Meet the new @dyson_india @dysonbeauty Airwrap Co-anda2x — where innovation meets effortless styling , the best upgrade I ever needed & this is your sign to take this beauty home too 🎀\n\n#AirwrapCoanda2x #DysonIndia #chandnigirdhar \n\nDyson Airwrap Co-anda2x, Dyson hair styling, latest Dyson Airwrap launch, multi-styler hair tool, Coanda technology, frizz-free hair styling, salon-like blowout at home, effortless curls, voluminous blowout, smooth shiny hair, luxury haircare, hair styling routine, Dyson beauty India, Dyson Airwrap review, heat-controlled hair styling, everyday hair transformation.",
-   "publishedAt": "2026-12-03T13:20:41.000Z",
-   "durationSeconds": 40.799,
-   "viewsCount": 85958,
-   "likesCount": 775,
-   "commentsCount": 61,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": 0.6853678822517395,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "mentions @dyson_india",
-    "mentions @dysonbeauty"
-   ],
-   "matchLine": {
-    "text": "needed by Dyson. I don't think Dyson Airwrap could get any better and here we are introducing",
-    "source": "transcript",
-    "startSeconds": 6.2
-   },
-   "frames": [
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/2_2.00.936ec47f7b4606c095623b1b4b7fae23.1552288_1573563.webp",
-     "timestampSeconds": 2,
-     "visualScore": 0.6853678822517395
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/7_8.40.936ec47f7b4606c095623b1b4b7fae23.1656410_1672751.webp",
-     "timestampSeconds": 8.4,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/13_14.60.936ec47f7b4606c095623b1b4b7fae23.1762406_1787611.webp",
-     "timestampSeconds": 14.6,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/19_18.80.936ec47f7b4606c095623b1b4b7fae23.1905240_1920381.webp",
-     "timestampSeconds": 18.8,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/24_23.60.936ec47f7b4606c095623b1b4b7fae23.2005482_2024935.webp",
-     "timestampSeconds": 23.6,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/30_29.00.936ec47f7b4606c095623b1b4b7fae23.2181646_2221733.webp",
-     "timestampSeconds": 29,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/36_35.00.936ec47f7b4606c095623b1b4b7fae23.2364036_2399931.webp",
-     "timestampSeconds": 35,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgfNy7Sy2Bs/42_40.60.936ec47f7b4606c095623b1b4b7fae23.2481844_2488509.webp",
-     "timestampSeconds": 40.6,
-     "visualScore": null
-    }
-   ]
-  },
-  {
-   "id": "cnt_ecc515c463f783afa021e689de94",
-   "platform": "instagram",
-   "platformId": "DfXlEYqDc_G",
-   "profileHandle": "dysonbeauty",
-   "profileDisplayName": "Dyson Beauty",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dysonbeauty/pfp.webp",
-   "url": "https://www.instagram.com/reel/DfXlEYqDc_G/",
-   "embedUrl": "https://www.instagram.com/reel/DfXlEYqDc_G/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfXlEYqDc_G/thumbnail.webp",
-   "title": null,
-   "caption": "This season, I don’t want silk duvet sets or designer candles.\n\nThe only thing on my wish list is a Dyson Airwrap i.d.™ multi-styler. With over 11 litres per second of airflow, for precision-styling without extreme heat. And anti-snag loop bristles, that feel comfortable on my scalp. \n\nIn special edition Plum and copper. Is that too much to ask?\n\n#Dyson #DysonBeauty #PlumCopper #Gifting #Wishlists",
-   "publishedAt": "2026-11-06T08:00:04.000Z",
-   "durationSeconds": 15.017,
-   "viewsCount": 66814181,
-   "likesCount": 24143,
-   "commentsCount": 59,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "posted by @dysonbeauty"
-   ],
-   "matchLine": {
-    "text": "All I want is over 11 liters per second of airflow. Powerful airflow. 11 liters. Anti-snake blue bristles. In plum. Plum. Plum. And copper. All I want is a Dyson Airwrap ID.",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_82fb8d3ab17f448ea5cc66a78237",
-   "platform": "instagram",
-   "platformId": "DfuU-5BRylh",
-   "profileHandle": "dyson_pl",
-   "profileDisplayName": "Dyson Polska",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dyson_pl/pfp.webp",
-   "url": "https://www.instagram.com/reel/DfuU-5BRylh/",
-   "embedUrl": "https://www.instagram.com/reel/DfuU-5BRylh/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfuU-5BRylh/thumbnail.webp",
-   "title": null,
-   "caption": "W tym sezonie zamiast jedwabnej pościeli i designerskich świec wybieram coś innego.\n\nWszystko czego pragnę, to...\nMultistyler Dyson Airwrap i.d.™. Przepływ ponad 11 litrów powietrza na sekundę zapewnia precyzyjną stylizację bez ekstremalnie wysokiej temperatury. Szczotka zapobiegająca plątaniu włosów ogranicza zahaczanie i jest przyjemna dla skóry głowy.\n\nTeraz w limitowanej kolekcji w kolorze Śliwka i Miedź.\n\nCzy proszę o zbyt wiele?",
-   "publishedAt": "2026-11-14T13:36:44.000Z",
-   "durationSeconds": 14.979,
-   "viewsCount": 33047,
-   "likesCount": 41,
-   "commentsCount": 5,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "posted by @dyson_pl"
-   ],
-   "matchLine": {
-    "text": "All I want is over 11 liters per second of airflow. Powerful airflow. 11 liters. Anti-snake blue bristles. In plum. Plum. Plum. And copper. All I want is a Dyson Airwrap ID.",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_d40f2da8a1a2e1b81887b89059ec",
-   "platform": "instagram",
-   "platformId": "DdO6hPWuTXq",
-   "profileHandle": "kellyscleankitchen",
-   "profileDisplayName": "Kelly Scott",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/kellyscleankitchen/pfp.webp",
-   "url": "https://www.instagram.com/reel/DdO6hPWuTXq/",
-   "embedUrl": "https://www.instagram.com/reel/DdO6hPWuTXq/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdO6hPWuTXq/thumbnail.webp",
-   "title": null,
-   "caption": "How I do my bouncy blowouts full tutorial is up on my YouTube!\n\nThis past year I put down my air wrap and taught myself how to do a good ole fashion blowout with a blow dryer and round brush! I had international travels where my Dyson air wrap wouldn’t work so I was determined to perfect it this way. And I was shocked that I actually like this method WAY better. Yes it is more difficult to get down, but I feel it look smoother and more defined.\n\nComment “LINK” and I will DM you the link to the full YouTube tutorial!\n\n#blowout #haircare #hairroutine",
-   "publishedAt": "2026-09-13T15:47:34.000Z",
-   "durationSeconds": 36.104,
-   "viewsCount": 78239,
-   "likesCount": 688,
-   "commentsCount": 127,
-   "match": [
-    "seen",
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "So I used to be team Dyson Airwrap until I taught myself how to do my own blowouts. And now there's no going back. A fresh blowout",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_bf6e3e38c81f810f91c070e5f713",
-   "platform": "tiktok",
-   "platformId": "7709168067066203415",
-   "profileHandle": "dyson_pl",
-   "profileDisplayName": "Dyson Polska",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/dyson_pl/pfp.webp",
-   "url": "https://www.tiktok.com/@dyson_pl/video/7709168067066203415",
-   "embedUrl": "https://www.tiktok.com/player/v1/7709168067066203415",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7709168067066203415/thumbnail.webp",
-   "title": null,
-   "caption": "Proszę, w tym roku bez kolejnych bransoletek i wisiorków - nawet tych z litego złota. Wszystko czego pragnę to...  Multistyler Dyson Airwrap Co-anda 2x™. Silnik Hyperdymium™ 2 zapewnia moc potrzebną do tworzenia loków, szybszego suszenia i uzyskiwania idealnych fryzur. Specjalna edycja w kolorystyce Śliwka/Miedź to wymarzony prezent - dla bliskiej osoby albo dla siebie.",
-   "publishedAt": "2026-11-17T15:49:31.000Z",
-   "durationSeconds": 0,
-   "viewsCount": 271000,
-   "likesCount": 37,
-   "commentsCount": 0,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "posted by @dyson_pl"
-   ],
-   "matchLine": {
-    "text": "All I want is... Pressure. Hyperdemia motor. Hyperdemia motor. Spinning up to 140,000 RPM. 140,000. In plum. Plum. In copper. All I want is a Dyson Airwrap Coanda 2X.",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_c300841e8455f8c60d09c402bcdb",
-   "platform": "instagram",
-   "platformId": "DgcqE_gTAdN",
-   "profileHandle": "theankitarai",
-   "profileDisplayName": "Ankita Rai Tiwari",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/theankitarai/pfp.webp",
-   "url": "https://www.instagram.com/reel/DgcqE_gTAdN/",
-   "embedUrl": "https://www.instagram.com/reel/DgcqE_gTAdN/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgcqE_gTAdN/thumbnail.webp",
-   "title": null,
-   "caption": "The all-new Dyson Airwrap Co-anda2x is finally here, India! 🤍\n\nAnd after trying out this latest upgrade at home, I have to say… Dyson has taken the Airwrap experience up a notch!\n\n2x air pressure, a powerful new motor and smarter styling technology. Everything you love about the Airwrap, now taken further. ✨\n\nNow tell me, are you ready for your next hair upgrade? And what’s the first hairstyle you’d try with it? 👀\n\n@dyson_india @dysonbeauty\n\n#AirwrapCoanda2x #DysonIndia",
-   "publishedAt": "2026-12-02T13:28:31.000Z",
-   "durationSeconds": 38.765,
-   "viewsCount": 87472,
-   "likesCount": 319,
-   "commentsCount": 19,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "mentions @dyson_india",
-    "mentions @dysonbeauty"
-   ],
-   "matchLine": {
-    "text": "The Dyson Airwrap just got a 2x upgrade and I'm calling it the best airwrap ever. you",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_b8b8d841fa3ef84987024e0d91cd",
-   "platform": "instagram",
-   "platformId": "De9_w5BBWPe",
-   "profileHandle": "sallykim7",
-   "profileDisplayName": "SALLY HYUNJI KIM",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/sallykim7/pfp.webp",
-   "url": "https://www.instagram.com/reel/De9_w5BBWPe/",
-   "embedUrl": "https://www.instagram.com/reel/De9_w5BBWPe/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De9_w5BBWPe/thumbnail.webp",
-   "title": null,
-   "caption": "The perfect gift for the holidays ESP in this new limited edition plum and copper colorway!! #ad @dysonusa #DysonBeauty @sephora #sephorasquad",
-   "publishedAt": "2026-10-26T19:08:49.000Z",
-   "durationSeconds": 51.733,
-   "viewsCount": 34428,
-   "likesCount": 1044,
-   "commentsCount": 13,
-   "match": [
-    "seen",
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "#ad",
-    "mentions @dysonusa",
-    "ad"
-   ],
-   "matchLine": {
-    "text": "anything, you guys always ask me what my hair routine is and 99% of the time, it's always the Dyson Airwrap. I've been using it for years now, but I just got an upgrade. This is a new Dyson Airwrap",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_e48278e7d9a62a0e66cd82380ee8",
-   "platform": "instagram",
-   "platformId": "Dgfsp14Sa4z",
-   "profileHandle": "kanika868",
-   "profileDisplayName": "Kirandeep Kaur",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/kanika868/pfp.webp",
-   "url": "https://www.instagram.com/reel/Dgfsp14Sa4z/",
-   "embedUrl": "https://www.instagram.com/reel/Dgfsp14Sa4z/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgfsp14Sa4z/thumbnail.webp",
-   "title": null,
-   "caption": "A first look at the all-new Dyson Airwrap Co-anda2x! ✨ Loved exploring the technology, trying the attachments and experiencing the magic of effortless styling. One device, endless possibilities! 🤍 @dyson_india \n\n#DysonIndia #AirwrapCoanda2x #collaboration",
-   "publishedAt": "2026-12-03T17:51:03.000Z",
-   "durationSeconds": 44.233,
-   "viewsCount": 100106,
-   "likesCount": 4622,
-   "commentsCount": 25,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "#collaboration",
-    "mentions @dyson_india"
-   ],
-   "matchLine": {
-    "text": "landed at the Dyson launch and I'm super excited to explore what's new. Meet the all new Dyson Airwrap Kanda 2X. Doesn't it look amazing? First impressions, absolutely loving this gorgeous new",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_d00abfdb9716c4878f750d43ee86",
-   "platform": "instagram",
-   "platformId": "DgmGwEWm2ki",
-   "profileHandle": "51_east",
-   "profileDisplayName": "Fifty One East",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/51_east/pfp.webp",
-   "url": "https://www.instagram.com/reel/DgmGwEWm2ki/",
-   "embedUrl": "https://www.instagram.com/reel/DgmGwEWm2ki/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgmGwEWm2ki/thumbnail.webp",
-   "title": null,
-   "caption": "✨ .كل ما أريده هو دقة فائقة وسرعة مذهلة\n\nبفضل محرك Hyperdymium™ الذي يدور بسرعة تصل إلى 140,000 دورة في الدقيقة، أصبح جهاز Dyson Airwrap Co-anda2x™ متوفرًا الآن بإصدار جديد مذهل بلوني Plum وCopper.\n\nارتقِ بتجربة تصفيف شعرك إلى مستوى جديد.\n#فيفتي_ون_إيست \n-\nAll I want is high-speed precision. ✨ \n\nPowered by a Hyperdymium™ motor spinning up to 140,000 rpm, the Dyson Airwrap Co-anda2x™ is now available in the stunning new Plum and Copper edition.\n\nElevate your styling routine.\n#51EastBeauty #Dyson #DysonArabia",
-   "publishedAt": "2026-12-06T05:29:50.000Z",
-   "durationSeconds": 15.017,
-   "viewsCount": 49682,
-   "likesCount": 40,
-   "commentsCount": 0,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "All I want is... Pressure. A hyperdimia motor. A hyperdimia motor. Spinning up to 140,000 RPM. 140,000. In plum. Plum. In copper. All I want is a Dyson Airwrap Coanda 2X.",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_6636036976bdd85e05c72979caec",
-   "platform": "instagram",
-   "platformId": "DdeDMTuxrQ4",
-   "profileHandle": "gracieabercrombie",
-   "profileDisplayName": "Gracie Abercrombie",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/gracieabercrombie/pfp.webp",
-   "url": "https://www.instagram.com/reel/DdeDMTuxrQ4/",
-   "embedUrl": "https://www.instagram.com/reel/DdeDMTuxrQ4/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdeDMTuxrQ4/thumbnail.webp",
-   "title": null,
-   "caption": "Chic as freak 90s blowouts foreverrrrrr \n\n#hairhealth #90sblowout #dysonairwrap",
-   "publishedAt": "2026-09-19T12:52:57.000Z",
-   "durationSeconds": 87.444,
-   "viewsCount": 44299,
-   "likesCount": 584,
-   "commentsCount": 21,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "mentions @dysonbeauty"
-   ],
-   "matchLine": {
-    "text": "And I'm just excited now because now that I'm not living in Florida, I can actually use my Dyson Airwrap and my curls last and it just makes my hair look so much thicker. I'm actually going to the",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_bd6f7023166cfe44088ea9097542",
-   "platform": "instagram",
-   "platformId": "DgfGttoILoK",
-   "profileHandle": "sassyshifsays",
-   "profileDisplayName": "Shifa Merchant",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/sassyshifsays/pfp.webp",
-   "url": "https://www.instagram.com/reel/DgfGttoILoK/",
-   "embedUrl": "https://www.instagram.com/reel/DgfGttoILoK/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgfGttoILoK/thumbnail.webp",
-   "title": null,
-   "caption": "@dyson_india’s latest hair innovation - Say Hello to Dyson Airwrap Coanda2x 💫😻\nIt comes with 2x air pressure which delivers powerful airflow for faster drying and effortless styling, making it\neasier to achieve your desired look. Plus, it comes with multiple attachments and your festive szn hair game is about to be next level with this. Conical Coanda2x curling barrel makes curling\nfaster and easier.\nI saw the MAGIC unveil in person in #Delhi and also witnessed a Live Hair Styling Demonstration by none other than @danielcbauer ♥️\nI tried styling my hair straight and curls & loveddd the hold, that too I didn’t use any hair serum or product. \n\nMind is blownnnn. 😻♥️\n\n{Hosted}\n\n#DysonIndia #AirwrapCoanda2x #collaboration",
-   "publishedAt": "2026-12-03T12:25:18.000Z",
-   "durationSeconds": 66.5,
-   "viewsCount": 290314,
-   "likesCount": 3,
-   "commentsCount": 21,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "#collaboration",
-    "mentions @dyson_india"
-   ],
-   "matchLine": {
-    "text": "newest hair innovation. Say hello to their latest launch. A first look experience of the new Dyson Airwrap Coanda 2X. Check out the colorway and the luxe product design and finish. It also comes with",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_ef329633f0962175a4581953a3cd",
-   "platform": "tiktok",
-   "platformId": "7704721272915184910",
-   "profileHandle": "poppyandpeonies",
-   "profileDisplayName": "Poppy & Peonies",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/poppyandpeonies/pfp.webp",
-   "url": "https://www.tiktok.com/@poppyandpeonies/video/7704721272915184910",
-   "embedUrl": "https://www.tiktok.com/player/v1/7704721272915184910",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7704721272915184910/thumbnail.webp",
-   "title": null,
-   "caption": "Introducing our new Mane Character Case! Perfect for keeping your hair styling essentials organized at home or on the go 🎀💗 (P.S it's also the perfect gift under $65 for you or someone on your list 😉) #poppyandpeonies #hairaccessories #hairtok #giftideasforher",
-   "publishedAt": "2026-11-05T17:00:00.000Z",
-   "durationSeconds": 29,
-   "viewsCount": 275200,
-   "likesCount": 1274,
-   "commentsCount": 82,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "case. And if you are someone who travels or you need to organize your hair straightener, your Dyson Airwrap, your hairdryer, your curling iron, this is for you. Let me show you inside. Okay, check out",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_679b3640e376b7db1c729f098b4d",
-   "platform": "instagram",
-   "platformId": "DelhL8cBP2r",
-   "profileHandle": "nishita_baruah",
-   "profileDisplayName": "Nishita Baruah | Fashion, Beauty & Lifestyle",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/nishita_baruah/pfp.webp",
-   "url": "https://www.instagram.com/reel/DelhL8cBP2r/",
-   "embedUrl": "https://www.instagram.com/reel/DelhL8cBP2r/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DelhL8cBP2r/thumbnail.webp",
-   "title": null,
-   "caption": "Whether you’re dressing up for pandal hopping or a Pujo night out, make every hair flip count! \nThis festive season, let @dyson_india help you create hair looks that turn heads, from sleek, straight styles to bouncy, salon-worthy blowouts🫶\n\n📍 Dyson Store, City Centre Mall, Guwahati\n\nDrop by to explore Dyson’s hair styling tools, try them out, and find your perfect festive look.🧚🏾\n\n#GRWMD #PujoReady #DysonAirwrapid #FestiveReady #collaboration",
-   "publishedAt": "2026-10-17T07:02:07.000Z",
-   "durationSeconds": 44.534,
-   "viewsCount": 73091,
-   "likesCount": 3,
-   "commentsCount": 15,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "#collaboration",
-    "mentions @dyson_india"
-   ],
-   "matchLine": {
-    "text": "something for my Pujo hair styling. I asked for a demo of the Dyson Air Straight and the Dyson Airwrap ID. Now finally it was time for my hair to get styled. I love how my hair went from curly",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_3df13a3c96231bc45ca3410da2fe",
-   "platform": "instagram",
-   "platformId": "DgcxHJaNom7",
-   "profileHandle": "dishabatra08",
-   "profileDisplayName": "DISHA BATRA",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dishabatra08/pfp.webp",
-   "url": "https://www.instagram.com/reel/DgcxHJaNom7/",
-   "embedUrl": "https://www.instagram.com/reel/DgcxHJaNom7/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgcxHJaNom7/thumbnail.webp",
-   "title": null,
-   "caption": "Lowkey SHOCKEDD👀⭐️ \n\nDyson dropped the BEST AIRWRAP EVERR!! Guilt-free styling, always..\n\nIt’s the Airwrap Co-anda 2X, it now has a straightener attachement and the styling is faster than before✨\n\nNow the airwrap feels complete, I can curl, straighten, smoothen and even get a voluminous bouncy blowout. Thankyou @dyson_india @dysonhairpro \n\n#AirwrapCoanda2x #DysonIndia #Collab #hairstyle",
-   "publishedAt": "2026-12-02T14:28:15.000Z",
-   "durationSeconds": 37.545,
-   "viewsCount": 204470,
-   "likesCount": 3133,
-   "commentsCount": 72,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "#collab",
-    "mentions @dyson_india",
-    "mentions @dysonhairpro"
-   ],
-   "matchLine": {
-    "text": "As a Dyson girly, I am officially shocked because what do you mean by Dyson Airwrap has a straightener attachment? It's to be Dyson's best and the most insane Airwrap launch",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_02df09436501d811c91e2016c0b6",
-   "platform": "instagram",
-   "platformId": "Dd1bMZSS3ND",
-   "profileHandle": "akshitaa.a",
-   "profileDisplayName": "AKSHITA ROHILLA",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/akshitaa.a/pfp.webp",
-   "url": "https://www.instagram.com/reel/Dd1bMZSS3ND/",
-   "embedUrl": "https://www.instagram.com/reel/Dd1bMZSS3ND/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dd1bMZSS3ND/thumbnail.webp",
-   "title": null,
-   "caption": "Nothing quite compares to a first, My First Dyson 🩵🥂🫶🏻 \nFeeling a 11/10 with her by my side😚\n\n#DysonBeauty #Airwrapid #MyFirstDyson #Dyson India # Collaboration\n\n @dyson_india @dysonbeauty",
-   "publishedAt": "2026-09-28T14:47:51.000Z",
-   "durationSeconds": 51.2,
-   "viewsCount": 20349,
-   "likesCount": 546,
-   "commentsCount": 10,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "mentions @dyson_india",
-    "mentions @dysonbeauty"
-   ],
-   "matchLine": {
-    "text": "Happy birthday to me! I got the Dyson Airwrap ID for myself! I have waited so long for this! I'm so overstimulated right now, it's not even",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_b45d29e05cfdeeb823270142cde5",
-   "platform": "instagram",
-   "platformId": "DgiMmfXoMGe",
-   "profileHandle": "jennyreimold",
-   "profileDisplayName": "Jenny Reimold",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/jennyreimold/pfp.webp",
-   "url": "https://www.instagram.com/p/DgiMmfXoMGe/",
-   "embedUrl": "https://www.instagram.com/p/DgiMmfXoMGe/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgiMmfXoMGe/thumbnail.webp",
-   "title": null,
-   "caption": "Part 2 of my gifting Super Bowl... the TEEN GIRL GIFT GUIDE!! Note that most of this is on sale right now including the Air Wrap, low-rise jeans and the photo hanger! \n\nComment LINKS to shop for the girls who want it all !",
-   "publishedAt": "2026-12-04T17:03:36.000Z",
-   "durationSeconds": 10.333,
-   "viewsCount": null,
-   "likesCount": 994,
-   "commentsCount": 2250,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "less expensive, and it's pink. For more of a big ticket gift, my girls are asking for the Dyson Airwrap. Normally I wouldn't buy it full price, but it is like $150 off today on Sephora if that helps.",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_dea8f734a22dfb631a383d39ed8a",
-   "platform": "instagram",
-   "platformId": "DgYL0kPxSA3",
-   "profileHandle": "dyson_india",
-   "profileDisplayName": "Dyson India",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dyson_india/pfp.webp",
-   "url": "https://www.instagram.com/reel/DgYL0kPxSA3/",
-   "embedUrl": "https://www.instagram.com/reel/DgYL0kPxSA3/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYL0kPxSA3/thumbnail.webp",
-   "title": null,
-   "caption": "Power up every style with Airwrap Co-anda2x™. \n\nOur most powerful multi-styler, to dry, curl, wave, straighten, smooth, and volumize.\n\nFaster drying. Better curling. Straighter styles. \n\n#AirwrapCoanda2x #DysonIndia #DysonBeauty",
-   "publishedAt": "2026-12-01T08:30:03.000Z",
-   "durationSeconds": 28.01,
-   "viewsCount": 82034,
-   "likesCount": 1047,
-   "commentsCount": 114,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": true,
-   "sponsoredReasons": [
-    "posted by @dyson_india"
-   ],
-   "matchLine": {
-    "text": "The new Dyson Airwrap Coanda 2X with 2 times more air pressure, dries faster in less time, straightens your hair",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
+  "meta": {
+    "source": "fixture",
+    "creditsConsumed": 866,
+    "tookMs": 19402
   }
- ],
- "verdict": {
-  "status": "ok",
-  "line": "Mostly yes: creators love the styling results, though one older unit keeps breaking and it pulls hair.",
-  "tone": "good",
-  "creators": {
-   "score": 81,
-   "source": "oriane",
-   "sampleSize": 22
-  },
-  "comments": {
-   "score": 82,
-   "source": "oriane",
-   "sampleSize": 8
-  },
-  "split": {
-   "organic": {
-    "videos": 6,
-    "views": 537016,
-    "creatorsScore": 70
-   },
-   "sponsored": {
-    "videos": 16,
-    "views": 68568195,
-    "creatorsScore": 94
-   }
-  },
-  "pros": [
-   {
-    "text": "Favorite way to blow dry hair",
-    "quote": "It is hands down my favorite way to blow dry my hair.",
-    "videoId": "cnt_9c34e232a8dd4bc1fefb4c4a2988",
-    "profileHandle": "rebeccakennedynyc",
-    "platform": "instagram",
-    "source": "transcript",
-    "timestampSeconds": 1.947,
-    "url": "https://www.instagram.com/reel/Dd7hQjbGGru/"
-   },
-   {
-    "text": "Makes a bouncier curl",
-    "quote": "made a bouncier curl at the end",
-    "videoId": "cnt_b6cf2a4e167f3649272a8f09c7be",
-    "profileHandle": "cnnunderscored",
-    "platform": "instagram",
-    "source": "transcript",
-    "timestampSeconds": 0,
-    "url": "https://www.instagram.com/reel/DeKbutVJFqD/"
-   },
-   {
-    "text": "Good for volume",
-    "quote": "you would really like it too for volume",
-    "videoId": "cnt_9c34e232a8dd4bc1fefb4c4a2988",
-    "profileHandle": "rebeccakennedynyc",
-    "platform": "instagram",
-    "source": "transcript",
-    "timestampSeconds": 33.147,
-    "url": "https://www.instagram.com/reel/Dd7hQjbGGru/"
-   }
-  ],
-  "cons": [
-   {
-    "text": "Older unit constantly breaks",
-    "quote": "eight year old dyson air wrap that constantly breaks",
-    "videoId": "cnt_29ca000378009250bcfd7da27ea1",
-    "profileHandle": "gemmaalster",
-    "platform": "tiktok",
-    "source": "transcript",
-    "timestampSeconds": 50.24,
-    "url": "https://www.tiktok.com/@gemmaalster/video/7706175287368682774"
-   },
-   {
-    "text": "Pulled more at hair",
-    "quote": "The Airwrap pulled more at my hair",
-    "videoId": "cnt_b6cf2a4e167f3649272a8f09c7be",
-    "profileHandle": "cnnunderscored",
-    "platform": "instagram",
-    "source": "transcript",
-    "timestampSeconds": 0,
-    "url": "https://www.instagram.com/reel/DeKbutVJFqD/"
-   },
-   {
-    "text": "Costs far more than AirSmooth",
-    "quote": "$650 Dyson Airwrap versus the $250 Dyson AirSmooth",
-    "videoId": "cnt_b6cf2a4e167f3649272a8f09c7be",
-    "profileHandle": "cnnunderscored",
-    "platform": "instagram",
-    "source": "transcript",
-    "timestampSeconds": 0,
-    "url": "https://www.instagram.com/reel/DeKbutVJFqD/"
-   }
-  ],
-  "totals": {
-   "videos": 22,
-   "views": 69105211
-  }
- },
- "meta": {
-  "source": "fixture",
-  "creditsConsumed": 866,
-  "tookMs": 19402
- }
 }

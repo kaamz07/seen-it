@@ -116,6 +116,9 @@ function ProductCard({ product, index }: { product: ProductInfo; index: number }
         ) : (
           <p className="mt-1 truncate text-label text-ink">{product.name ?? product.site}</p>
         )}
+        {product.price != null && product.name ? (
+          <p className="mt-1 truncate text-label font-normal text-ink">{product.name}</p>
+        ) : null}
         <p className="mt-1 truncate text-caption font-normal text-ink-2">
           {product.site}
           {stock ? ` · ${stock}` : ""}

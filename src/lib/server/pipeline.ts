@@ -144,10 +144,10 @@ export async function runSearch(req: SearchRequest, emit: Emit, opts: PipelineOp
     sponsoredIds: sponsoredIdSet(aboutCards.map((c) => c.match)),
     llm,
   });
-  const product = await productLookup;
-  emit({ type: "product", product });
   emit({ type: "verdict", verdict });
   step("verdict", "done");
+  const product = await productLookup;
+  emit({ type: "product", product });
 
   const result: SearchResult = {
     id: hash,

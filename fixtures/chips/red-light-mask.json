@@ -796,9 +796,10 @@
    "views": 799190
   }
  },
+ "product": null,
  "meta": {
   "source": "fixture",
   "creditsConsumed": 0,
-  "tookMs": 16
+  "tookMs": 15
  }
 }

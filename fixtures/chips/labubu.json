@@ -925,9 +925,19 @@
    "views": 2481762
   }
  },
+ "product": {
+  "url": "https://www.popmart.com/us/products/2155",
+  "site": "popmart.com",
+  "official": true,
+  "name": "THE MONSTERS Big into Energy Series-Vinyl Plush Pendant Blind Box",
+  "price": null,
+  "currency": null,
+  "regularPrice": null,
+  "availability": null
+ },
  "meta": {
   "source": "fixture",
-  "creditsConsumed": 866,
-  "tookMs": 20015
+  "creditsConsumed": 0,
+  "tookMs": 111418
  }
 }
