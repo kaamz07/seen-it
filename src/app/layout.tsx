@@ -43,7 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="h-full sm:bg-surface-2">
         <div className="mx-auto flex h-dvh w-full items-center justify-center lg:max-w-[1040px] lg:justify-between lg:gap-16 lg:px-10">
           {/* Desktop only: the pitch sits to the left of the phone column. */}
-          <aside className="hidden max-w-[440px] lg:block">
+          <aside className="hidden max-h-full max-w-[440px] overflow-y-auto py-6 lg:block">
             <p className="text-label text-ink-2">Seen It</p>
             <h1 className="mt-3 text-display text-ink">Saw it in a video? Find out if it&apos;s worth it.</h1>
             <p className="mt-4 text-body text-ink-2">
