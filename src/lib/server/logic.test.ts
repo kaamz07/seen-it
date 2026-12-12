@@ -4,7 +4,7 @@ import type { Understanding } from "../contract";
 import type { Llm } from "./llm";
 import type { OrianeContent } from "./oriane-types";
 import { buildSearchQuery } from "./query";
-import { dedupeCrossPosts, findMatchLine, isAbout, sampleFrames, pickPinned, rankResults, relevanceScore, toVideoMatch } from "./rank";
+import { wordCoverage, dedupeCrossPosts, findMatchLine, isAbout, sampleFrames, pickPinned, rankResults, relevanceScore, toVideoMatch } from "./rank";
 import { detectSponsored } from "./sponsored";
 import { finalizeUnderstanding } from "./understand";
 import { embedUrl, postUrl, urlAtTimestamp } from "./urls";
@@ -342,4 +342,14 @@ test("request: the image type is read from the bytes, not the declared type", as
   const webp = Buffer.concat([Buffer.from("RIFF"), Buffer.alloc(4), Buffer.from("WEBPVP8 "), Buffer.alloc(8)]).toString("base64");
   assert.equal(validateRequest({ imageBase64: webp, imageMediaType: "image/jpeg" }).imageMediaType, "image/webp");
   assert.throws(() => validateRequest({ imageBase64: Buffer.from("not an image at all").toString("base64"), imageMediaType: "image/png" }));
+});
+
+test("ranking: a described video that covers more of the description ranks first", () => {
+  const phrases = ["molten metal", "dinosaur pop it"];
+  const ingots = video({ id: "ingots", caption: "Pouring molten metal into 4kg ingots" });
+  const dino = video({ id: "dino", caption: "Pouring molten metal into a dinosaur pop it!" });
+  assert.equal(wordCoverage(dino, phrases), 1);
+  assert.equal(wordCoverage(ingots, phrases), 0.5);
+  const u = { input: "text" as const, name: null, brand: null, category: null, variants: [], visualDescription: null, isVideoHunt: true, keyPhrases: phrases };
+  assert.equal(rankResults([ingots, ingots, ingots, dino], u)[0].content.id, "dino");
 });

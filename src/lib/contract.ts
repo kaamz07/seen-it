@@ -198,6 +198,6 @@ export const CHIPS: Chip[] = [
     id: "describe-it",
     label: "That video where…",
     kind: "describe",
-    query: "a guy pours molten metal into a watermelon",
+    query: "a guy pours molten metal into a dinosaur pop it",
   },
 ];

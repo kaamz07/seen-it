@@ -91,6 +91,21 @@ export function relevanceScore(c: OrianeContent, terms: string[]): number {
   return score;
 }
 
+/** Share of the description's distinct words (3+ letters) found in the video's text. Pure. */
+export function wordCoverage(c: OrianeContent, phrases: string[]): number {
+  const words = new Set(phrases.flatMap((p) => normalize(p).split(" ")).filter((w) => w.length > 2));
+  if (words.size === 0) return 0;
+  const text = new Set(
+    normalize([c.title ?? "", c.caption ?? "", transcriptOf(c), onScreenTextOf(c).join(" ")].join(" ")).split(" "),
+  );
+  let found = 0;
+  for (const w of words) if (text.has(w)) found += 1;
+  return found / words.size;
+}
+
+/** For a described video, covering more of the description outweighs Oriane's order. */
+const COVERAGE_WEIGHT = 8;
+
 export interface Ranked {
   content: OrianeContent;
   about: boolean;
@@ -109,7 +124,8 @@ export function rankResults(results: OrianeContent[], u: Understanding): Ranked[
   return results
     .map((content, index) => {
       const both = content.matchedQueries.includes("seen") && content.matchedQueries.includes("mentioned");
-      const score = orderWeight * ((n - index) / n) + relevanceScore(content, terms) + (both ? 2 : 0);
+      const score = orderWeight * ((n - index) / n) + relevanceScore(content, terms) + (both ? 2 : 0) +
+        (u.name ? 0 : COVERAGE_WEIGHT * wordCoverage(content, u.keyPhrases));
       return { content, about: u.name ? isAbout(content, u.variants) : false, score, index };
     })
     .sort((a, b) => b.score - a.score || a.index - b.index)
