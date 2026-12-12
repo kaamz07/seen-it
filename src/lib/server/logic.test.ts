@@ -5,6 +5,7 @@ import type { Llm } from "./llm";
 import type { OrianeContent } from "./oriane-types";
 import { buildSearchQuery } from "./query";
 import { dedupeCrossPosts, findMatchLine, isAbout, sampleFrames, pickPinned, rankResults, relevanceScore, toVideoMatch } from "./rank";
+import { pickProductPage, toProductInfo } from "./product";
 import { detectSponsored } from "./sponsored";
 import { finalizeUnderstanding } from "./understand";
 import { embedUrl, postUrl, urlAtTimestamp } from "./urls";
@@ -166,6 +167,24 @@ test("ranking: a named photo puts videos that name the thing before look-alikes"
   ];
   assert.equal(pickPinned(cards, "image")!.id, "named");
   assert.equal(pickPinned([cards[0]], "image")!.id, "lookalike");
+});
+
+test("product: brand's own site wins, price needs an amount and a currency", () => {
+  const results = [
+    { url: "https://www.amazon.com/dp/B0", title: "Stanley Quencher", relevance: "high" as const },
+    { url: "https://www.stanley1913.com/products/quencher", title: "The Quencher", relevance: "high" as const },
+    { url: "http://insecure.example/x", relevance: "high" as const },
+  ];
+  const own = pickProductPage(results, "Stanley")!;
+  assert.deepEqual([own.site, own.official], ["stanley1913.com", true]);
+  const other = pickProductPage(results, "Owala")!;
+  assert.deepEqual([other.site, other.official], ["amazon.com", false]);
+  assert.equal(pickProductPage([{ url: "https://blog.example/x", relevance: "low" }], null), null);
+  const priced = toProductInfo(own, { name: "Quencher", price: "35.00", regularPrice: 45, currency: "USD", availability: "in_stock" });
+  assert.deepEqual([priced.price, priced.currency, priced.regularPrice], [35, "USD", 45]);
+  const noCurrency = toProductInfo(own, { price: 35, currency: null });
+  assert.deepEqual([noCurrency.price, noCurrency.currency, noCurrency.name], [null, null, "The Quencher"]);
+  assert.equal(toProductInfo(own, null).url, "https://www.stanley1913.com/products/quencher");
 });
 
 test("match line comes from the real transcript chunk", () => {

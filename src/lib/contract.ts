@@ -138,6 +138,23 @@ export type Verdict =
       status: "not_applicable";
     };
 
+/** The thing's product page, found and read through Context.dev. */
+export interface ProductInfo {
+  url: string;
+  /** Hostname without "www.". */
+  site: string;
+  /** True when the page is on the brand's own site. */
+  official: boolean;
+  name: string | null;
+  /** Null unless the page states both an amount and a currency. */
+  price: number | null;
+  /** ISO 4217. */
+  currency: string | null;
+  /** List price, only when it is higher than `price`. */
+  regularPrice: number | null;
+  availability: string | null;
+}
+
 export interface SearchMeta {
   source: "fixture" | "cache" | "live";
   creditsConsumed: number;
@@ -152,6 +169,8 @@ export interface SearchResult {
   /** Other matches, ranked. Does not include the pinned one. */
   matches: VideoMatch[];
   verdict: Verdict;
+  /** Absent or null when no product page was found. */
+  product?: ProductInfo | null;
   meta: SearchMeta;
 }
 
@@ -184,6 +203,7 @@ export type SearchEvent =
   | { type: "step"; step: StepId; status: "start" | "done" }
   | { type: "understanding"; understanding: Understanding }
   | { type: "results"; pinned: VideoMatch | null; matches: VideoMatch[] }
+  | { type: "product"; product: ProductInfo | null }
   | { type: "verdict"; verdict: Verdict }
   | { type: "done"; result: SearchResult }
   | { type: "error"; code: ErrorCode; message: string };
