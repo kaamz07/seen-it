@@ -1,0 +1,850 @@
+{
+ "id": "describe-it",
+ "understanding": {
+  "input": "text",
+  "name": null,
+  "brand": null,
+  "category": null,
+  "variants": [],
+  "visualDescription": "A man pours glowing molten metal into a whole watermelon, with bright orange liquid sparking as the fruit splits open.",
+  "isVideoHunt": true,
+  "keyPhrases": [
+   "molten metal",
+   "into a watermelon",
+   "pours molten metal"
+  ]
+ },
+ "pinned": {
+  "id": "cnt_b3603b55b0b22cafbbdbcfc13bb8",
+  "platform": "tiktok",
+  "platformId": "7632715214147898646",
+  "profileHandle": "calz_1",
+  "profileDisplayName": "Calum Milton",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+  "url": "https://www.tiktok.com/@calz_1/video/7632715214147898646",
+  "embedUrl": "https://www.tiktok.com/player/v1/7632715214147898646",
+  "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7632715214147898646/thumbnail.webp",
+  "title": null,
+  "caption": "Pouring molten metal into 4kg feeder ingots #work #satisfying #moltenmetal",
+  "publishedAt": "2026-04-25T15:13:22.000Z",
+  "durationSeconds": 86,
+  "viewsCount": 35300,
+  "likesCount": 541,
+  "commentsCount": 27,
+  "match": [
+   "mentioned"
+  ],
+  "visualScore": null,
+  "sponsored": false,
+  "sponsoredReasons": [],
+  "matchLine": {
+   "text": "Pouring molten metal into 4kg feeder ingots. Pouring molten metal into 2kg. Pouring molten metal into 2kg. Pouring molten metal into 2kg.",
+   "source": "transcript",
+   "startSeconds": null
+  },
+  "frames": []
+ },
+ "matches": [
+  {
+   "id": "cnt_ee6dd3a5ea320448004a8fa76d03",
+   "platform": "tiktok",
+   "platformId": "7614284207883406614",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+   "url": "https://www.tiktok.com/@calz_1/video/7614284207883406614",
+   "embedUrl": "https://www.tiktok.com/player/v1/7614284207883406614",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7614284207883406614/thumbnail.webp",
+   "title": null,
+   "caption": "Pouring molten metal into 1kg bars! #moltenmetal #ithoughtthatwaswater #work",
+   "publishedAt": "2026-03-06T23:11:39.000Z",
+   "durationSeconds": 91,
+   "viewsCount": 3100000,
+   "likesCount": 85200,
+   "commentsCount": 1819,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Pouring molten metal into 1kg bars. Pouring molten metal into 1kg bars. Pouring molten metal into 1kg bars. Pouring",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7614284207883406614/1_0.00.a912591bc7141dfd8bc1b5b8857fa7f1.271660_322295.webp",
+     "timestampSeconds": 0,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7614284207883406614/2_45.48.a912591bc7141dfd8bc1b5b8857fa7f1.468082_550435.webp",
+     "timestampSeconds": 45.48,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7614284207883406614/3_88.70.a912591bc7141dfd8bc1b5b8857fa7f1.550436_588921.webp",
+     "timestampSeconds": 88.7,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7614284207883406614/4_90.96.a912591bc7141dfd8bc1b5b8857fa7f1.627408_690839.webp",
+     "timestampSeconds": 90.96,
+     "visualScore": null
+    }
+   ]
+  },
+  {
+   "id": "cnt_338aa123f7c4c4474c58ed91ff85",
+   "platform": "instagram",
+   "platformId": "DW9FVWpkhwp",
+   "profileHandle": "devraiartvillage",
+   "profileDisplayName": "Devrai Art Village",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/devraiartvillage/pfp.webp",
+   "url": "https://www.instagram.com/reel/DW9FVWpkhwp/",
+   "embedUrl": "https://www.instagram.com/reel/DW9FVWpkhwp/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DW9FVWpkhwp/thumbnail.webp",
+   "title": null,
+   "caption": "Molten Metal painting was conceived here at Devrai Art Village. It has evolved to incorporate handcrafted 2D and now even 3D sculptures in the foreground affixed in the Box frame. It has become our signature now! \n\n#devraiartvillage #moltenmetalpainting #devraiart #handcrafted #panchgani",
+   "publishedAt": "2026-04-10T14:40:08.000Z",
+   "durationSeconds": 42.066,
+   "viewsCount": 4646,
+   "likesCount": 198,
+   "commentsCount": 1,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "What Somish is making is this crane for a molten metal mural. So this is already cast, but on a bigger one, the waxwork is in progress. Ila is in",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_dbda3dca974aa224735e6d98df28",
+   "platform": "instagram",
+   "platformId": "DeII8mdIIMP",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/calz_1/pfp.webp",
+   "url": "https://www.instagram.com/reel/DeII8mdIIMP/",
+   "embedUrl": "https://www.instagram.com/reel/DeII8mdIIMP/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeII8mdIIMP/thumbnail.webp",
+   "title": null,
+   "caption": "Splatting molten metal onto a baking tray!  #metalspill #moltenmetal #satisfying",
+   "publishedAt": "2026-10-05T21:10:53.000Z",
+   "durationSeconds": 36.566,
+   "viewsCount": 19220,
+   "likesCount": 250,
+   "commentsCount": 9,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Splatting molten metal onto a baking tray. See how quickly it has set.",
+    "source": "transcript",
+    "startSeconds": 0
+   },
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/1_0.00.5290052711d2813f009dfa22ca1f5aa3.2017002_2072103.webp",
+     "timestampSeconds": 0,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/4_7.80.5290052711d2813f009dfa22ca1f5aa3.2261468_2325287.webp",
+     "timestampSeconds": 7.8,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/7_11.60.5290052711d2813f009dfa22ca1f5aa3.2433820_2492529.webp",
+     "timestampSeconds": 11.6,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/10_17.80.5290052711d2813f009dfa22ca1f5aa3.2607376_2647739.webp",
+     "timestampSeconds": 17.8,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/14_23.80.5290052711d2813f009dfa22ca1f5aa3.2780674_2831413.webp",
+     "timestampSeconds": 23.8,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/17_25.60.5290052711d2813f009dfa22ca1f5aa3.2951596_3023033.webp",
+     "timestampSeconds": 25.6,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/20_28.20.5290052711d2813f009dfa22ca1f5aa3.3095006_3140933.webp",
+     "timestampSeconds": 28.2,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/23_34.20.5290052711d2813f009dfa22ca1f5aa3.3299540_3368327.webp",
+     "timestampSeconds": 34.2,
+     "visualScore": null
+    }
+   ]
+  },
+  {
+   "id": "cnt_ecc54067544fb0f037dfd47fcef5",
+   "platform": "instagram",
+   "platformId": "DXKO0uekjxy",
+   "profileHandle": "devraiartvillage",
+   "profileDisplayName": "Devrai Art Village",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/devraiartvillage/pfp.webp",
+   "url": "https://www.instagram.com/reel/DXKO0uekjxy/",
+   "embedUrl": "https://www.instagram.com/reel/DXKO0uekjxy/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DXKO0uekjxy/thumbnail.webp",
+   "title": null,
+   "caption": "Molten Metal Paintings is a distinct style that has evolved at Devrai Art Villlage. \n\n#devraiartvillage #devraiart #handcrafted #moltenmetalpainting #evolvingtraditionalart",
+   "publishedAt": "2026-04-15T17:05:36.000Z",
+   "durationSeconds": 45.233,
+   "viewsCount": 1205,
+   "likesCount": 34,
+   "commentsCount": 1,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "fall, they make place for the new ones. And here at Devrai, old ideas evolve into new ones. Molten metal painting with real leaves cast in metal. A tiny parrot spreads its wings in the light. And",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_361df3454f3bc6b8bec4da9599f5",
+   "platform": "tiktok",
+   "platformId": "7670554852522511638",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+   "url": "https://www.tiktok.com/@calz_1/video/7670554852522511638",
+   "embedUrl": "https://www.tiktok.com/player/v1/7670554852522511638",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7670554852522511638/thumbnail.webp",
+   "title": null,
+   "caption": "Splatting and remelting molten metal! #moltenmetal #satisfying #metalspill",
+   "publishedAt": "2026-08-05T14:30:31.000Z",
+   "durationSeconds": 79,
+   "viewsCount": 550800,
+   "likesCount": 8070,
+   "commentsCount": 309,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "splatting and remelting molten metal.",
+    "source": "transcript",
+    "startSeconds": 0
+   },
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/1_0.03.e7e956ab1261a6119299cefd31815ec3.3683560_3751399.webp",
+     "timestampSeconds": 0.03,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/4_18.63.e7e956ab1261a6119299cefd31815ec3.3809260_3836025.webp",
+     "timestampSeconds": 18.63,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/6_18.87.e7e956ab1261a6119299cefd31815ec3.3851220_3867377.webp",
+     "timestampSeconds": 18.87,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/9_19.13.e7e956ab1261a6119299cefd31815ec3.3893600_3905539.webp",
+     "timestampSeconds": 19.13,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/11_19.27.e7e956ab1261a6119299cefd31815ec3.3923060_3936651.webp",
+     "timestampSeconds": 19.27,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/14_37.47.e7e956ab1261a6119299cefd31815ec3.3965878_3989363.webp",
+     "timestampSeconds": 37.47,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/16_77.37.e7e956ab1261a6119299cefd31815ec3.4002936_4015141.webp",
+     "timestampSeconds": 77.37,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/19_77.90.1c6e2fb7381215e09de3f846f878ef4f.0_90145.webp",
+     "timestampSeconds": 77.9,
+     "visualScore": null
+    }
+   ]
+  },
+  {
+   "id": "cnt_240e9e2ff432d02bf1ba4bd201bb",
+   "platform": "instagram",
+   "platformId": "Ddz4BqGIc0j",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/calz_1/pfp.webp",
+   "url": "https://www.instagram.com/reel/Ddz4BqGIc0j/",
+   "embedUrl": "https://www.instagram.com/reel/Ddz4BqGIc0j/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Ddz4BqGIc0j/thumbnail.webp",
+   "title": null,
+   "caption": "Hey everyone, just testing this out!  Will be aiming for a much better set up soon 🤞 #moltenmetal  #toysoldier #testing",
+   "publishedAt": "2026-09-28T00:18:55.000Z",
+   "durationSeconds": 67,
+   "viewsCount": 126836,
+   "likesCount": 465,
+   "commentsCount": 16,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Pouring molten metal over a toy soldier.",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_91067e4e415afd35921122f1ccac",
+   "platform": "tiktok",
+   "platformId": "7641746329206590742",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+   "url": "https://www.tiktok.com/@calz_1/video/7641746329206590742",
+   "embedUrl": "https://www.tiktok.com/player/v1/7641746329206590742",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7641746329206590742/thumbnail.webp",
+   "title": null,
+   "caption": "Pouring into a Grogu pop it! #request #grogu #starwars #moltenmetal ",
+   "publishedAt": "2026-05-19T23:18:48.000Z",
+   "durationSeconds": 99,
+   "viewsCount": 132000,
+   "likesCount": 1127,
+   "commentsCount": 82,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Pouring molten metal into a Grogu poppet. I'll leave it to cool.",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_8c55482e05d400f98992bd33cab2",
+   "platform": "instagram",
+   "platformId": "DfKrVq-IYxM",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/calz_1/pfp.webp",
+   "url": "https://www.instagram.com/reel/DfKrVq-IYxM/",
+   "embedUrl": "https://www.instagram.com/reel/DfKrVq-IYxM/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfKrVq-IYxM/thumbnail.webp",
+   "title": null,
+   "caption": "Pouring molten metal into a dinosaur pop it!  What should I try next?  #moltenmetal #satisfying #popit",
+   "publishedAt": "2026-10-31T17:23:33.000Z",
+   "durationSeconds": 60.632,
+   "viewsCount": 27538,
+   "likesCount": 368,
+   "commentsCount": 3,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Pouring molten metal into a dinosaur poppet. I'll leave it to cool. - Thanks for watching. What should I try next?",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_aeb0ecd648640ca9d7c81e5f1553",
+   "platform": "tiktok",
+   "platformId": "7643967041052921110",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+   "url": "https://www.tiktok.com/@calz_1/video/7643967041052921110",
+   "embedUrl": "https://www.tiktok.com/player/v1/7643967041052921110",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7643967041052921110/thumbnail.webp",
+   "title": null,
+   "caption": "Pouring molten metal into a banana pop it 🍌 #popit #moltenmetal #banana #minions ",
+   "publishedAt": "2026-05-25T22:56:21.000Z",
+   "durationSeconds": 93,
+   "viewsCount": 126000,
+   "likesCount": 1250,
+   "commentsCount": 36,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "pouring molten metal into a banana poppet. I'll leave it to cool. BANANA!",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_dfb3dbb5461f63c809b583a4a173",
+   "platform": "tiktok",
+   "platformId": "7702881722882379030",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+   "url": "https://www.tiktok.com/@calz_1/video/7702881722882379030",
+   "embedUrl": "https://www.tiktok.com/player/v1/7702881722882379030",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7702881722882379030/thumbnail.webp",
+   "title": null,
+   "caption": "Pouring molten metal into a dinosaur pop it! What pop it should I try next? #moltenmetal #popit #dinosaur #satisfying",
+   "publishedAt": "2026-10-31T17:15:13.000Z",
+   "durationSeconds": 60,
+   "viewsCount": 6274,
+   "likesCount": 203,
+   "commentsCount": 6,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Pouring molten metal into a dinosaur poppet. I'll leave it to cool. Thanks for watching. What should I try next?",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_201e4b9dc8f97b46427d02011db8",
+   "platform": "instagram",
+   "platformId": "DWY5PqMDKsM",
+   "profileHandle": "devraiartvillage",
+   "profileDisplayName": "Devrai Art Village",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/devraiartvillage/pfp.webp",
+   "url": "https://www.instagram.com/reel/DWY5PqMDKsM/",
+   "embedUrl": "https://www.instagram.com/reel/DWY5PqMDKsM/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DWY5PqMDKsM/thumbnail.webp",
+   "title": null,
+   "caption": "Inspired by the Pahadi theme of Monsoon and the season of rains, this Molten Metal painting depicts  some tender moments of the  Radha Krishna love story... \n\n#devraiartvillage #moltenmetalpainting #radhakrishnalove #monsoonseason #handmade",
+   "publishedAt": "2026-03-27T13:15:38.000Z",
+   "durationSeconds": 39.833,
+   "viewsCount": 786,
+   "likesCount": 27,
+   "commentsCount": 0,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Here in this molten metal painting, what is depicted is that Radha is swinging, but Krishna gives her a push from behind",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_287f8e1fb89574186291e55b4b89",
+   "platform": "tiktok",
+   "platformId": "7655491344277753110",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+   "url": "https://www.tiktok.com/@calz_1/video/7655491344277753110",
+   "embedUrl": "https://www.tiktok.com/player/v1/7655491344277753110",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7655491344277753110/thumbnail.webp",
+   "title": null,
+   "caption": "Pouring molten metal into a T-Rex pop it! #trex #moltenmetal #popit #rawr ",
+   "publishedAt": "2026-06-26T00:16:31.000Z",
+   "durationSeconds": 68,
+   "viewsCount": 26100,
+   "likesCount": 567,
+   "commentsCount": 22,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "pouring molten metal into a T-Rex poppet. I'll leave it to cool. What puppet should I try next?",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_a65c4b090ac1376434a2f58f11ac",
+   "platform": "tiktok",
+   "platformId": "7666991662190677280",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+   "url": "https://www.tiktok.com/@calz_1/video/7666991662190677280",
+   "embedUrl": "https://www.tiktok.com/player/v1/7666991662190677280",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7666991662190677280/thumbnail.webp",
+   "title": null,
+   "caption": "Pouring molten metal into an ice lolly pop it! #moltenmetal #popit #satisfying #icelolly",
+   "publishedAt": "2026-07-27T00:03:34.000Z",
+   "durationSeconds": 81,
+   "viewsCount": 2400000,
+   "likesCount": 23500,
+   "commentsCount": 284,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Pouring molten metal into an ice lollipop it. Looks pretty cool. I'm gonna try it next.",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_14672463ccfc7120bc9db7096d84",
+   "platform": "instagram",
+   "platformId": "DffyQkoovoa",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/calz_1/pfp.webp",
+   "url": "https://www.instagram.com/reel/DffyQkoovoa/",
+   "embedUrl": "https://www.instagram.com/reel/DffyQkoovoa/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DffyQkoovoa/thumbnail.webp",
+   "title": null,
+   "caption": "Pouring molten metal into a bow shaped pop it! #popit #satisfying #moltenmetal",
+   "publishedAt": "2026-11-08T22:04:53.000Z",
+   "durationSeconds": 66.599,
+   "viewsCount": 6118,
+   "likesCount": 114,
+   "commentsCount": 2,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Pouring molten metal into a bow poppet. it. I'll leave it to cool and see how it turned out. Looks pretty cool. What puppet should I try next?",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_91c1ea26e750e07e99ee79986bde",
+   "platform": "tiktok",
+   "platformId": "7643190207164058902",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+   "url": "https://www.tiktok.com/@calz_1/video/7643190207164058902",
+   "embedUrl": "https://www.tiktok.com/player/v1/7643190207164058902",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7643190207164058902/thumbnail.webp",
+   "title": null,
+   "caption": "Splatting and remelting molten metal! Sorry for the bad camera angle when melting!  It was awkward to film while melting it! #metalspill #moltenmetal #satisfying",
+   "publishedAt": "2026-05-23T20:41:44.000Z",
+   "durationSeconds": 62,
+   "viewsCount": 84500,
+   "likesCount": 945,
+   "commentsCount": 44,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Splatting and remelting molten metal. Watch how quickly it sets. Now let's melt it back down. Let's go.",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_a8faa548552560670af4f42629ed",
+   "platform": "tiktok",
+   "platformId": "7662528393216363798",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+   "url": "https://www.tiktok.com/@calz_1/video/7662528393216363798",
+   "embedUrl": "https://www.tiktok.com/player/v1/7662528393216363798",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7662528393216363798/thumbnail.webp",
+   "title": null,
+   "caption": "Splatting and remelting molten solder #moltenmetal #satisfying #metalspill ",
+   "publishedAt": "2026-07-14T23:23:47.000Z",
+   "durationSeconds": 61,
+   "viewsCount": 84600,
+   "likesCount": 1078,
+   "commentsCount": 36,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Splatting and remelting molten metal. Watch how quickly it solidifies. Now let's go melt it back down. Let's go.",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_4b02f64599ba62a3a6278bb05468",
+   "platform": "instagram",
+   "platformId": "DZU_yFQS7u8",
+   "profileHandle": "devraiartvillage",
+   "profileDisplayName": "Devrai Art Village",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/devraiartvillage/pfp.webp",
+   "url": "https://www.instagram.com/reel/DZU_yFQS7u8/",
+   "embedUrl": "https://www.instagram.com/reel/DZU_yFQS7u8/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DZU_yFQS7u8/thumbnail.webp",
+   "title": null,
+   "caption": "Devrai Art Villlage has indeed become a bridge between remote inaccessible areas and the mainstream colleges of Art and Design. \nHere Art meets Design and the traditional meets the contemporary. \n#devraiartvillage #devraiart #evolvingtraditionalart #artmeetsdesign #panchgani",
+   "publishedAt": "2026-06-08T14:42:36.000Z",
+   "durationSeconds": 42.333,
+   "viewsCount": 2593,
+   "likesCount": 57,
+   "commentsCount": 0,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Archana is helping Amol weld these pieces of molten metal on the frame of a wall hanging mirror and I can call this piece distinctly Devrayaat because",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_ec2bfed12e24c11daf1432c11b30",
+   "platform": "tiktok",
+   "platformId": "7615603921054108950",
+   "profileHandle": "calz_1",
+   "profileDisplayName": "Calum Milton",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
+   "url": "https://www.tiktok.com/@calz_1/video/7615603921054108950",
+   "embedUrl": "https://www.tiktok.com/player/v1/7615603921054108950",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7615603921054108950/thumbnail.webp",
+   "title": null,
+   "caption": "Leaving the molten metal to harden in the ladle!  #moltenmetal #request #satisfying",
+   "publishedAt": "2026-03-10T12:32:51.000Z",
+   "durationSeconds": 64,
+   "viewsCount": 709500,
+   "likesCount": 20800,
+   "commentsCount": 251,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "leaving the molten metal in the ladle as requested. After 5 minutes, now it's cooled. Let's tip it out. . . . . . . .",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_ee90847bf6072735ff5e8ac55989",
+   "platform": "instagram",
+   "platformId": "DgjjOzbEU2T",
+   "profileHandle": "kchiucinematography",
+   "profileDisplayName": "Kevin Chiu",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/kchiucinematography/pfp.webp",
+   "url": "https://www.instagram.com/p/DgjjOzbEU2T/",
+   "embedUrl": "https://www.instagram.com/p/DgjjOzbEU2T/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgjjOzbEU2T/thumbnail.webp",
+   "title": null,
+   "caption": "It’s been truly nothing short of a wonderful year working with @pulpriothair and L’Oreal USA along with this incredible group of educators in producing these virtual masterclasses and educational content teaching vivid hair color to stylists across the country. While it’s been WORK, it’s also been one of the tremendous joys of my year. Y’all have been such a joy to learn from, laugh and dance with, and work with! Thank you so much for your kindness and good humor in welcoming us all in to help make these pieces with you and thank you to the mighty crew this year in helping make these pieces happen! \n\nCheers to all the Pulp Riot artists I’ve had the joy of meeting this year 🙏🏼\n@kristopherfonseca \n@coryhoffmanhair \n@themanemichael \n@kaitlin_bridget \n@kellyawesomesauce \n@shurie \n@erin.mane.maven \n@daphnejdiaz \n@dlohair \n@thejaibexperience \n@beautyby_sabs \n@anitadoyourhair \n@trasjourney \n\nDirected by @kristopherfonseca\nEP @kchiucinematography\nDP @kchiucinematography\nDIT @ianthedop\nGaffer @calebweiss\nKey Grip @noahmbartel\nGrip @jameskolsby @wh0.one \nCam Ops @sfogliatallecypher @calebkebob\nSound Mixer @a.smoll @trevormisplay\nEdit/Color @kchiucinematography",
+   "publishedAt": "2026-12-05T05:40:35.000Z",
+   "durationSeconds": 39,
+   "viewsCount": null,
+   "likesCount": 384,
+   "commentsCount": 9,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "colors in a repeating pattern throughout the entire head. In each subsection, I want three molten metal zones, the root, the mids, and the ends. I want two silversmith zones that will fall in between",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_576e7600b887d0a2c762ddd19fea",
+   "platform": "tiktok",
+   "platformId": "7689029656669850898",
+   "profileHandle": "hjellpksfzu",
+   "profileDisplayName": "프로미니",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/hjellpksfzu/pfp.webp",
+   "url": "https://www.tiktok.com/@hjellpksfzu/video/7689029656669850898",
+   "embedUrl": "https://www.tiktok.com/player/v1/7689029656669850898",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7689029656669850898/thumbnail.webp",
+   "title": null,
+   "caption": "5G 자세에서 308 스테인리스강 용접 시 핵심은 와이어 공급 위치입니다.",
+   "publishedAt": "2026-09-24T09:22:09.000Z",
+   "durationSeconds": 63,
+   "viewsCount": 30600,
+   "likesCount": 1124,
+   "commentsCount": 12,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Welding 308 stainless steel in 5G. In Korea, we call this droplet welding. Molten metal is fed in one drop at a time. This method can complete the root and cap in one pass. Anyone",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_04f3ac1dd8d2719d77524233d52e",
+   "platform": "instagram",
+   "platformId": "DWSggrXAjzg",
+   "profileHandle": "devraiartvillage",
+   "profileDisplayName": "Devrai Art Village",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/devraiartvillage/pfp.webp",
+   "url": "https://www.instagram.com/reel/DWSggrXAjzg/",
+   "embedUrl": "https://www.instagram.com/reel/DWSggrXAjzg/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DWSggrXAjzg/thumbnail.webp",
+   "title": null,
+   "caption": "श्री गणेशाय नमः! \n\n#devraiartvillage #moltenmetalpainting #evolvingtraditionalart #devraiorganiccasting #panchgani",
+   "publishedAt": "2026-03-25T01:40:21.000Z",
+   "durationSeconds": 43.351,
+   "viewsCount": 2186,
+   "likesCount": 82,
+   "commentsCount": 0,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Molten metal Ganpati Bapta Dirga is making the little mouse there but look at the border designs. Intricate",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_b29dbf970cd22194a1f71ade0e4c",
+   "platform": "tiktok",
+   "platformId": "7716101139019681037",
+   "profileHandle": "wowlife777",
+   "profileDisplayName": "Wow life",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/wowlife777/pfp.webp",
+   "url": "https://www.tiktok.com/@wowlife777/video/7716101139019681037",
+   "embedUrl": "https://www.tiktok.com/player/v1/7716101139019681037",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7716101139019681037/thumbnail.webp",
+   "title": null,
+   "caption": "How Does a Tiny Gap Make a Weld Stronger?#Welding #Welder #WeldingTechnology #foryoupage #Knowledge",
+   "publishedAt": "2026-12-06T08:14:10.000Z",
+   "durationSeconds": 61,
+   "viewsCount": 15200,
+   "likesCount": 410,
+   "commentsCount": 3,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "the two steel plates. But if the two pieces of metal are pressed too tightly together, the molten metal cannot properly reach the bottom of the joint, leading to defects such as incomplete penetration",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_bc151e2a7bdd569187d13a708f3a",
+   "platform": "instagram",
+   "platformId": "De2iaR1JIxE",
+   "profileHandle": "bonkerscards",
+   "profileDisplayName": "Gordy Bonker II",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/bonkerscards/pfp.webp",
+   "url": "https://www.instagram.com/reel/De2iaR1JIxE/",
+   "embedUrl": "https://www.instagram.com/reel/De2iaR1JIxE/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De2iaR1JIxE/thumbnail.webp",
+   "title": null,
+   "caption": "One of Griffey’s best inserts! My favorite of his I’ve had in recent memory. Available for sale or trade! \n\n#baseballcards #sportscards #collector",
+   "publishedAt": "2026-10-23T21:36:35.000Z",
+   "durationSeconds": 40.299,
+   "viewsCount": 12870,
+   "likesCount": 120,
+   "commentsCount": 9,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Card of the day here guys, 1999 Skybox Molten Metal. This is the Ken Griffey Jr. and it's numbered out of 500. This specific copy is 499 out of",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  }
+ ],
+ "verdict": {
+  "status": "not_applicable"
+ },
+ "meta": {
+  "source": "fixture",
+  "creditsConsumed": 866,
+  "tookMs": 7073
+ }
+}
