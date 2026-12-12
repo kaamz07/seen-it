@@ -1,0 +1,946 @@
+{
+ "id": "dubai-chocolate",
+ "understanding": {
+  "input": "text",
+  "name": "Dubai chocolate bar",
+  "brand": null,
+  "category": "chocolate bar",
+  "variants": [
+   "Dubai chocolate bar",
+   "Dubai chocolate",
+   "Dubai choc bar",
+   "Dubai chocolate bar viral",
+   "pistachio Dubai chocolate",
+   "Dubai choclate bar"
+  ],
+  "visualDescription": "A glossy milk or dark chocolate bar with a crunchy pistachio kataifi filling, often shown being snapped open to reveal green pistachio cream and shredded pastry inside.",
+  "isVideoHunt": false,
+  "keyPhrases": [
+   "Dubai chocolate",
+   "pistachio cream",
+   "kataifi pastry",
+   "snap it open"
+  ]
+ },
+ "pinned": {
+  "id": "cnt_26338f473ecc1450718489350b44",
+  "platform": "tiktok",
+  "platformId": "7702564905567784214",
+  "profileHandle": "cleanwithemma3",
+  "profileDisplayName": "Clean with emma",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/cleanwithemma3/pfp.webp",
+  "url": "https://www.tiktok.com/@cleanwithemma3/video/7702564905567784214",
+  "embedUrl": "https://www.tiktok.com/player/v1/7702564905567784214",
+  "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7702564905567784214/thumbnail.webp",
+  "title": null,
+  "caption": "£690 for a GIANT Dubai Chocolate Bar?! 😱🍫💚 Wait Until You See That INSANE Pistachio Filling! #cookingtips #Cooking #FoodTok #EasyRecipes ",
+  "publishedAt": "2026-10-30T20:45:53.000Z",
+  "durationSeconds": 69,
+  "viewsCount": 215200,
+  "likesCount": 3768,
+  "commentsCount": 14,
+  "match": [
+   "mentioned"
+  ],
+  "visualScore": 0.7977383136749268,
+  "sponsored": false,
+  "sponsoredReasons": [],
+  "matchLine": {
+   "text": "690 pounds for a giant Dubai chocolate bar. When a customer sent me this commission for her sister's",
+   "source": "transcript",
+   "startSeconds": 0
+  },
+  "frames": [
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7702564905567784214/1_0.60.1d607e7a090f140fcbb370a2e51d6de5.3005286_3051437.webp",
+    "timestampSeconds": 0.6,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7702564905567784214/7_7.60.1d607e7a090f140fcbb370a2e51d6de5.3328366_3367419.webp",
+    "timestampSeconds": 7.6,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7702564905567784214/13_12.23.1d607e7a090f140fcbb370a2e51d6de5.3543490_3577569.webp",
+    "timestampSeconds": 12.23,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7702564905567784214/21_18.63.1d607e7a090f140fcbb370a2e51d6de5.3790346_3830615.webp",
+    "timestampSeconds": 18.63,
+    "visualScore": 0.7977383136749268
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7702564905567784214/24_22.40.1d607e7a090f140fcbb370a2e51d6de5.3922950_3954653.webp",
+    "timestampSeconds": 22.4,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7702564905567784214/30_33.43.1d607e7a090f140fcbb370a2e51d6de5.4135842_4167231.webp",
+    "timestampSeconds": 33.43,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7702564905567784214/36_52.43.15a0eb60f9db214c3b34368cbcc23664.126958_165869.webp",
+    "timestampSeconds": 52.43,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7702564905567784214/42_69.23.15a0eb60f9db214c3b34368cbcc23664.411572_455589.webp",
+    "timestampSeconds": 69.23,
+    "visualScore": null
+   }
+  ]
+ },
+ "matches": [
+  {
+   "id": "cnt_9be911653ac0eaa570f2933e8fe9",
+   "platform": "tiktok",
+   "platformId": "7694027585402998047",
+   "profileHandle": "_fair.light_",
+   "profileDisplayName": "🍬fair.light🍬",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/_fair.light_/pfp.webp",
+   "url": "https://www.tiktok.com/@_fair.light_/video/7694027585402998047",
+   "embedUrl": "https://www.tiktok.com/player/v1/7694027585402998047",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7694027585402998047/thumbnail.webp",
+   "title": null,
+   "caption": "#dubaichocolate #dubaichocolatebar #pistachio #minichocolatebars",
+   "publishedAt": "2026-10-07T21:00:00.000Z",
+   "durationSeconds": 30,
+   "viewsCount": 31400,
+   "likesCount": 176,
+   "commentsCount": 3,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": 0.6061112284660339,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "It's definitely more chocolate versus the filling. Mmm! I got a mini Dubai chocolate bar. Look how cute that is. That's actually pretty heavy. Oh, that's not too bad. That's not like super melted at all. It's crunchy. Super soft chocolate. For the price point and the free shipping, that's a good Dubai chocolate bar. Because most of the time they're so much more expensive than this.",
+    "source": "transcript",
+    "startSeconds": 0
+   },
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694027585402998047/2_1.20.115fe9ea52253cf1a850d545c0861ed3.1730404_1771083.webp",
+     "timestampSeconds": 1.2,
+     "visualScore": 0.6061112284660339
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694027585402998047/4_3.00.115fe9ea52253cf1a850d545c0861ed3.1820146_1868375.webp",
+     "timestampSeconds": 3,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694027585402998047/7_6.60.115fe9ea52253cf1a850d545c0861ed3.1968818_2007149.webp",
+     "timestampSeconds": 6.6,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694027585402998047/10_9.40.115fe9ea52253cf1a850d545c0861ed3.2096790_2138397.webp",
+     "timestampSeconds": 9.4,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694027585402998047/13_12.43.115fe9ea52253cf1a850d545c0861ed3.2219854_2274891.webp",
+     "timestampSeconds": 12.43,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694027585402998047/16_15.00.115fe9ea52253cf1a850d545c0861ed3.2366206_2406269.webp",
+     "timestampSeconds": 15,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694027585402998047/19_23.00.115fe9ea52253cf1a850d545c0861ed3.2498618_2550631.webp",
+     "timestampSeconds": 23,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694027585402998047/22_30.60.115fe9ea52253cf1a850d545c0861ed3.2660642_2719769.webp",
+     "timestampSeconds": 30.6,
+     "visualScore": null
+    }
+   ]
+  },
+  {
+   "id": "cnt_ce10733e65bd101b1795b61313ac",
+   "platform": "instagram",
+   "platformId": "DduXmZev9Ng",
+   "profileHandle": "kin.elevital",
+   "profileDisplayName": "Youssef Maazami | Healthy Desserts 🍫",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/kin.elevital/pfp.webp",
+   "url": "https://www.instagram.com/reel/DduXmZev9Ng/",
+   "embedUrl": "https://www.instagram.com/reel/DduXmZev9Ng/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DduXmZev9Ng/thumbnail.webp",
+   "title": null,
+   "caption": "🍫🌿 White Chocolate Dubai Pistachio Biscoff\n\nThis is the ultimate guide to making homemade Dubai chocolate, Biscoff flavour, and it's easier than you think.\n\nComment DUBAI and I'll send you 5 of my most-asked-for recipes, free 🍫\n\nHomemade Biscoff cookies\n• 1½ cups (140 g) almond flour\n• ¼ cup (55 g) coconut sugar\n• 2 tbsp (40 g) maple syrup\n• 2 tbsp (28 g) coconut oil, melted\n• 1 tsp cinnamon\n• ½ tsp ground ginger\n• ¼ tsp nutmeg\n• Pinch of fleur de sel\n\nPistachio layer\n• 1½ cups (260 g) white chocolate, melted\n• 1 cup (125 g) pistachios, blended into a smooth butter\n\nFilling\n• ¼ cup (30 g) chopped pistachios\n• ½ cup (30 g) golden knafeh\n• Homemade Biscoff crumbs (from above)\n\nMix everything for the Biscoff cookies until you get a soft dough. Roll it out to about 3 mm between two sheets of parchment, cut into rectangles, and bake at 325°F / 160°C for 8 to 10 minutes, until the edges are golden. Let cool completely, then crumble.\n\nPour half the melted white chocolate into a chocolate bar mould and freeze until set.\n\nBlend the pistachios until you get a smooth, glossy pistachio butter — it takes longer than you think, keep going until it's completely smooth. Pour it over the set chocolate layer.\n\nScatter the chopped pistachios, knafeh and Biscoff crumbs evenly over the filling.\n\nPour the remaining melted white chocolate on top, covering everything completely.\n\nFreeze until firm, then unmould and break into pieces.\n\n💬 Would you try this combo?\n#dubaichocolate #pistachio #whitechocolate #nobake #healthydessert",
+   "publishedAt": "2026-09-25T20:58:43.000Z",
+   "durationSeconds": 30.566,
+   "viewsCount": 95235,
+   "likesCount": 3326,
+   "commentsCount": 119,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": 0.7996512055397034,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "You'll end up with a Dubai chocolate bar that has pistachio, kanafe and biscoff in every bite.",
+    "source": "transcript",
+    "startSeconds": 19.684
+   },
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DduXmZev9Ng/1_0.07.b423b5fec2fce8bd759768a08a1836c0.1127322_1189775.webp",
+     "timestampSeconds": 0.07,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DduXmZev9Ng/6_5.73.b423b5fec2fce8bd759768a08a1836c0.1399778_1455807.webp",
+     "timestampSeconds": 5.73,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DduXmZev9Ng/11_7.70.b423b5fec2fce8bd759768a08a1836c0.1660510_1697003.webp",
+     "timestampSeconds": 7.7,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DduXmZev9Ng/17_12.27.b423b5fec2fce8bd759768a08a1836c0.1971446_2023833.webp",
+     "timestampSeconds": 12.27,
+     "visualScore": 0.7996512055397034
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DduXmZev9Ng/20_14.87.b423b5fec2fce8bd759768a08a1836c0.2146764_2247849.webp",
+     "timestampSeconds": 14.87,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DduXmZev9Ng/25_19.47.b423b5fec2fce8bd759768a08a1836c0.2573406_2636079.webp",
+     "timestampSeconds": 19.47,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DduXmZev9Ng/30_25.10.b423b5fec2fce8bd759768a08a1836c0.2884210_2948243.webp",
+     "timestampSeconds": 25.1,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DduXmZev9Ng/35_29.60.b423b5fec2fce8bd759768a08a1836c0.3189028_3249529.webp",
+     "timestampSeconds": 29.6,
+     "visualScore": null
+    }
+   ]
+  },
+  {
+   "id": "cnt_5e489173cfcebd3864b11072b14a",
+   "platform": "tiktok",
+   "platformId": "7699372726506573070",
+   "profileHandle": "coreyasmr",
+   "profileDisplayName": "Corey ASMR",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/coreyasmr/pfp.webp",
+   "url": "https://www.tiktok.com/@coreyasmr/video/7699372726506573070",
+   "embedUrl": "https://www.tiktok.com/player/v1/7699372726506573070",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7699372726506573070/thumbnail.webp",
+   "title": null,
+   "caption": "FIRST TIME TRYING DUBAI CHOCOLATE! Shoutout to @yafagoldencoffeeusa for supplying it! #asmr #mukbangasmr #mukbang #eatingasmr Eating ASMR - Mukbang ASMR - ASMR",
+   "publishedAt": "2026-10-22T06:18:45.000Z",
+   "durationSeconds": 155,
+   "viewsCount": 210100,
+   "likesCount": 11100,
+   "commentsCount": 204,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": 0.6830385327339172,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "trying dubai chocolate for the first time",
+    "source": "transcript",
+    "startSeconds": 0
+   },
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699372726506573070/1_0.20.9ffb8b8b18292a3ef910542cbf672cf4.180564_214745.webp",
+     "timestampSeconds": 0.2,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699372726506573070/11_13.80.9ffb8b8b18292a3ef910542cbf672cf4.492482_522987.webp",
+     "timestampSeconds": 13.8,
+     "visualScore": 0.6830385327339172
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699372726506573070/15_23.83.9ffb8b8b18292a3ef910542cbf672cf4.613222_654195.webp",
+     "timestampSeconds": 23.83,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699372726506573070/22_48.40.9ffb8b8b18292a3ef910542cbf672cf4.886274_929401.webp",
+     "timestampSeconds": 48.4,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699372726506573070/29_77.23.9ffb8b8b18292a3ef910542cbf672cf4.1159756_1198129.webp",
+     "timestampSeconds": 77.23,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699372726506573070/36_92.00.9ffb8b8b18292a3ef910542cbf672cf4.1434068_1469515.webp",
+     "timestampSeconds": 92,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699372726506573070/43_112.20.9ffb8b8b18292a3ef910542cbf672cf4.1701434_1748091.webp",
+     "timestampSeconds": 112.2,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7699372726506573070/50_155.80.9ffb8b8b18292a3ef910542cbf672cf4.2013278_2047479.webp",
+     "timestampSeconds": 155.8,
+     "visualScore": null
+    }
+   ]
+  },
+  {
+   "id": "cnt_6fa1ae665a3c574eb4ae5d8b53ca",
+   "platform": "instagram",
+   "platformId": "DdKFgC4vW_k",
+   "profileHandle": "yoeats23",
+   "profileDisplayName": "Yosef Haiem",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/yoeats23/pfp.webp",
+   "url": "https://www.instagram.com/reel/DdKFgC4vW_k/",
+   "embedUrl": "https://www.instagram.com/reel/DdKFgC4vW_k/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdKFgC4vW_k/thumbnail.webp",
+   "title": null,
+   "caption": "Healthy Dubai chocolate as a light snack",
+   "publishedAt": "2026-09-11T18:55:52.000Z",
+   "durationSeconds": 60.866,
+   "viewsCount": 1290915,
+   "likesCount": 102899,
+   "commentsCount": 274,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": 0.7119686603546143,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "I got some Dubai chocolate as a light snack.",
+    "source": "transcript",
+    "startSeconds": 0.068
+   },
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdKFgC4vW_k/1_2.00.d91c5ddd6e5b91112b6c1f577a87a0b1.1268482_1354097.webp",
+     "timestampSeconds": 2,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdKFgC4vW_k/5_10.23.d91c5ddd6e5b91112b6c1f577a87a0b1.1579366_1647949.webp",
+     "timestampSeconds": 10.23,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdKFgC4vW_k/9_20.50.d91c5ddd6e5b91112b6c1f577a87a0b1.1839544_1883569.webp",
+     "timestampSeconds": 20.5,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdKFgC4vW_k/13_30.90.d91c5ddd6e5b91112b6c1f577a87a0b1.2024956_2102725.webp",
+     "timestampSeconds": 30.9,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdKFgC4vW_k/16_36.10.d91c5ddd6e5b91112b6c1f577a87a0b1.2242796_2305909.webp",
+     "timestampSeconds": 36.1,
+     "visualScore": 0.7119686603546143
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdKFgC4vW_k/22_46.57.d91c5ddd6e5b91112b6c1f577a87a0b1.2666788_2734845.webp",
+     "timestampSeconds": 46.57,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdKFgC4vW_k/26_51.70.d91c5ddd6e5b91112b6c1f577a87a0b1.2948638_3035729.webp",
+     "timestampSeconds": 51.7,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdKFgC4vW_k/30_58.10.d91c5ddd6e5b91112b6c1f577a87a0b1.3233996_3316027.webp",
+     "timestampSeconds": 58.1,
+     "visualScore": null
+    }
+   ]
+  },
+  {
+   "id": "cnt_4443283d823777fb3d2aff82c9d1",
+   "platform": "tiktok",
+   "platformId": "7714492927652810005",
+   "profileHandle": "anniesbucketlist",
+   "profileDisplayName": "Anniesbucketlist",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/anniesbucketlist/pfp.webp",
+   "url": "https://www.tiktok.com/@anniesbucketlist/video/7714492927652810005",
+   "embedUrl": "https://www.tiktok.com/player/v1/7714492927652810005",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714492927652810005/thumbnail.webp",
+   "title": null,
+   "caption": "@Fix Dessert Chocolatier is the ORIGINAL DUBAI CHOCOLATE all the way from the UAE is now currently in Sydney for their first ever pop-up here at Westfield Sydney CBD   📍Westfield Sydney CBD Cnr Pitt St Mall & Market St,  Level 4 (near Prada)  🗓️ 2 Dec - 24 Dec, 9:30am - 7pm  Flavours:  Can’t Get Knafeh Of It (Original Dubai Chocolate) $43.90 Can’t Get Knafeh Of It (White Chocolate) $43.90 Can’t Get Knafeh Of It (Midnight Edition - 72% Dark Chocolate) $43.90 Catch Me If Pecan (Golden Caramelised Pecand in caramelised chocolate) $43.90 #fixdessertchocolatier #dubaichocolate #dubaichocolatepopup #fixdessertpopup #dubaichocolatesydney Westfield Sydney, Westfield Sydney pop up ",
+   "publishedAt": "2026-12-02T00:12:41.000Z",
+   "durationSeconds": 21,
+   "viewsCount": 145000,
+   "likesCount": 6102,
+   "commentsCount": 51,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": 0.7530945539474487,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "The original Dubai chocolate is in Sydney.",
+    "source": "transcript",
+    "startSeconds": 0
+   },
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7714492927652810005/1_2.83.494a24749cb3e2344fc08211d4c704bd.3660056_3729371.webp",
+     "timestampSeconds": 2.83,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7714492927652810005/3_8.83.494a24749cb3e2344fc08211d4c704bd.3778302_3817853.webp",
+     "timestampSeconds": 8.83,
+     "visualScore": 0.7530945539474487
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7714492927652810005/4_9.23.494a24749cb3e2344fc08211d4c704bd.3817854_3861791.webp",
+     "timestampSeconds": 9.23,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7714492927652810005/5_9.83.494a24749cb3e2344fc08211d4c704bd.3861792_3894523.webp",
+     "timestampSeconds": 9.83,
+     "visualScore": 0.6370018720626831
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7714492927652810005/7_15.60.494a24749cb3e2344fc08211d4c704bd.3950936_3996661.webp",
+     "timestampSeconds": 15.6,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7714492927652810005/8_16.83.494a24749cb3e2344fc08211d4c704bd.3996662_4076927.webp",
+     "timestampSeconds": 16.83,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7714492927652810005/10_19.23.93c893d491a3ebc74d6c4ed4e2876201.0_75377.webp",
+     "timestampSeconds": 19.23,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7714492927652810005/11_20.20.93c893d491a3ebc74d6c4ed4e2876201.75378_137195.webp",
+     "timestampSeconds": 20.2,
+     "visualScore": null
+    }
+   ]
+  },
+  {
+   "id": "cnt_22367ff9824895ca3fe3596a2126",
+   "platform": "instagram",
+   "platformId": "De_zsl2k75-",
+   "profileHandle": "khaleejtimes",
+   "profileDisplayName": "Khaleej Times",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/khaleejtimes/pfp.webp",
+   "url": "https://www.instagram.com/reel/De_zsl2k75-/",
+   "embedUrl": "https://www.instagram.com/reel/De_zsl2k75-/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De_zsl2k75-/thumbnail.webp",
+   "title": null,
+   "caption": "Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum announced that FIX Dessert, the brand behind the viral Dubai Chocolate, has won the Dubai-it Award in the Business Category.⁠\n⁠\nFounded by Sarah Hamouda and Yezen Alani, the brand became a global phenomenon with its pistachio kunafa chocolate bar, inspiring countless versions worldwide.⁠\n⁠\nSales of Dubai-style chocolate surged by 1,234% in just one year, with products now sold in markets worldwide and at more than 100 airports, Sheikh Hamdan revealed.⁠\n⁠\nCongratulating the founders, the Dubai Crown Prince said: “This is the spirit of Dubai-it: transforming a simple home-based business into a global success.”⁠\n⁠\nFrom a local creation to an international trend, Dubai Chocolate continues to make its mark around the world.⁠\n⁠\nFor more info visit our KT link in the bio 🔗⁠\n⁠\n #Khaleejtimes #DubaiIt #UAE #FIXDessert #DubaiChocolate #SheikhHamdan",
+   "publishedAt": "2026-10-27T12:03:23.000Z",
+   "durationSeconds": 44.693,
+   "viewsCount": 52684,
+   "likesCount": 638,
+   "commentsCount": 8,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Burj Al Arab? Wanna see Burj Khalifa?\" Now people are coming into Dubai, \"Where can I get Dubai chocolate?\" A whole new category of chocolate has gone worldwide that has the Dubai name attached to",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_678bd02ef43b7167e4322ae61687",
+   "platform": "tiktok",
+   "platformId": "7693648812916673806",
+   "profileHandle": "wanderingpassports",
+   "profileDisplayName": "Lauren & Aaron | Travel & Food",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/wanderingpassports/pfp.webp",
+   "url": "https://www.tiktok.com/@wanderingpassports/video/7693648812916673806",
+   "embedUrl": "https://www.tiktok.com/player/v1/7693648812916673806",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7693648812916673806/thumbnail.webp",
+   "title": null,
+   "caption": "@Chocolena USA 🇺🇸 has the most insane lineup of sweet treats 🍫  📍3905 Union Deposit Rd Harrisburg, PA 17109 The menu options are basically unlimited. They have crepes, waffles, mini pancakes, fruit pastries, cookie bombs, milkshakes, coffee, mojitos, Dubai chocolate strawberry cups, and more ✨  #harrisburg #harrisburgpa #camphill #dessert #dessertlovers ",
+   "publishedAt": "2026-10-06T20:07:16.000Z",
+   "durationSeconds": 56,
+   "viewsCount": 154300,
+   "likesCount": 9682,
+   "commentsCount": 54,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "over-the-top sweet treats and an extensive menu of brownie-stuffed crepes, cookie bombs, milkshakes, Dubai chocolate treats, and honestly, so much more. We started off with these cookie bombs that just looked",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_2f4fb744f14dbaf58e7e27e34b7b",
+   "platform": "instagram",
+   "platformId": "DgtpCgfTEQP",
+   "profileHandle": "sydneyhalalfoodblogger",
+   "profileDisplayName": "SydneyHalalFoodBlogger",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/sydneyhalalfoodblogger/pfp.webp",
+   "url": "https://www.instagram.com/reel/DgtpCgfTEQP/",
+   "embedUrl": "https://www.instagram.com/reel/DgtpCgfTEQP/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgtpCgfTEQP/thumbnail.webp",
+   "title": null,
+   "caption": "THE ORIGINAL DUBAI CHOCOLATE THAT BROKE THE INTERNET HAS FINALLY ARRIVED IN SYDNEY! 🤯🍫\n\nSydney, are you ready for THIS? The wait is over! FIX Dessert Chocolatier, the creators behind the viral Dubai Chocolate sensation, have brought their iconic handcrafted chocolate bars to Australia for the first time!\n\nFrom the iconic Can’t Get Knafeh Of It to Mind Your Own Biscuit, Catch Me If Pecan and Honey I’m Comb, these flavours are seriously tempting! 🤤\n\nPreviously, you’d have to get these in Dubai, Abu Dhabi or Harrods London. Now they’re right here in Sydney!\n\nBut don’t wait too long because this exclusive pop-up is only here until December 24, and stocks are limited!\n\n📍 Westfield Sydney, Level 4 near Prada\n💰 $43.50 per bar\n🍫 Six original flavours\n📅 Until 24 December, while stocks last\n\nNow we need to know… ARE THEY WORTH THE HYPE? 👀\n\nAnd if you could take home just ONE flavour from @fixdessertchocolatier which would it be? Tag your chocolate bestie who needs to come with you!\n\n#FIXDessertChocolatier #DubaiChocolate #SydneyFoodies #SydneyEats #FoodieAustralia",
+   "publishedAt": "2026-12-09T03:47:41.000Z",
+   "durationSeconds": 47.7,
+   "viewsCount": 27725,
+   "likesCount": 273,
+   "commentsCount": 54,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Stop scrolling, the actual original Dubai chocolate just broke the internet has officially landed in Australia. And I just got my hands on it.",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_42c24e455478a56ffcaaf1716c2b",
+   "platform": "tiktok",
+   "platformId": "7705903843233516830",
+   "profileHandle": "kesley.leroy",
+   "profileDisplayName": "Kesley Jade Mikesell",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/kesley.leroy/pfp.webp",
+   "url": "https://www.tiktok.com/@kesley.leroy/video/7705903843233516830",
+   "embedUrl": "https://www.tiktok.com/player/v1/7705903843233516830",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7705903843233516830/thumbnail.webp",
+   "title": null,
+   "caption": "POV: You thought Dubai chocolate couldn’t get any better… 👀🤎 @Russell Stover Chocolates I’m obsessed! Find the new Hawaiian Style at Walmart! #ad",
+   "publishedAt": "2026-11-08T20:42:39.000Z",
+   "durationSeconds": 64,
+   "viewsCount": 84000,
+   "likesCount": 4306,
+   "commentsCount": 17,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": true,
+   "sponsoredReasons": [
+    "#ad",
+    "ad"
+   ],
+   "matchLine": {
+    "text": "If you are obsessed with the Dubai chocolate trend, you need to see what I found. We do have to go to Walmart to get it though. So I'm",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_d59c14282ba694aa11684e3501ca",
+   "platform": "instagram",
+   "platformId": "DgTJzxjRbxz",
+   "profileHandle": "foodincleveland",
+   "profileDisplayName": "Food in Cleveland",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/foodincleveland/pfp.webp",
+   "url": "https://www.instagram.com/reel/DgTJzxjRbxz/",
+   "embedUrl": "https://www.instagram.com/reel/DgTJzxjRbxz/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgTJzxjRbxz/thumbnail.webp",
+   "title": null,
+   "caption": "🍫🚨 @crependrip just opened their second location in Mentor, OH, and we are so excited!\n\n⭐️ Stop in for made-to-order treats like Crepes, Waffles, Smoothies, and more! Just make sure you get their cheesy Nabulsi Kunafa and one of their Dubai Chocolate-style sweets! \n\n⏰ Monday through Thursday & Sunday: 3 PM to 11 PM \nFriday & Saturday: 3 PM to 12 AM\n\n📍 9209 Mentor Avenue in Mentor, OH (in Staples Plaza next to GameStop)",
+   "publishedAt": "2026-11-28T20:53:42.000Z",
+   "durationSeconds": 52.132,
+   "viewsCount": 47130,
+   "likesCount": 524,
+   "commentsCount": 34,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "that's topped with milk, white, and dark chocolates. Crepe and Drip also has a variety of Dubai chocolate items, which are chocolate and and pistachio based. Their Dubai Waffle is my personal favorite.",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_fdf82e0899e6e9ad31cbb9fdc7ad",
+   "platform": "instagram",
+   "platformId": "De4C9-uM15T",
+   "profileHandle": "fashioneiress",
+   "profileDisplayName": "Sonam Babani",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/fashioneiress/pfp.webp",
+   "url": "https://www.instagram.com/reel/De4C9-uM15T/",
+   "embedUrl": "https://www.instagram.com/reel/De4C9-uM15T/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De4C9-uM15T/thumbnail.webp",
+   "title": null,
+   "caption": "You know it’s officially festive season when the Bateel boxes start arriving. 🎁✨\n\nIt’s become a yearly tradition I genuinely look forward to. I love how seamlessly their dates and handcrafted delicacies fit into both my daily routine and my bigger celebratory moments. The new collection they dropped this season is honestly outstanding—you just can’t go wrong gifting Bateel. 🪔\n\nP.S. If you’re curating your festive gifts, visit their boutique at Jio World Drive, 1st Floor.\n\n#Bateel #DiscoverTheDifference #DiwaliWithBateel",
+   "publishedAt": "2026-10-24T11:46:37.000Z",
+   "durationSeconds": 64.9,
+   "viewsCount": 10091,
+   "likesCount": 1618,
+   "commentsCount": 11,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "date of Makassi today and their new flavors just blew me away. We're talking their viral Dubai chocolate bar, the one in strawberry matcha is just beyond and my most favorite product in the store right",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_9aee1028c640052cbd0f4d3e771f",
+   "platform": "tiktok",
+   "platformId": "7701900472973544717",
+   "profileHandle": "lisanguyen",
+   "profileDisplayName": "Lisa Nguyen",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/lisanguyen/pfp.webp",
+   "url": "https://www.tiktok.com/@lisanguyen/video/7701900472973544717",
+   "embedUrl": "https://www.tiktok.com/player/v1/7701900472973544717",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7701900472973544717/thumbnail.webp",
+   "title": null,
+   "caption": "My top 5 instant ramen creations from last year’s challenge",
+   "publishedAt": "2026-10-29T01:47:40.000Z",
+   "durationSeconds": 67,
+   "viewsCount": 34300,
+   "likesCount": 4622,
+   "commentsCount": 11,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "redemption for day 14 when my stand mixer walked right off the counter. Number 4 is the ramen Dubai chocolate bar, one of the most requested last year. I used mama thumb yum noodles, the ones my brother and",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_983e25d1760269e768e26fb765c6",
+   "platform": "instagram",
+   "platformId": "DgO46KUTEYS",
+   "profileHandle": "placesinsydney",
+   "profileDisplayName": "PlacesinSydney",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/placesinsydney/pfp.webp",
+   "url": "https://www.instagram.com/reel/DgO46KUTEYS/",
+   "embedUrl": "https://www.instagram.com/reel/DgO46KUTEYS/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgO46KUTEYS/thumbnail.webp",
+   "title": null,
+   "caption": "Froyo lovers, you NEED to check out this epic DIY froyo bar in Western Sydney! 🍦\n\nYooki Froyo has 8 frozen yoghurt flavours to choose from, including 3 seasonal flavours, plus incredible amount of toppings and sauces to build your dream dessert.\n\nThey’re open til late - Sun to Thurs til 10pm and Fri & Sat til 11pm, making it the perfect late-night dessert stop!\n\n📍 @yookifroyo , Sefton\n\n#SydneyDesserts #SydneyFoodies #WesternSydney #Froyo #SydneyEats",
+   "publishedAt": "2026-11-27T05:07:57.000Z",
+   "durationSeconds": 39,
+   "viewsCount": 41746,
+   "likesCount": 310,
+   "commentsCount": 29,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "seasonal, this new chocolate one and Ultimate Pistachio and Kataifi Crunch makes for a perfect Dubai chocolate froyo I'm building. I added strawberries, pistachio crunch and sauce and brownies. I'm also",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_208cfa8fa6207c8a9ecaedd3c56f",
+   "platform": "tiktok",
+   "platformId": "7713384551078186254",
+   "profileHandle": "foodincleveland",
+   "profileDisplayName": "Food in Cleveland - Meghan",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/foodincleveland/pfp.webp",
+   "url": "https://www.tiktok.com/@foodincleveland/video/7713384551078186254",
+   "embedUrl": "https://www.tiktok.com/player/v1/7713384551078186254",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7713384551078186254/thumbnail.webp",
+   "title": null,
+   "caption": "🍫 Crepe N’ Drip is now open in Mentor!  📍 9209 Mentor Avenue in Mentor, OH (in Staples Plaza next to GameStop) #ohio #cleveland #dessert #clevelandohio #northeastohio ",
+   "publishedAt": "2026-11-29T00:31:58.000Z",
+   "durationSeconds": 52,
+   "viewsCount": 21400,
+   "likesCount": 820,
+   "commentsCount": 8,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "that's topped with milk, white, and dark chocolates. Crepe and Drip also has a variety of Dubai chocolate items, which are chocolate and pistachio based. Their Dubai waffle is my personal favorite.",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_d43678d8813ffe87c88ef339b1a0",
+   "platform": "tiktok",
+   "platformId": "7710260545751911698",
+   "profileHandle": "crownpastries",
+   "profileDisplayName": "Crown pastries",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/crownpastries/pfp.webp",
+   "url": "https://www.tiktok.com/@crownpastries/video/7710260545751911698",
+   "embedUrl": "https://www.tiktok.com/player/v1/7710260545751911698",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7710260545751911698/thumbnail.webp",
+   "title": null,
+   "caption": "🚨 THE KUNAFA STICK EVERYONE IS TALKING ABOUT! 🤯🔥 Golden, crispy, cheesy, and baked to perfection! 😍 5 irresistible flavours, one delicious obsession! 🤤 💰 Only $5.99 📍 Available at all 7 Crown Pastries locations across Ontario! Tag your dessert partner and come taste the hype! 🔥 #KunafaStick #CrownPastries #ViralDesserts #TorontoFoodies #FoodTrends",
+   "publishedAt": "2026-11-20T14:28:50.000Z",
+   "durationSeconds": 32,
+   "viewsCount": 47500,
+   "likesCount": 1240,
+   "commentsCount": 31,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "knappa sticks and they come in five different flavors. Only for $5.99. Today I'm trying the Dubai Chocolate Knappa Stick. And I'm definitely going for the pistachio. Yalla Habibi. Let's try it. I think",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_99df91cdb9c453a93039e672624e",
+   "platform": "tiktok",
+   "platformId": "7687986744825777422",
+   "profileHandle": "mydietistrash",
+   "profileDisplayName": "My Diet is Trash",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/mydietistrash/pfp.webp",
+   "url": "https://www.tiktok.com/@mydietistrash/video/7687986744825777422",
+   "embedUrl": "https://www.tiktok.com/player/v1/7687986744825777422",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7687986744825777422/thumbnail.webp",
+   "title": null,
+   "caption": "Cozy Middle Eastern Cafe in Massachusetts @Cafe Tamra - serving specialty lattes, crepes, sandwiches, samosas and more. Also, the perfect place to work remote.  📍 1440 Westfield St. West Springfield, MA #cafe #massachusetts #westernmass #lattes #crepes ",
+   "publishedAt": "2026-09-21T13:55:47.000Z",
+   "durationSeconds": 40,
+   "viewsCount": 15100,
+   "likesCount": 868,
+   "commentsCount": 19,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "wraps, specialty lattes, samosas, matcha, but of all the things, I of course will choose Dubai chocolate every single time. So this is their Dubai chocolate crepe and the ratio of filling was a gold",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_d9e46c8990978fc2df0a5ea6f8f7",
+   "platform": "tiktok",
+   "platformId": "7710445799502564622",
+   "profileHandle": "lazacafe",
+   "profileDisplayName": "lazacafe",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/lazacafe/pfp.webp",
+   "url": "https://www.tiktok.com/@lazacafe/video/7710445799502564622",
+   "embedUrl": "https://www.tiktok.com/player/v1/7710445799502564622",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7710445799502564622/thumbnail.webp",
+   "title": null,
+   "caption": "Dessert heaven in Bay Ridge and Astoria ✨ ",
+   "publishedAt": "2026-11-21T02:27:49.000Z",
+   "durationSeconds": 18,
+   "viewsCount": 75000,
+   "likesCount": 5203,
+   "commentsCount": 40,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "toppings are super rich and high quality, like chopped pistachios, cheesecake bites, and Dubai chocolate. They also serve knaffes stacked with ice cream sandwiches on top and crepes. This is definitely",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  },
+  {
+   "id": "cnt_3525787bb06b0c03a2a004bbcd83",
+   "platform": "instagram",
+   "platformId": "DgUdPlFTuWh",
+   "profileHandle": "cathy_food_diary",
+   "profileDisplayName": "Cathy | Easy Recipe & Bento  ✨",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/cathy_food_diary/pfp.webp",
+   "url": "https://www.instagram.com/reel/DgUdPlFTuWh/",
+   "embedUrl": "https://www.instagram.com/reel/DgUdPlFTuWh/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgUdPlFTuWh/thumbnail.webp",
+   "title": null,
+   "caption": "Fail-proof Christmas bestseller for small businesses! 🎄🍫 \n\nNo time to toast kunafa from scratch during peak holiday orders? Use ready made pistachio kunafa filling and pair it with 100% Pure New Zealand Butter and Anchor Food Professionals (AFP) Whipping Cream for a silky, rich chocolate ganache that never fails! ✨\n\nFull recipe in the comment below 👇 save this for your Christmas menu and check out more @anchorfp.my! 📌\n\n#DubaiChocolateGanache #AnchorFoodProfessionalsMY",
+   "publishedAt": "2026-11-29T09:05:37.000Z",
+   "durationSeconds": 35.779,
+   "viewsCount": 606415,
+   "likesCount": 4405,
+   "commentsCount": 105,
+   "match": [
+    "mentioned"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "I made this Dubai chocolate three times in a row. No oven heated, super easy and perfect for small businesses. First the",
+    "source": "transcript",
+    "startSeconds": null
+   },
+   "frames": []
+  }
+ ],
+ "verdict": {
+  "status": "ok",
+  "line": "Mostly yes: creators love the crunch and flavor, but some bars cost far too much for commenters.",
+  "tone": "good",
+  "creators": {
+   "score": 93,
+   "source": "oriane",
+   "sampleSize": 19
+  },
+  "comments": {
+   "score": 75,
+   "source": "oriane",
+   "sampleSize": 16
+  },
+  "split": {
+   "organic": {
+    "videos": 18,
+    "views": 3121241,
+    "creatorsScore": 93
+   },
+   "sponsored": {
+    "videos": 1,
+    "views": 84000,
+    "creatorsScore": 98
+   }
+  },
+  "pros": [
+   {
+    "text": "Crunchy with super soft chocolate",
+    "quote": "It's crunchy. Super soft chocolate.",
+    "videoId": "cnt_9be911653ac0eaa570f2933e8fe9",
+    "profileHandle": "_fair.light_",
+    "platform": "tiktok",
+    "source": "transcript",
+    "timestampSeconds": 0,
+    "url": "https://www.tiktok.com/@_fair.light_/video/7694027585402998047"
+   },
+   {
+    "text": "Good value with free shipping",
+    "quote": "For the price point and the free shipping, that's a good Dubai chocolate bar.",
+    "videoId": "cnt_9be911653ac0eaa570f2933e8fe9",
+    "profileHandle": "_fair.light_",
+    "platform": "tiktok",
+    "source": "transcript",
+    "timestampSeconds": 0,
+    "url": "https://www.tiktok.com/@_fair.light_/video/7694027585402998047"
+   },
+   {
+    "text": "Reviewer found real Dubai chocolate amazing",
+    "quote": "bro that's amazing",
+    "videoId": "cnt_5e489173cfcebd3864b11072b14a",
+    "profileHandle": "coreyasmr",
+    "platform": "tiktok",
+    "source": "transcript",
+    "timestampSeconds": 22.8,
+    "url": "https://www.tiktok.com/@coreyasmr/video/7699372726506573070"
+   }
+  ],
+  "cons": [
+   {
+    "text": "One bar priced as a rip off",
+    "quote": "what a rip off 43 for a bar",
+    "videoId": "cnt_4443283d823777fb3d2aff82c9d1",
+    "profileHandle": "anniesbucketlist",
+    "platform": "tiktok",
+    "source": "comment",
+    "timestampSeconds": null,
+    "url": "https://www.tiktok.com/@anniesbucketlist/video/7714492927652810005"
+   },
+   {
+    "text": "Price rejected in this economy",
+    "quote": "$43.90 in this economy? No thanks.",
+    "videoId": "cnt_4443283d823777fb3d2aff82c9d1",
+    "profileHandle": "anniesbucketlist",
+    "platform": "tiktok",
+    "source": "comment",
+    "timestampSeconds": null,
+    "url": "https://www.tiktok.com/@anniesbucketlist/video/7714492927652810005"
+   },
+   {
+    "text": "Most Dubai bars cost much more",
+    "quote": "most of the time they're so much more expensive than this",
+    "videoId": "cnt_9be911653ac0eaa570f2933e8fe9",
+    "profileHandle": "_fair.light_",
+    "platform": "tiktok",
+    "source": "transcript",
+    "timestampSeconds": 0,
+    "url": "https://www.tiktok.com/@_fair.light_/video/7694027585402998047"
+   }
+  ],
+  "totals": {
+   "videos": 19,
+   "views": 3205241
+  }
+ },
+ "meta": {
+  "source": "fixture",
+  "creditsConsumed": 866,
+  "tookMs": 13579
+ }
+}

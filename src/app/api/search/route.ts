@@ -1,23 +1,30 @@
-import type { SearchEvent, SearchRequest } from "@/lib/contract";
+import type { SearchEvent } from "@/lib/contract";
+import { runSearch, toErrorEvent, validateRequest } from "@/lib/server/pipeline";
 
 export const maxDuration = 60;
+export const runtime = "nodejs";
 
-// Foundation stub. The data layer replaces the body with the real pipeline
-// and keeps the same NDJSON event contract.
 export async function POST(req: Request) {
-  const body = (await req.json().catch(() => null)) as SearchRequest | null;
-  const events: SearchEvent[] =
-    !body || (!body.text?.trim() && !body.imageBase64)
-      ? [{ type: "error", code: "bad_input", message: "Add a photo or tell us what you saw." }]
-      : [{ type: "error", code: "internal", message: "Live search is not wired up yet." }];
+  const body = await req.json().catch(() => null);
+  const enc = new TextEncoder();
   const stream = new ReadableStream({
-    start(controller) {
-      const enc = new TextEncoder();
-      for (const e of events) controller.enqueue(enc.encode(JSON.stringify(e) + "\n"));
-      controller.close();
+    async start(controller) {
+      const emit = (e: SearchEvent) => controller.enqueue(enc.encode(JSON.stringify(e) + "\n"));
+      try {
+        await runSearch(validateRequest(body), emit);
+      } catch (error) {
+        console.error("[search] failed", error);
+        emit(toErrorEvent(error));
+      } finally {
+        controller.close();
+      }
     },
   });
   return new Response(stream, {
-    headers: { "Content-Type": "application/x-ndjson; charset=utf-8", "Cache-Control": "no-store" },
+    headers: {
+      "Content-Type": "application/x-ndjson; charset=utf-8",
+      "Cache-Control": "no-store, no-transform",
+      "X-Accel-Buffering": "no",
+    },
   });
 }
