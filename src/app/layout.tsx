@@ -32,7 +32,7 @@ const STEPS = [
 const TOOLS = [
   { name: "Oriane", role: "Video search", href: "https://oriane.xyz", logo: "/logos/oriane.png" },
   { name: "Context.dev", role: "Product page and price", href: "https://www.context.dev", logo: "/logos/context.png" },
-  { name: "Claude", role: "Understanding and verdict", href: "https://www.anthropic.com", logo: "/logos/anthropic.png" },
+  { name: "Devin", role: "Built the app", href: "https://devin.ai", logo: "/logos/devin.png" },
   { name: "Mobbin", role: "Design references", href: "https://mobbin.com", logo: "/logos/mobbin.png" },
   { name: "Vercel", role: "Hosting", href: "https://vercel.com", logo: "/logos/vercel.png" },
 ];
