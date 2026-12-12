@@ -29,7 +29,7 @@ const SCHEMA = {
     },
     visualDescription: {
       type: "string",
-      description: "One sentence describing what a video frame showing this would look like, for visual search.",
+      description: "What a video frame showing this looks like, for visual search. Plain and short, at most 12 words: the subject, what it does, and to what, e.g. 'a cat knocking a glass off a table'. No extra detail the input does not give.",
     },
     isVideoHunt: {
       type: "boolean",
@@ -38,7 +38,7 @@ const SCHEMA = {
     keyPhrases: {
       type: "array",
       items: { type: "string" },
-      description: "2 to 5 short exact phrases (2-4 words) likely spoken or written in that video, most distinctive first, e.g. \"molten metal\", \"into a watermelon\". Use only words from the input or direct synonyms.",
+      description: "2 to 5 short exact phrases (2-4 words) likely spoken or written in that video, most distinctive first, e.g. \"knock over a glass\". Never a single word. Use only words from the input or direct synonyms.",
     },
   },
   required: ["name", "brand", "category", "variants", "visualDescription", "isVideoHunt", "keyPhrases"],
@@ -58,7 +58,7 @@ export function finalizeUnderstanding(raw: RawUnderstanding, input: "image" | "t
     variants,
     visualDescription: raw.visualDescription?.trim() || fallbackText,
     isVideoHunt: name ? Boolean(raw.isVideoHunt) : true,
-    keyPhrases: dedupe(raw.keyPhrases ?? []).slice(0, 5),
+    keyPhrases: dedupe(raw.keyPhrases ?? []).filter((p) => p.trim().split(/\s+/).length >= 2).slice(0, 5),
   };
 }
 

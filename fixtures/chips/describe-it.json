@@ -6,836 +6,905 @@
   "brand": null,
   "category": null,
   "variants": [],
-  "visualDescription": "A man pours glowing molten metal into a whole watermelon, with bright orange liquid sparking as the fruit splits open.",
+  "visualDescription": "a cat knocking a glass off the table",
   "isVideoHunt": true,
   "keyPhrases": [
-   "molten metal",
-   "into a watermelon",
-   "pours molten metal"
+   "knock a glass off",
+   "knock off the table",
+   "cat knocks glass"
   ]
  },
  "pinned": {
-  "id": "cnt_b3603b55b0b22cafbbdbcfc13bb8",
+  "id": "cnt_d4891a139d57b7b071e00a6e4323",
   "platform": "tiktok",
-  "platformId": "7632715214147898646",
-  "profileHandle": "calz_1",
-  "profileDisplayName": "Calum Milton",
-  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-  "url": "https://www.tiktok.com/@calz_1/video/7632715214147898646",
-  "embedUrl": "https://www.tiktok.com/player/v1/7632715214147898646",
-  "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7632715214147898646/thumbnail.webp",
+  "platformId": "7687687111692061982",
+  "profileHandle": "thegoldenbreakfastclub",
+  "profileDisplayName": "Waffles and Maple",
+  "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/thegoldenbreakfastclub/pfp.webp",
+  "url": "https://www.tiktok.com/@thegoldenbreakfastclub/video/7687687111692061982",
+  "embedUrl": "https://www.tiktok.com/player/v1/7687687111692061982",
+  "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7687687111692061982/thumbnail.webp",
   "title": null,
-  "caption": "Pouring molten metal into 4kg feeder ingots #work #satisfying #moltenmetal",
-  "publishedAt": "2026-04-25T15:13:22.000Z",
-  "durationSeconds": 86,
-  "viewsCount": 35300,
-  "likesCount": 541,
-  "commentsCount": 27,
+  "caption": "The week that Waffles was finally allowed to knock over a glass! #catsoftiktok #catsanddogs #grumpycat #pets ",
+  "publishedAt": "2026-09-20T18:32:28.000Z",
+  "durationSeconds": 75,
+  "viewsCount": 164500,
+  "likesCount": 33000,
+  "commentsCount": 167,
   "match": [
-   "mentioned"
+   "seen"
   ],
-  "visualScore": null,
+  "visualScore": 1,
   "sponsored": false,
   "sponsoredReasons": [],
   "matchLine": {
-   "text": "Pouring molten metal into 4kg feeder ingots. Pouring molten metal into 2kg. Pouring molten metal into 2kg. Pouring molten metal into 2kg.",
-   "source": "transcript",
+   "text": "The week that Waffles was finally allowed to knock over a glass! #catsoftiktok #catsanddogs #grumpycat #pets",
+   "source": "caption",
    "startSeconds": null
   },
-  "frames": []
+  "frames": [
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7687687111692061982/1_2.80.ad847624fe32a81f852b383b8b17e6ba.2324220_2367891.webp",
+    "timestampSeconds": 2.8,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7687687111692061982/3_7.07.ad847624fe32a81f852b383b8b17e6ba.2409242_2441569.webp",
+    "timestampSeconds": 7.07,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7687687111692061982/5_25.27.ad847624fe32a81f852b383b8b17e6ba.2483908_2554345.webp",
+    "timestampSeconds": 25.27,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7687687111692061982/7_37.90.ad847624fe32a81f852b383b8b17e6ba.2582170_2645025.webp",
+    "timestampSeconds": 37.9,
+    "visualScore": 1
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7687687111692061982/8_42.87.ad847624fe32a81f852b383b8b17e6ba.2645026_2729957.webp",
+    "timestampSeconds": 42.87,
+    "visualScore": 0.7767694592475891
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7687687111692061982/10_50.63.ad847624fe32a81f852b383b8b17e6ba.2835522_2939039.webp",
+    "timestampSeconds": 50.63,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7687687111692061982/12_65.37.ad847624fe32a81f852b383b8b17e6ba.3029070_3088381.webp",
+    "timestampSeconds": 65.37,
+    "visualScore": null
+   },
+   {
+    "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7687687111692061982/14_71.17.ad847624fe32a81f852b383b8b17e6ba.3129558_3169843.webp",
+    "timestampSeconds": 71.17,
+    "visualScore": null
+   }
+  ]
  },
  "matches": [
   {
-   "id": "cnt_ee6dd3a5ea320448004a8fa76d03",
-   "platform": "tiktok",
-   "platformId": "7614284207883406614",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-   "url": "https://www.tiktok.com/@calz_1/video/7614284207883406614",
-   "embedUrl": "https://www.tiktok.com/player/v1/7614284207883406614",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7614284207883406614/thumbnail.webp",
+   "id": "cnt_6b2f04e4069796736ac9533bddd0",
+   "platform": "instagram",
+   "platformId": "DdhNkZ9Ji2B",
+   "profileHandle": "thegoldenbreakfastclub",
+   "profileDisplayName": "Waffles & Maple",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/thegoldenbreakfastclub/pfp.webp",
+   "url": "https://www.instagram.com/reel/DdhNkZ9Ji2B/",
+   "embedUrl": "https://www.instagram.com/reel/DdhNkZ9Ji2B/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdhNkZ9Ji2B/thumbnail.webp",
    "title": null,
-   "caption": "Pouring molten metal into 1kg bars! #moltenmetal #ithoughtthatwaswater #work",
-   "publishedAt": "2026-03-06T23:11:39.000Z",
-   "durationSeconds": 91,
-   "viewsCount": 3100000,
-   "likesCount": 85200,
-   "commentsCount": 1819,
+   "caption": "The week Waffles FINALLY gets to knock over a glass #cats #catsofinstagram #catsanddogs #grumpycat #goldenretriever",
+   "publishedAt": "2026-09-20T18:20:04.000Z",
+   "durationSeconds": 75.3,
+   "viewsCount": 470356,
+   "likesCount": 48607,
+   "commentsCount": 292,
    "match": [
-    "mentioned"
+    "seen"
    ],
-   "visualScore": null,
+   "visualScore": 1,
    "sponsored": false,
    "sponsoredReasons": [],
    "matchLine": {
-    "text": "Pouring molten metal into 1kg bars. Pouring molten metal into 1kg bars. Pouring molten metal into 1kg bars. Pouring",
-    "source": "transcript",
+    "text": "The week Waffles FINALLY gets to knock over a glass #cats #catsofinstagram #catsanddogs #grumpycat #goldenretriever",
+    "source": "caption",
     "startSeconds": null
    },
    "frames": [
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7614284207883406614/1_0.00.a912591bc7141dfd8bc1b5b8857fa7f1.271660_322295.webp",
-     "timestampSeconds": 0,
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdhNkZ9Ji2B/1_2.80.e901e5df0b50b997f65f84308f273f8b.1946230_1985881.webp",
+     "timestampSeconds": 2.8,
      "visualScore": null
     },
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7614284207883406614/2_45.48.a912591bc7141dfd8bc1b5b8857fa7f1.468082_550435.webp",
-     "timestampSeconds": 45.48,
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdhNkZ9Ji2B/2_6.37.e901e5df0b50b997f65f84308f273f8b.1985882_2023695.webp",
+     "timestampSeconds": 6.37,
      "visualScore": null
     },
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7614284207883406614/3_88.70.a912591bc7141dfd8bc1b5b8857fa7f1.550436_588921.webp",
-     "timestampSeconds": 88.7,
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdhNkZ9Ji2B/4_25.27.e901e5df0b50b997f65f84308f273f8b.2062802_2129403.webp",
+     "timestampSeconds": 25.27,
      "visualScore": null
     },
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7614284207883406614/4_90.96.a912591bc7141dfd8bc1b5b8857fa7f1.627408_690839.webp",
-     "timestampSeconds": 90.96,
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdhNkZ9Ji2B/6_37.90.e901e5df0b50b997f65f84308f273f8b.2155108_2211165.webp",
+     "timestampSeconds": 37.9,
+     "visualScore": 1
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdhNkZ9Ji2B/7_42.87.e901e5df0b50b997f65f84308f273f8b.2211166_2284009.webp",
+     "timestampSeconds": 42.87,
+     "visualScore": 0.756259024143219
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdhNkZ9Ji2B/8_50.60.e901e5df0b50b997f65f84308f273f8b.2284010_2375765.webp",
+     "timestampSeconds": 50.6,
+     "visualScore": 0.8275048732757568
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdhNkZ9Ji2B/10_65.37.e901e5df0b50b997f65f84308f273f8b.2460342_2511017.webp",
+     "timestampSeconds": 65.37,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdhNkZ9Ji2B/11_71.13.e901e5df0b50b997f65f84308f273f8b.2511018_2548877.webp",
+     "timestampSeconds": 71.13,
      "visualScore": null
     }
    ]
   },
   {
-   "id": "cnt_338aa123f7c4c4474c58ed91ff85",
-   "platform": "instagram",
-   "platformId": "DW9FVWpkhwp",
-   "profileHandle": "devraiartvillage",
-   "profileDisplayName": "Devrai Art Village",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/devraiartvillage/pfp.webp",
-   "url": "https://www.instagram.com/reel/DW9FVWpkhwp/",
-   "embedUrl": "https://www.instagram.com/reel/DW9FVWpkhwp/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DW9FVWpkhwp/thumbnail.webp",
-   "title": null,
-   "caption": "Molten Metal painting was conceived here at Devrai Art Village. It has evolved to incorporate handcrafted 2D and now even 3D sculptures in the foreground affixed in the Box frame. It has become our signature now! \n\n#devraiartvillage #moltenmetalpainting #devraiart #handcrafted #panchgani",
-   "publishedAt": "2026-04-10T14:40:08.000Z",
-   "durationSeconds": 42.066,
-   "viewsCount": 4646,
-   "likesCount": 198,
-   "commentsCount": 1,
+   "id": "cnt_171c2118331fad3d778376f81734",
+   "platform": "youtube",
+   "platformId": "9jXL9-fPEMc",
+   "profileHandle": "americauncovered",
+   "profileDisplayName": "America Uncovered",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/americauncovered/pfp.webp",
+   "url": "https://www.youtube.com/watch?v=9jXL9-fPEMc",
+   "embedUrl": "https://www.youtube.com/embed/9jXL9-fPEMc",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/9jXL9-fPEMc/thumbnail.webp",
+   "title": "Where Do Republicans Go From Here?",
+   "caption": "Leave a 🇺🇸 in the comments FOR THE ALGORITHM! \nAfter a brutal midterm election, Republicans are already looking toward 2028. And JD Vance seems to be testing a new message: conservative capitalism, with a little more economic populism.\n\nWant more America Uncovered? Support our work on http://americauncovered.tv\n\nSOCIAL:\nFacebook...► https://facebook.com/America-Uncovered-1819821761677650/\nInstagram..► https://instagram.com/americauncovered\nTwitter........► https://twitter.com/USUncovered\n\nOTHER CHANNELS:\nChina Uncensored ..► https://www.youtube.com/c/ChinaUncensored\nChina Unscripted ....► https://www.youtube.com/c/ChinaUnscripted\nGamers Unbeaten...►  https://www.youtube.com/@gamersunbeaten",
+   "publishedAt": "2026-12-05T19:27:20.000Z",
+   "durationSeconds": 643,
+   "viewsCount": 47246,
+   "likesCount": 2516,
+   "commentsCount": 370,
    "match": [
-    "mentioned"
+    "seen"
    ],
-   "visualScore": null,
+   "visualScore": 0.9860067963600159,
    "sponsored": false,
    "sponsoredReasons": [],
    "matchLine": {
-    "text": "What Somish is making is this crane for a molten metal mural. So this is already cast, but on a bigger one, the waxwork is in progress. Ila is in",
+    "text": "So I'd say Trump is less of a puppet and more like a cat making eye contact while slowly pushing a glass off the kitchen counter.",
     "source": "transcript",
-    "startSeconds": null
+    "startSeconds": 94.099
    },
-   "frames": []
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/9jXL9-fPEMc/1_2.63.webp",
+     "timestampSeconds": 2.63,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/9jXL9-fPEMc/16_31.07.webp",
+     "timestampSeconds": 31.07,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/9jXL9-fPEMc/28_98.83.webp",
+     "timestampSeconds": 98.83,
+     "visualScore": 0.9860067963600159
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/9jXL9-fPEMc/46_194.23.webp",
+     "timestampSeconds": 194.23,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/9jXL9-fPEMc/61_292.40.webp",
+     "timestampSeconds": 292.4,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/9jXL9-fPEMc/76_415.20.webp",
+     "timestampSeconds": 415.2,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/9jXL9-fPEMc/91_509.03.webp",
+     "timestampSeconds": 509.03,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/youtube/9jXL9-fPEMc/106_635.40.webp",
+     "timestampSeconds": 635.4,
+     "visualScore": null
+    }
+   ]
   },
   {
-   "id": "cnt_dbda3dca974aa224735e6d98df28",
+   "id": "cnt_49468e1baf6d7a13088b6ecc653a",
    "platform": "instagram",
-   "platformId": "DeII8mdIIMP",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/calz_1/pfp.webp",
-   "url": "https://www.instagram.com/reel/DeII8mdIIMP/",
-   "embedUrl": "https://www.instagram.com/reel/DeII8mdIIMP/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeII8mdIIMP/thumbnail.webp",
+   "platformId": "DgJYTGCvs7V",
+   "profileHandle": "bviral",
+   "profileDisplayName": "BVIRAL",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/bviral/pfp.webp",
+   "url": "https://www.instagram.com/reel/DgJYTGCvs7V/",
+   "embedUrl": "https://www.instagram.com/reel/DgJYTGCvs7V/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgJYTGCvs7V/thumbnail.webp",
    "title": null,
-   "caption": "Splatting molten metal onto a baking tray!  #metalspill #moltenmetal #satisfying",
-   "publishedAt": "2026-10-05T21:10:53.000Z",
-   "durationSeconds": 36.566,
-   "viewsCount": 19220,
-   "likesCount": 250,
-   "commentsCount": 9,
+   "caption": "One of these cats stole actual money 😳\n\n#funnycats #cats #catsofinstagram #bviraltv",
+   "publishedAt": "2026-11-25T01:48:58.000Z",
+   "durationSeconds": 127.017,
+   "viewsCount": 70616,
+   "likesCount": 149,
+   "commentsCount": 1,
    "match": [
-    "mentioned"
+    "seen"
    ],
-   "visualScore": null,
+   "visualScore": 0.9973841309547424,
    "sponsored": false,
    "sponsoredReasons": [],
    "matchLine": {
-    "text": "Splatting molten metal onto a baking tray. See how quickly it has set.",
+    "text": "Every one of these cats is guilty. The whole bag. Number five, theft of utilities. One paw on the tap. Self-service, free of charge. Pancake, tampering with a drink. One glass of water. Easy, easy.",
     "source": "transcript",
     "startSeconds": 0
    },
    "frames": [
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/1_0.00.5290052711d2813f009dfa22ca1f5aa3.2017002_2072103.webp",
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgJYTGCvs7V/1_0.60.23a776152dda52017a19b8a27a75ffc8.3660000_3698865.webp",
+     "timestampSeconds": 0.6,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgJYTGCvs7V/11_31.00.23a776152dda52017a19b8a27a75ffc8.4027998_4054089.webp",
+     "timestampSeconds": 31,
+     "visualScore": 0.9973841309547424
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgJYTGCvs7V/20_55.00.58f0a9eeb66baa2044bcdf61a161e399.393988_455681.webp",
+     "timestampSeconds": 55,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgJYTGCvs7V/29_73.60.58f0a9eeb66baa2044bcdf61a161e399.820174_843851.webp",
+     "timestampSeconds": 73.6,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgJYTGCvs7V/39_80.00.58f0a9eeb66baa2044bcdf61a161e399.991788_1007993.webp",
+     "timestampSeconds": 80,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgJYTGCvs7V/48_84.20.58f0a9eeb66baa2044bcdf61a161e399.1203820_1227983.webp",
+     "timestampSeconds": 84.2,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgJYTGCvs7V/58_98.20.58f0a9eeb66baa2044bcdf61a161e399.1486798_1524491.webp",
+     "timestampSeconds": 98.2,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DgJYTGCvs7V/67_126.80.58f0a9eeb66baa2044bcdf61a161e399.1754296_1763893.webp",
+     "timestampSeconds": 126.8,
+     "visualScore": null
+    }
+   ]
+  },
+  {
+   "id": "cnt_ab95cc5142cfacb0fa7a78910df8",
+   "platform": "instagram",
+   "platformId": "DdEjpabxIQI",
+   "profileHandle": "imbluethesiberian",
+   "profileDisplayName": "The Moriarty Family",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/imbluethesiberian/pfp.webp",
+   "url": "https://www.instagram.com/reel/DdEjpabxIQI/",
+   "embedUrl": "https://www.instagram.com/reel/DdEjpabxIQI/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DdEjpabxIQI/thumbnail.webp",
+   "title": null,
+   "caption": "I don’t know how we would get by without Sharky (yes we’ve nicknamed our robot) since our 8 pets like to make a playground out of our house 😅 #SharkPartner #SharkUVReveal @SharkHome",
+   "publishedAt": "2026-09-09T15:15:27.000Z",
+   "durationSeconds": 55.432,
+   "viewsCount": 6652609,
+   "likesCount": 137546,
+   "commentsCount": 838,
+   "match": [
+    "seen"
+   ],
+   "visualScore": 1,
+   "sponsored": true,
+   "sponsoredReasons": [
+    "#sharkpartner"
+   ],
+   "matchLine": null,
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdEjpabxIQI/1_2.43.21abdfbe714e9fbf8de5894991134647.1602946_1692441.webp",
+     "timestampSeconds": 2.43,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdEjpabxIQI/4_15.80.21abdfbe714e9fbf8de5894991134647.1813956_1847775.webp",
+     "timestampSeconds": 15.8,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdEjpabxIQI/7_18.37.21abdfbe714e9fbf8de5894991134647.1866616_1877135.webp",
+     "timestampSeconds": 18.37,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdEjpabxIQI/10_24.30.21abdfbe714e9fbf8de5894991134647.1905068_1965077.webp",
+     "timestampSeconds": 24.3,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdEjpabxIQI/14_31.17.21abdfbe714e9fbf8de5894991134647.2091696_2123773.webp",
+     "timestampSeconds": 31.17,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdEjpabxIQI/17_35.77.21abdfbe714e9fbf8de5894991134647.2471666_2613611.webp",
+     "timestampSeconds": 35.77,
+     "visualScore": null
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdEjpabxIQI/20_41.20.21abdfbe714e9fbf8de5894991134647.2782028_2818185.webp",
+     "timestampSeconds": 41.2,
+     "visualScore": 1
+    },
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DdEjpabxIQI/23_51.93.21abdfbe714e9fbf8de5894991134647.2894804_2936261.webp",
+     "timestampSeconds": 51.93,
+     "visualScore": null
+    }
+   ]
+  },
+  {
+   "id": "cnt_470228607240029cd9088d7cc662",
+   "platform": "tiktok",
+   "platformId": "7694311602085989646",
+   "profileHandle": "dw_berlinfresh",
+   "profileDisplayName": "Berlin Fresh",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/dw_berlinfresh/pfp.webp",
+   "url": "https://www.tiktok.com/@dw_berlinfresh/video/7694311602085989646",
+   "embedUrl": "https://www.tiktok.com/player/v1/7694311602085989646",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7694311602085989646/thumbnail.webp",
+   "title": null,
+   "caption": "Did you ever adopt a cat? And what do you think of the rules in Germany? Let us know! #dwberlinfresh",
+   "publishedAt": "2026-10-08T14:59:17.000Z",
+   "durationSeconds": 47,
+   "viewsCount": 78200,
+   "likesCount": 6513,
+   "commentsCount": 124,
+   "match": [
+    "seen"
+   ],
+   "visualScore": 1,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": {
+    "text": "Growing up in the US, I used to think the cat distribution system was a universal law.",
+    "source": "transcript",
+    "startSeconds": 5.24
+   },
+   "frames": [
+    {
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694311602085989646/1_0.00.dcd35f84c6589037fbaa2251b53bb976.1792852_1820015.webp",
      "timestampSeconds": 0,
      "visualScore": null
     },
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/4_7.80.5290052711d2813f009dfa22ca1f5aa3.2261468_2325287.webp",
-     "timestampSeconds": 7.8,
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694311602085989646/7_7.24.dcd35f84c6589037fbaa2251b53bb976.2085178_2217861.webp",
+     "timestampSeconds": 7.24,
      "visualScore": null
     },
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/7_11.60.5290052711d2813f009dfa22ca1f5aa3.2433820_2492529.webp",
-     "timestampSeconds": 11.6,
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694311602085989646/12_12.00.dcd35f84c6589037fbaa2251b53bb976.2488258_2541109.webp",
+     "timestampSeconds": 12,
      "visualScore": null
     },
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/10_17.80.5290052711d2813f009dfa22ca1f5aa3.2607376_2647739.webp",
-     "timestampSeconds": 17.8,
-     "visualScore": null
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694311602085989646/16_13.80.dcd35f84c6589037fbaa2251b53bb976.2652718_2741115.webp",
+     "timestampSeconds": 13.8,
+     "visualScore": 1
     },
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/14_23.80.5290052711d2813f009dfa22ca1f5aa3.2780674_2831413.webp",
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694311602085989646/24_23.80.dcd35f84c6589037fbaa2251b53bb976.3128396_3190053.webp",
      "timestampSeconds": 23.8,
      "visualScore": null
     },
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/17_25.60.5290052711d2813f009dfa22ca1f5aa3.2951596_3023033.webp",
-     "timestampSeconds": 25.6,
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694311602085989646/30_31.40.dcd35f84c6589037fbaa2251b53bb976.3577860_3656137.webp",
+     "timestampSeconds": 31.4,
      "visualScore": null
     },
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/20_28.20.5290052711d2813f009dfa22ca1f5aa3.3095006_3140933.webp",
-     "timestampSeconds": 28.2,
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694311602085989646/35_36.80.6fdc22c5b330ac8cc7b40a3881d4982f.0_113215.webp",
+     "timestampSeconds": 36.8,
      "visualScore": null
     },
     {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/instagram/DeII8mdIIMP/23_34.20.5290052711d2813f009dfa22ca1f5aa3.3299540_3368327.webp",
-     "timestampSeconds": 34.2,
+     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7694311602085989646/41_46.80.6fdc22c5b330ac8cc7b40a3881d4982f.522952_654571.webp",
+     "timestampSeconds": 46.8,
      "visualScore": null
     }
    ]
   },
   {
-   "id": "cnt_ecc54067544fb0f037dfd47fcef5",
+   "id": "cnt_1c1779b44bc45140502477d5cb77",
    "platform": "instagram",
-   "platformId": "DXKO0uekjxy",
-   "profileHandle": "devraiartvillage",
-   "profileDisplayName": "Devrai Art Village",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/devraiartvillage/pfp.webp",
-   "url": "https://www.instagram.com/reel/DXKO0uekjxy/",
-   "embedUrl": "https://www.instagram.com/reel/DXKO0uekjxy/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DXKO0uekjxy/thumbnail.webp",
+   "platformId": "DfNocYBgAGU",
+   "profileHandle": "estherluxey",
+   "profileDisplayName": "esther",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/estherluxey/pfp.webp",
+   "url": "https://www.instagram.com/reel/DfNocYBgAGU/",
+   "embedUrl": "https://www.instagram.com/reel/DfNocYBgAGU/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfNocYBgAGU/thumbnail.webp",
    "title": null,
-   "caption": "Molten Metal Paintings is a distinct style that has evolved at Devrai Art Villlage. \n\n#devraiartvillage #devraiart #handcrafted #moltenmetalpainting #evolvingtraditionalart",
-   "publishedAt": "2026-04-15T17:05:36.000Z",
-   "durationSeconds": 45.233,
-   "viewsCount": 1205,
-   "likesCount": 34,
-   "commentsCount": 1,
+   "caption": "#esthervlogs",
+   "publishedAt": "2026-11-01T20:53:00.000Z",
+   "durationSeconds": 153.066,
+   "viewsCount": 42086,
+   "likesCount": 2149,
+   "commentsCount": 14,
    "match": [
-    "mentioned"
+    "seen"
    ],
    "visualScore": null,
    "sponsored": false,
    "sponsoredReasons": [],
-   "matchLine": {
-    "text": "fall, they make place for the new ones. And here at Devrai, old ideas evolve into new ones. Molten metal painting with real leaves cast in metal. A tiny parrot spreads its wings in the light. And",
-    "source": "transcript",
-    "startSeconds": null
-   },
+   "matchLine": null,
    "frames": []
   },
   {
-   "id": "cnt_361df3454f3bc6b8bec4da9599f5",
-   "platform": "tiktok",
-   "platformId": "7670554852522511638",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-   "url": "https://www.tiktok.com/@calz_1/video/7670554852522511638",
-   "embedUrl": "https://www.tiktok.com/player/v1/7670554852522511638",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7670554852522511638/thumbnail.webp",
-   "title": null,
-   "caption": "Splatting and remelting molten metal! #moltenmetal #satisfying #metalspill",
-   "publishedAt": "2026-08-05T14:30:31.000Z",
-   "durationSeconds": 79,
-   "viewsCount": 550800,
-   "likesCount": 8070,
-   "commentsCount": 309,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "splatting and remelting molten metal.",
-    "source": "transcript",
-    "startSeconds": 0
-   },
-   "frames": [
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/1_0.03.e7e956ab1261a6119299cefd31815ec3.3683560_3751399.webp",
-     "timestampSeconds": 0.03,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/4_18.63.e7e956ab1261a6119299cefd31815ec3.3809260_3836025.webp",
-     "timestampSeconds": 18.63,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/6_18.87.e7e956ab1261a6119299cefd31815ec3.3851220_3867377.webp",
-     "timestampSeconds": 18.87,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/9_19.13.e7e956ab1261a6119299cefd31815ec3.3893600_3905539.webp",
-     "timestampSeconds": 19.13,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/11_19.27.e7e956ab1261a6119299cefd31815ec3.3923060_3936651.webp",
-     "timestampSeconds": 19.27,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/14_37.47.e7e956ab1261a6119299cefd31815ec3.3965878_3989363.webp",
-     "timestampSeconds": 37.47,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/16_77.37.e7e956ab1261a6119299cefd31815ec3.4002936_4015141.webp",
-     "timestampSeconds": 77.37,
-     "visualScore": null
-    },
-    {
-     "url": "https://social-catalog-static.oriane.xyz/oriane-frames/tiktok/7670554852522511638/19_77.90.1c6e2fb7381215e09de3f846f878ef4f.0_90145.webp",
-     "timestampSeconds": 77.9,
-     "visualScore": null
-    }
-   ]
-  },
-  {
-   "id": "cnt_240e9e2ff432d02bf1ba4bd201bb",
+   "id": "cnt_04aa71522433f54b042c66852005",
    "platform": "instagram",
-   "platformId": "Ddz4BqGIc0j",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/calz_1/pfp.webp",
-   "url": "https://www.instagram.com/reel/Ddz4BqGIc0j/",
-   "embedUrl": "https://www.instagram.com/reel/Ddz4BqGIc0j/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Ddz4BqGIc0j/thumbnail.webp",
+   "platformId": "DfjUfBoxWVi",
+   "profileHandle": "el.kitou",
+   "profileDisplayName": "Deborah Adriaans",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/el.kitou/pfp.webp",
+   "url": "https://www.instagram.com/reel/DfjUfBoxWVi/",
+   "embedUrl": "https://www.instagram.com/reel/DfjUfBoxWVi/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfjUfBoxWVi/thumbnail.webp",
    "title": null,
-   "caption": "Hey everyone, just testing this out!  Will be aiming for a much better set up soon 🤞 #moltenmetal  #toysoldier #testing",
-   "publishedAt": "2026-09-28T00:18:55.000Z",
-   "durationSeconds": 67,
-   "viewsCount": 126836,
-   "likesCount": 465,
-   "commentsCount": 16,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Pouring molten metal over a toy soldier.",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_91067e4e415afd35921122f1ccac",
-   "platform": "tiktok",
-   "platformId": "7641746329206590742",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-   "url": "https://www.tiktok.com/@calz_1/video/7641746329206590742",
-   "embedUrl": "https://www.tiktok.com/player/v1/7641746329206590742",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7641746329206590742/thumbnail.webp",
-   "title": null,
-   "caption": "Pouring into a Grogu pop it! #request #grogu #starwars #moltenmetal ",
-   "publishedAt": "2026-05-19T23:18:48.000Z",
-   "durationSeconds": 99,
-   "viewsCount": 132000,
-   "likesCount": 1127,
-   "commentsCount": 82,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Pouring molten metal into a Grogu poppet. I'll leave it to cool.",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_8c55482e05d400f98992bd33cab2",
-   "platform": "instagram",
-   "platformId": "DfKrVq-IYxM",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/calz_1/pfp.webp",
-   "url": "https://www.instagram.com/reel/DfKrVq-IYxM/",
-   "embedUrl": "https://www.instagram.com/reel/DfKrVq-IYxM/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfKrVq-IYxM/thumbnail.webp",
-   "title": null,
-   "caption": "Pouring molten metal into a dinosaur pop it!  What should I try next?  #moltenmetal #satisfying #popit",
-   "publishedAt": "2026-10-31T17:23:33.000Z",
-   "durationSeconds": 60.632,
-   "viewsCount": 27538,
-   "likesCount": 368,
-   "commentsCount": 3,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Pouring molten metal into a dinosaur poppet. I'll leave it to cool. - Thanks for watching. What should I try next?",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_aeb0ecd648640ca9d7c81e5f1553",
-   "platform": "tiktok",
-   "platformId": "7643967041052921110",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-   "url": "https://www.tiktok.com/@calz_1/video/7643967041052921110",
-   "embedUrl": "https://www.tiktok.com/player/v1/7643967041052921110",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7643967041052921110/thumbnail.webp",
-   "title": null,
-   "caption": "Pouring molten metal into a banana pop it 🍌 #popit #moltenmetal #banana #minions ",
-   "publishedAt": "2026-05-25T22:56:21.000Z",
-   "durationSeconds": 93,
-   "viewsCount": 126000,
-   "likesCount": 1250,
-   "commentsCount": 36,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "pouring molten metal into a banana poppet. I'll leave it to cool. BANANA!",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_dfb3dbb5461f63c809b583a4a173",
-   "platform": "tiktok",
-   "platformId": "7702881722882379030",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-   "url": "https://www.tiktok.com/@calz_1/video/7702881722882379030",
-   "embedUrl": "https://www.tiktok.com/player/v1/7702881722882379030",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7702881722882379030/thumbnail.webp",
-   "title": null,
-   "caption": "Pouring molten metal into a dinosaur pop it! What pop it should I try next? #moltenmetal #popit #dinosaur #satisfying",
-   "publishedAt": "2026-10-31T17:15:13.000Z",
-   "durationSeconds": 60,
-   "viewsCount": 6274,
-   "likesCount": 203,
-   "commentsCount": 6,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Pouring molten metal into a dinosaur poppet. I'll leave it to cool. Thanks for watching. What should I try next?",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_201e4b9dc8f97b46427d02011db8",
-   "platform": "instagram",
-   "platformId": "DWY5PqMDKsM",
-   "profileHandle": "devraiartvillage",
-   "profileDisplayName": "Devrai Art Village",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/devraiartvillage/pfp.webp",
-   "url": "https://www.instagram.com/reel/DWY5PqMDKsM/",
-   "embedUrl": "https://www.instagram.com/reel/DWY5PqMDKsM/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DWY5PqMDKsM/thumbnail.webp",
-   "title": null,
-   "caption": "Inspired by the Pahadi theme of Monsoon and the season of rains, this Molten Metal painting depicts  some tender moments of the  Radha Krishna love story... \n\n#devraiartvillage #moltenmetalpainting #radhakrishnalove #monsoonseason #handmade",
-   "publishedAt": "2026-03-27T13:15:38.000Z",
-   "durationSeconds": 39.833,
-   "viewsCount": 786,
-   "likesCount": 27,
-   "commentsCount": 0,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Here in this molten metal painting, what is depicted is that Radha is swinging, but Krishna gives her a push from behind",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_287f8e1fb89574186291e55b4b89",
-   "platform": "tiktok",
-   "platformId": "7655491344277753110",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-   "url": "https://www.tiktok.com/@calz_1/video/7655491344277753110",
-   "embedUrl": "https://www.tiktok.com/player/v1/7655491344277753110",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7655491344277753110/thumbnail.webp",
-   "title": null,
-   "caption": "Pouring molten metal into a T-Rex pop it! #trex #moltenmetal #popit #rawr ",
-   "publishedAt": "2026-06-26T00:16:31.000Z",
-   "durationSeconds": 68,
-   "viewsCount": 26100,
-   "likesCount": 567,
+   "caption": "Je me demande bien qui a fait son éducation 🙄.\n\n#elkitou #chat #humour #education",
+   "publishedAt": "2026-11-10T07:01:24.000Z",
+   "durationSeconds": 17.266,
+   "viewsCount": 36048,
+   "likesCount": 1320,
    "commentsCount": 22,
    "match": [
-    "mentioned"
+    "seen"
    ],
    "visualScore": null,
    "sponsored": false,
    "sponsoredReasons": [],
-   "matchLine": {
-    "text": "pouring molten metal into a T-Rex poppet. I'll leave it to cool. What puppet should I try next?",
-    "source": "transcript",
-    "startSeconds": null
-   },
+   "matchLine": null,
    "frames": []
   },
   {
-   "id": "cnt_a65c4b090ac1376434a2f58f11ac",
-   "platform": "tiktok",
-   "platformId": "7666991662190677280",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-   "url": "https://www.tiktok.com/@calz_1/video/7666991662190677280",
-   "embedUrl": "https://www.tiktok.com/player/v1/7666991662190677280",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7666991662190677280/thumbnail.webp",
-   "title": null,
-   "caption": "Pouring molten metal into an ice lolly pop it! #moltenmetal #popit #satisfying #icelolly",
-   "publishedAt": "2026-07-27T00:03:34.000Z",
-   "durationSeconds": 81,
-   "viewsCount": 2400000,
-   "likesCount": 23500,
-   "commentsCount": 284,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Pouring molten metal into an ice lollipop it. Looks pretty cool. I'm gonna try it next.",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_14672463ccfc7120bc9db7096d84",
+   "id": "cnt_243f15133b717dd2b9a1b5a09bd1",
    "platform": "instagram",
-   "platformId": "DffyQkoovoa",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/calz_1/pfp.webp",
-   "url": "https://www.instagram.com/reel/DffyQkoovoa/",
-   "embedUrl": "https://www.instagram.com/reel/DffyQkoovoa/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DffyQkoovoa/thumbnail.webp",
+   "platformId": "De_fW1niAc0",
+   "profileHandle": "instax_de",
+   "profileDisplayName": "instax Deutschland",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/instax_de/pfp.webp",
+   "url": "https://www.instagram.com/reel/De_fW1niAc0/",
+   "embedUrl": "https://www.instagram.com/reel/De_fW1niAc0/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De_fW1niAc0/thumbnail.webp",
    "title": null,
-   "caption": "Pouring molten metal into a bow shaped pop it! #popit #satisfying #moltenmetal",
-   "publishedAt": "2026-11-08T22:04:53.000Z",
-   "durationSeconds": 66.599,
-   "viewsCount": 6118,
-   "likesCount": 114,
+   "caption": "Die neue instax mini Evo 2 ist da 📸 – mit unserem ersten Touchscreen. Bereit für eine neue Perspektive? ✨#instax",
+   "publishedAt": "2026-10-27T09:04:20.000Z",
+   "durationSeconds": 30.016,
+   "viewsCount": 423149,
+   "likesCount": 88,
    "commentsCount": 2,
    "match": [
-    "mentioned"
+    "seen"
    ],
    "visualScore": null,
    "sponsored": false,
    "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Pouring molten metal into a bow poppet. it. I'll leave it to cool and see how it turned out. Looks pretty cool. What puppet should I try next?",
-    "source": "transcript",
-    "startSeconds": null
-   },
+   "matchLine": null,
    "frames": []
   },
   {
-   "id": "cnt_91c1ea26e750e07e99ee79986bde",
+   "id": "cnt_fdd3525b1fbb64a0286f3553ca6d",
    "platform": "tiktok",
-   "platformId": "7643190207164058902",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-   "url": "https://www.tiktok.com/@calz_1/video/7643190207164058902",
-   "embedUrl": "https://www.tiktok.com/player/v1/7643190207164058902",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7643190207164058902/thumbnail.webp",
+   "platformId": "7693191084947574029",
+   "profileHandle": "klrdubs",
+   "profileDisplayName": "KLR Productions",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/klrdubs/pfp.webp",
+   "url": "https://www.tiktok.com/@klrdubs/video/7693191084947574029",
+   "embedUrl": "https://www.tiktok.com/player/v1/7693191084947574029",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7693191084947574029/thumbnail.webp",
    "title": null,
-   "caption": "Splatting and remelting molten metal! Sorry for the bad camera angle when melting!  It was awkward to film while melting it! #metalspill #moltenmetal #satisfying",
-   "publishedAt": "2026-05-23T20:41:44.000Z",
-   "durationSeconds": 62,
-   "viewsCount": 84500,
-   "likesCount": 945,
-   "commentsCount": 44,
+   "caption": "Pink eye german shepherd is having a WEEK 🐶👁️ #dogsoftiktok #wombat #funnyanimals #animalvoiceover #klrproductions",
+   "publishedAt": "2026-10-05T14:30:12.000Z",
+   "durationSeconds": 70,
+   "viewsCount": 26200,
+   "likesCount": 3676,
+   "commentsCount": 11,
    "match": [
-    "mentioned"
+    "seen"
    ],
    "visualScore": null,
    "sponsored": false,
    "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Splatting and remelting molten metal. Watch how quickly it sets. Now let's melt it back down. Let's go.",
-    "source": "transcript",
-    "startSeconds": null
-   },
+   "matchLine": null,
    "frames": []
   },
   {
-   "id": "cnt_a8faa548552560670af4f42629ed",
-   "platform": "tiktok",
-   "platformId": "7662528393216363798",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-   "url": "https://www.tiktok.com/@calz_1/video/7662528393216363798",
-   "embedUrl": "https://www.tiktok.com/player/v1/7662528393216363798",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7662528393216363798/thumbnail.webp",
-   "title": null,
-   "caption": "Splatting and remelting molten solder #moltenmetal #satisfying #metalspill ",
-   "publishedAt": "2026-07-14T23:23:47.000Z",
-   "durationSeconds": 61,
-   "viewsCount": 84600,
-   "likesCount": 1078,
-   "commentsCount": 36,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Splatting and remelting molten metal. Watch how quickly it solidifies. Now let's go melt it back down. Let's go.",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_4b02f64599ba62a3a6278bb05468",
+   "id": "cnt_a14f7ed939273f24f9bfe3c22aed",
    "platform": "instagram",
-   "platformId": "DZU_yFQS7u8",
-   "profileHandle": "devraiartvillage",
-   "profileDisplayName": "Devrai Art Village",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/devraiartvillage/pfp.webp",
-   "url": "https://www.instagram.com/reel/DZU_yFQS7u8/",
-   "embedUrl": "https://www.instagram.com/reel/DZU_yFQS7u8/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DZU_yFQS7u8/thumbnail.webp",
+   "platformId": "DgqaCbNmpMf",
+   "profileHandle": "dr.mattmcglasson",
+   "profileDisplayName": "Matt McGlasson, DVM, CVPM",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/dr.mattmcglasson/pfp.webp",
+   "url": "https://www.instagram.com/p/DgqaCbNmpMf/",
+   "embedUrl": "https://www.instagram.com/p/DgqaCbNmpMf/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgqaCbNmpMf/thumbnail.webp",
    "title": null,
-   "caption": "Devrai Art Villlage has indeed become a bridge between remote inaccessible areas and the mainstream colleges of Art and Design. \nHere Art meets Design and the traditional meets the contemporary. \n#devraiartvillage #devraiart #evolvingtraditionalart #artmeetsdesign #panchgani",
-   "publishedAt": "2026-06-08T14:42:36.000Z",
-   "durationSeconds": 42.333,
-   "viewsCount": 2593,
-   "likesCount": 57,
-   "commentsCount": 0,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Archana is helping Amol weld these pieces of molten metal on the frame of a wall hanging mirror and I can call this piece distinctly Devrayaat because",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_ec2bfed12e24c11daf1432c11b30",
-   "platform": "tiktok",
-   "platformId": "7615603921054108950",
-   "profileHandle": "calz_1",
-   "profileDisplayName": "Calum Milton",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/calz_1/pfp.webp",
-   "url": "https://www.tiktok.com/@calz_1/video/7615603921054108950",
-   "embedUrl": "https://www.tiktok.com/player/v1/7615603921054108950",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7615603921054108950/thumbnail.webp",
-   "title": null,
-   "caption": "Leaving the molten metal to harden in the ladle!  #moltenmetal #request #satisfying",
-   "publishedAt": "2026-03-10T12:32:51.000Z",
-   "durationSeconds": 64,
-   "viewsCount": 709500,
-   "likesCount": 20800,
-   "commentsCount": 251,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "leaving the molten metal in the ladle as requested. After 5 minutes, now it's cooled. Let's tip it out. . . . . . . .",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_ee90847bf6072735ff5e8ac55989",
-   "platform": "instagram",
-   "platformId": "DgjjOzbEU2T",
-   "profileHandle": "kchiucinematography",
-   "profileDisplayName": "Kevin Chiu",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/kchiucinematography/pfp.webp",
-   "url": "https://www.instagram.com/p/DgjjOzbEU2T/",
-   "embedUrl": "https://www.instagram.com/p/DgjjOzbEU2T/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgjjOzbEU2T/thumbnail.webp",
-   "title": null,
-   "caption": "It’s been truly nothing short of a wonderful year working with @pulpriothair and L’Oreal USA along with this incredible group of educators in producing these virtual masterclasses and educational content teaching vivid hair color to stylists across the country. While it’s been WORK, it’s also been one of the tremendous joys of my year. Y’all have been such a joy to learn from, laugh and dance with, and work with! Thank you so much for your kindness and good humor in welcoming us all in to help make these pieces with you and thank you to the mighty crew this year in helping make these pieces happen! \n\nCheers to all the Pulp Riot artists I’ve had the joy of meeting this year 🙏🏼\n@kristopherfonseca \n@coryhoffmanhair \n@themanemichael \n@kaitlin_bridget \n@kellyawesomesauce \n@shurie \n@erin.mane.maven \n@daphnejdiaz \n@dlohair \n@thejaibexperience \n@beautyby_sabs \n@anitadoyourhair \n@trasjourney \n\nDirected by @kristopherfonseca\nEP @kchiucinematography\nDP @kchiucinematography\nDIT @ianthedop\nGaffer @calebweiss\nKey Grip @noahmbartel\nGrip @jameskolsby @wh0.one \nCam Ops @sfogliatallecypher @calebkebob\nSound Mixer @a.smoll @trevormisplay\nEdit/Color @kchiucinematography",
-   "publishedAt": "2026-12-05T05:40:35.000Z",
-   "durationSeconds": 39,
+   "caption": "This approach will show them who’s boss every time. \n\n#catdad #cats_of_instagram #catdoctor #specislneedscats",
+   "publishedAt": "2026-12-07T21:34:56.000Z",
+   "durationSeconds": 35.533,
    "viewsCount": null,
-   "likesCount": 384,
-   "commentsCount": 9,
+   "likesCount": 5764,
+   "commentsCount": 110,
    "match": [
-    "mentioned"
+    "seen"
    ],
    "visualScore": null,
    "sponsored": false,
    "sponsoredReasons": [],
-   "matchLine": {
-    "text": "colors in a repeating pattern throughout the entire head. In each subsection, I want three molten metal zones, the root, the mids, and the ends. I want two silversmith zones that will fall in between",
-    "source": "transcript",
-    "startSeconds": null
-   },
+   "matchLine": null,
    "frames": []
   },
   {
-   "id": "cnt_576e7600b887d0a2c762ddd19fea",
+   "id": "cnt_72ab00ed979f0a209ded2cc6d1d7",
    "platform": "tiktok",
-   "platformId": "7689029656669850898",
-   "profileHandle": "hjellpksfzu",
-   "profileDisplayName": "프로미니",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/hjellpksfzu/pfp.webp",
-   "url": "https://www.tiktok.com/@hjellpksfzu/video/7689029656669850898",
-   "embedUrl": "https://www.tiktok.com/player/v1/7689029656669850898",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7689029656669850898/thumbnail.webp",
+   "platformId": "7713387281591160084",
+   "profileHandle": "wps.bobo",
+   "profileDisplayName": "BOBO Office",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/wps.bobo/pfp.webp",
+   "url": "https://www.tiktok.com/@wps.bobo/video/7713387281591160084",
+   "embedUrl": "https://www.tiktok.com/player/v1/7713387281591160084",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7713387281591160084/thumbnail.webp",
    "title": null,
-   "caption": "5G 자세에서 308 스테인리스강 용접 시 핵심은 와이어 공급 위치입니다.",
-   "publishedAt": "2026-09-24T09:22:09.000Z",
+   "caption": "POV: you’re on mute but you still have feedback.🐾#wpseasyoffice #catsoftiktok #cat #corporatelife #officetips ",
+   "publishedAt": "2026-11-29T00:42:17.000Z",
+   "durationSeconds": 10,
+   "viewsCount": 586700,
+   "likesCount": 2170,
+   "commentsCount": 17,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_c3246faa37ac2d325c0c5b5dfd0f",
+   "platform": "instagram",
+   "platformId": "DgNRQNzIKLV",
+   "profileHandle": "meowed",
+   "profileDisplayName": "Meowed by 9GAG",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/meowed/pfp.webp",
+   "url": "https://www.instagram.com/p/DgNRQNzIKLV/",
+   "embedUrl": "https://www.instagram.com/p/DgNRQNzIKLV/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgNRQNzIKLV/thumbnail.webp",
+   "title": null,
+   "caption": "Boss: \"What's the status of the project?\"\n🐈: CRASH 🏃💨\n\n#meowed #catswithjobs #adviser",
+   "publishedAt": "2026-11-26T14:00:12.000Z",
+   "durationSeconds": null,
+   "viewsCount": null,
+   "likesCount": 3820,
+   "commentsCount": 14,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_23ed4fb628db106e4be372dbfb8a",
+   "platform": "tiktok",
+   "platformId": "7715245640594378015",
+   "profileHandle": "lovepets_001",
+   "profileDisplayName": "lovepets_001",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/lovepets_001/pfp.webp",
+   "url": "https://www.tiktok.com/@lovepets_001/video/7715245640594378015",
+   "embedUrl": "https://www.tiktok.com/player/v1/7715245640594378015",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7715245640594378015/thumbnail.webp",
+   "title": null,
+   "caption": "Cat Core.🤣🤣🤣#cat #catsoftiktok #cats #catlover #foryou #funny #funnyvideo #viral #fypシ #funnyanimals #usa🇺🇸 ",
+   "publishedAt": "2026-12-04T00:53:49.000Z",
+   "durationSeconds": 66,
+   "viewsCount": 144100,
+   "likesCount": 14600,
+   "commentsCount": 56,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_970b4b31246f0999009ffe465a43",
+   "platform": "tiktok",
+   "platformId": "7710260983335292173",
+   "profileHandle": "klrdubs",
+   "profileDisplayName": "KLR Productions",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/klrdubs/pfp.webp",
+   "url": "https://www.tiktok.com/@klrdubs/video/7710260983335292173",
+   "embedUrl": "https://www.tiktok.com/player/v1/7710260983335292173",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7710260983335292173/thumbnail.webp",
+   "title": null,
+   "caption": "Houston, we have a kitten 🐱🥛 #catsoftiktok #funnyanimals",
+   "publishedAt": "2026-11-20T14:30:08.000Z",
+   "durationSeconds": 104,
+   "viewsCount": 14100,
+   "likesCount": 2256,
+   "commentsCount": 15,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_39fe1238bd5c368d6deeca056a56",
+   "platform": "tiktok",
+   "platformId": "7696218760620903694",
+   "profileHandle": "julieta.araujo79",
+   "profileDisplayName": "Julieta Araujo",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/julieta.araujo79/pfp.webp",
+   "url": "https://www.tiktok.com/@julieta.araujo79/video/7696218760620903694",
+   "embedUrl": "https://www.tiktok.com/player/v1/7696218760620903694",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7696218760620903694/thumbnail.webp",
+   "title": null,
+   "caption": "La obsesión de mango 🐈🥭#julietavlogs #julietaymango #catlover #cat ",
+   "publishedAt": "2026-10-13T18:19:41.000Z",
+   "durationSeconds": 45,
+   "viewsCount": 28200,
+   "likesCount": 2931,
+   "commentsCount": 63,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_117f3e64e03d81cc3e5d312fc14f",
+   "platform": "youtube",
+   "platformId": "FWV8K_J8Mpw",
+   "profileHandle": "4yshaahh",
+   "profileDisplayName": "Ayisha Sana",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/4yshaahh/pfp.webp",
+   "url": "https://www.youtube.com/watch?v=FWV8K_J8Mpw",
+   "embedUrl": "https://www.youtube.com/embed/FWV8K_J8Mpw",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/FWV8K_J8Mpw/thumbnail.webp",
+   "title": "a day in my life 🎀 resetting my life in 30 days | day 1/30",
+   "caption": "🎀 a day in my life | resetting my life in 30 days — day 1/30\n\nstarting a new chapter, one little step at a time ♡\n\nLately, I’ve been feeling like I need a fresh start, so I’m challenging myself to reset my life over the next 30 days! 🧸✨\n\nStarting with a much-needed room cleaning, decluttering, organising and getting things back in order. This is your little reminder that you don’t have to change your entire life overnight — sometimes, all you need is a small beginning. 🎀\n\nWelcome to Day 1 of my 30-day life reset challenge! Let’s get our lives together, build better habits and romanticise the little things along the way. 🫧🤍\n\nGrab your favourite drink, get cosy and spend the day with me!\n\nIf you enjoy my day in my life vlogs, lifestyle videos, productive days and little glimpses of my everyday life, don’t forget to LIKE, COMMENT & SUBSCRIBE. It means the world to me! 🥹💗\n\nLet’s do this together!\n\n♡ Day 1/30 — Resetting my life\n\nKEYWORDS:\nday in my life, a day in my life vlog, lifestyle vlog, Indian lifestyle vlogger, Malayalam lifestyle vlogger, realistic day in my life, productive day in my life, room cleaning vlog, room organisation, decluttering my room, cleaning motivation, life reset challenge, 30 day life reset, resetting my life, getting my life together, productive vlog, self improvement journey, glow up journey, aesthetic vlog, cozy vlog, daily routine, reset routine, cleaning and organising, life reset day 1\n\nHASHTAGS:\n#DayInMyLife #LifestyleVlog #LifeReset #30DayChallenge #RoomCleaning #ProductiveVlog #IndianVlogger #resetwithme",
+   "publishedAt": "2026-10-24T12:58:36.000Z",
+   "durationSeconds": 1128,
+   "viewsCount": 22537,
+   "likesCount": 249,
+   "commentsCount": 55,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_d98bce04e5047b6158944270645d",
+   "platform": "tiktok",
+   "platformId": "7711374045681356046",
+   "profileHandle": "klrdubs",
+   "profileDisplayName": "KLR Productions",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/klrdubs/pfp.webp",
+   "url": "https://www.tiktok.com/@klrdubs/video/7711374045681356046",
+   "embedUrl": "https://www.tiktok.com/player/v1/7711374045681356046",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7711374045681356046/thumbnail.webp",
+   "title": null,
+   "caption": "Big plans today. Starting tomorrow 🐱😴 #catsoftiktok #funnyanimals",
+   "publishedAt": "2026-11-23T14:30:17.000Z",
+   "durationSeconds": 110,
+   "viewsCount": 12000,
+   "likesCount": 2076,
+   "commentsCount": 5,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_d998db7d75fa72752006438790c3",
+   "platform": "instagram",
+   "platformId": "DehWxMttPER",
+   "profileHandle": "lianeanea",
+   "profileDisplayName": "Lea Djadja",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/lianeanea/pfp.webp",
+   "url": "https://www.instagram.com/reel/DehWxMttPER/",
+   "embedUrl": "https://www.instagram.com/reel/DehWxMttPER/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DehWxMttPER/thumbnail.webp",
+   "title": null,
+   "caption": "Une journée avec moi, en 60 secondes. 🏃🏽‍♀️🤍✨",
+   "publishedAt": "2026-10-15T16:16:12.000Z",
+   "durationSeconds": 60.347,
+   "viewsCount": 34612,
+   "likesCount": 3,
+   "commentsCount": 14,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_647175d176a4b459d8956c08fa74",
+   "platform": "tiktok",
+   "platformId": "7686189260118035733",
+   "profileHandle": "corazones_grandes",
+   "profileDisplayName": "corazones_grandes",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/corazones_grandes/pfp.webp",
+   "url": "https://www.tiktok.com/@corazones_grandes/video/7686189260118035733",
+   "embedUrl": "https://www.tiktok.com/player/v1/7686189260118035733",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7686189260118035733/thumbnail.webp",
+   "title": null,
+   "caption": "#curvi ",
+   "publishedAt": "2026-09-16T17:40:00.000Z",
+   "durationSeconds": 54,
+   "viewsCount": 303300,
+   "likesCount": 9455,
+   "commentsCount": 186,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_3de93805ca2dbf7929aaee275e80",
+   "platform": "tiktok",
+   "platformId": "7695858338055146772",
+   "profileHandle": "firstclassbengals",
+   "profileDisplayName": "Cleo the Bengal",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/firstclassbengals/pfp.webp",
+   "url": "https://www.tiktok.com/@firstclassbengals/video/7695858338055146772",
+   "embedUrl": "https://www.tiktok.com/player/v1/7695858338055146772",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7695858338055146772/thumbnail.webp",
+   "title": null,
+   "caption": "A cardboard box is always a win 😁 #enrichment #catlover #bengal #catlife #petfriendly @Open Farm ",
+   "publishedAt": "2026-10-12T19:00:57.000Z",
+   "durationSeconds": 38,
+   "viewsCount": 15900,
+   "likesCount": 865,
+   "commentsCount": 13,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_77b5fc2fd5e8b363d239a44d5cc6",
+   "platform": "tiktok",
+   "platformId": "7712038692784770343",
+   "profileHandle": "funny.cute07",
+   "profileDisplayName": "Funny Cute",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/funny.cute07/pfp.webp",
+   "url": "https://www.tiktok.com/@funny.cute07/video/7712038692784770343",
+   "embedUrl": "https://www.tiktok.com/player/v1/7712038692784770343",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7712038692784770343/thumbnail.webp",
+   "title": null,
+   "caption": "Life with an orange cat is never boring #OrangeCat #FunnyCats #CatTok #OrangeCatLife #CrazyCats",
+   "publishedAt": "2026-11-25T09:29:00.000Z",
+   "durationSeconds": 77,
+   "viewsCount": 9208,
+   "likesCount": 834,
+   "commentsCount": 25,
+   "match": [
+    "seen"
+   ],
+   "visualScore": null,
+   "sponsored": false,
+   "sponsoredReasons": [],
+   "matchLine": null,
+   "frames": []
+  },
+  {
+   "id": "cnt_e9ffa09ab95f2ec75f5fb41f85f9",
+   "platform": "youtube",
+   "platformId": "DT7b_nMhZRc",
+   "profileHandle": "funnycats453",
+   "profileDisplayName": "Funnycats",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/youtube/funnycats453/pfp.webp",
+   "url": "https://www.youtube.com/shorts/DT7b_nMhZRc",
+   "embedUrl": "https://www.youtube.com/embed/DT7b_nMhZRc",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/youtube/DT7b_nMhZRc/thumbnail.webp",
+   "title": "This cat is strange",
+   "caption": null,
+   "publishedAt": "2026-10-29T16:32:55.000Z",
    "durationSeconds": 63,
-   "viewsCount": 30600,
-   "likesCount": 1124,
-   "commentsCount": 12,
+   "viewsCount": 274412,
+   "likesCount": 5197,
+   "commentsCount": 23,
    "match": [
-    "mentioned"
+    "seen"
    ],
    "visualScore": null,
    "sponsored": false,
    "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Welding 308 stainless steel in 5G. In Korea, we call this droplet welding. Molten metal is fed in one drop at a time. This method can complete the root and cap in one pass. Anyone",
-    "source": "transcript",
-    "startSeconds": null
-   },
+   "matchLine": null,
    "frames": []
   },
   {
-   "id": "cnt_04f3ac1dd8d2719d77524233d52e",
+   "id": "cnt_a407cbe77caf1a87cdacd68cac70",
    "platform": "instagram",
-   "platformId": "DWSggrXAjzg",
-   "profileHandle": "devraiartvillage",
-   "profileDisplayName": "Devrai Art Village",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/devraiartvillage/pfp.webp",
-   "url": "https://www.instagram.com/reel/DWSggrXAjzg/",
-   "embedUrl": "https://www.instagram.com/reel/DWSggrXAjzg/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DWSggrXAjzg/thumbnail.webp",
+   "platformId": "DfoCsARHMG0",
+   "profileHandle": "simplus.ph",
+   "profileDisplayName": "Simplus Philippines",
+   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/simplus.ph/pfp.webp",
+   "url": "https://www.instagram.com/reel/DfoCsARHMG0/",
+   "embedUrl": "https://www.instagram.com/reel/DfoCsARHMG0/embed/",
+   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfoCsARHMG0/thumbnail.webp",
    "title": null,
-   "caption": "श्री गणेशाय नमः! \n\n#devraiartvillage #moltenmetalpainting #evolvingtraditionalart #devraiorganiccasting #panchgani",
-   "publishedAt": "2026-03-25T01:40:21.000Z",
-   "durationSeconds": 43.351,
-   "viewsCount": 2186,
-   "likesCount": 82,
-   "commentsCount": 0,
+   "caption": "The wait is OVER! 👀🎄\n\nEvery Christmas, Ate makes sure everyone is happy. But who's making Christmas special for HER? \n\nThis year, it's Ate's turn to feel the love! 💙💛\n\nWatch our Christmas story and see the surprise waiting for her!\n\n💬 Have a special Ate in your life? Share your favorite Ate story in the comments! ❤️\n\n🎁 Christmas, Made Simplus.\n#ParaKayAte #ChristmasMadeSimplus #SimplusPH",
+   "publishedAt": "2026-11-12T03:01:39.000Z",
+   "durationSeconds": 53.566,
+   "viewsCount": 1282865,
+   "likesCount": 4043,
+   "commentsCount": 7,
    "match": [
-    "mentioned"
+    "seen"
    ],
    "visualScore": null,
    "sponsored": false,
    "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Molten metal Ganpati Bapta Dirga is making the little mouse there but look at the border designs. Intricate",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_b29dbf970cd22194a1f71ade0e4c",
-   "platform": "tiktok",
-   "platformId": "7716101139019681037",
-   "profileHandle": "wowlife777",
-   "profileDisplayName": "Wow life",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/tiktok/wowlife777/pfp.webp",
-   "url": "https://www.tiktok.com/@wowlife777/video/7716101139019681037",
-   "embedUrl": "https://www.tiktok.com/player/v1/7716101139019681037",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7716101139019681037/thumbnail.webp",
-   "title": null,
-   "caption": "How Does a Tiny Gap Make a Weld Stronger?#Welding #Welder #WeldingTechnology #foryoupage #Knowledge",
-   "publishedAt": "2026-12-06T08:14:10.000Z",
-   "durationSeconds": 61,
-   "viewsCount": 15200,
-   "likesCount": 410,
-   "commentsCount": 3,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "the two steel plates. But if the two pieces of metal are pressed too tightly together, the molten metal cannot properly reach the bottom of the joint, leading to defects such as incomplete penetration",
-    "source": "transcript",
-    "startSeconds": null
-   },
-   "frames": []
-  },
-  {
-   "id": "cnt_bc151e2a7bdd569187d13a708f3a",
-   "platform": "instagram",
-   "platformId": "De2iaR1JIxE",
-   "profileHandle": "bonkerscards",
-   "profileDisplayName": "Gordy Bonker II",
-   "profilePictureUrl": "https://social-catalog-static.oriane.xyz/oriane-handles/instagram/bonkerscards/pfp.webp",
-   "url": "https://www.instagram.com/reel/De2iaR1JIxE/",
-   "embedUrl": "https://www.instagram.com/reel/De2iaR1JIxE/embed/",
-   "thumbnailUrl": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/De2iaR1JIxE/thumbnail.webp",
-   "title": null,
-   "caption": "One of Griffey’s best inserts! My favorite of his I’ve had in recent memory. Available for sale or trade! \n\n#baseballcards #sportscards #collector",
-   "publishedAt": "2026-10-23T21:36:35.000Z",
-   "durationSeconds": 40.299,
-   "viewsCount": 12870,
-   "likesCount": 120,
-   "commentsCount": 9,
-   "match": [
-    "mentioned"
-   ],
-   "visualScore": null,
-   "sponsored": false,
-   "sponsoredReasons": [],
-   "matchLine": {
-    "text": "Card of the day here guys, 1999 Skybox Molten Metal. This is the Ken Griffey Jr. and it's numbered out of 500. This specific copy is 499 out of",
-    "source": "transcript",
-    "startSeconds": null
-   },
+   "matchLine": null,
    "frames": []
   }
  ],
@@ -844,7 +913,7 @@
  },
  "meta": {
   "source": "fixture",
-  "creditsConsumed": 866,
-  "tookMs": 7073
+  "creditsConsumed": 0,
+  "tookMs": 16
  }
 }

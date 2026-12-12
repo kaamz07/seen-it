@@ -43,18 +43,17 @@ export function buildSearchQuery(u: Understanding, assetId: string, ids?: string
       queries: [{ operator: "or", filters: textFilters({ includesExactly: { values: u.variants, operator: "or" } }) }],
     });
   } else if (u.keyPhrases.length > 0) {
-    const mention: OrianeQuery = {
-      operator: "or",
-      filters: textFilters({ includesExactly: { values: u.keyPhrases, operator: "or" } }),
-    };
-    queries.push(
-      ids
-        ? { name: "mentioned", operator: "and", filters: idFilter, queries: [mention] }
-        : { name: "mentioned", ...mention },
-    );
+    // A described scene is found by how it looks. Words alone are too loose
+    // ("table" is said everywhere), so a mention must also loosely look right.
+    queries.push({
+      name: "mentioned",
+      operator: "and",
+      filters: { ...idFilter, ...visual(assetId, MENTION_VISUAL_MIN_SCORE) },
+      queries: [{ operator: "or", filters: textFilters({ includesExactly: { values: u.keyPhrases, operator: "or" } }) }],
+    });
   }
 
   const sort =
-    u.input === "image" ? "visualSimilarity:desc" : "transcriptRelevance:desc,visualSimilarity:desc";
+    u.input === "image" || !u.name ? "visualSimilarity:desc" : "transcriptRelevance:desc,visualSimilarity:desc";
   return { query: { operator: "or", queries }, sort };
 }

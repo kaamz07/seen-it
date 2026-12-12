@@ -91,6 +91,15 @@ export function relevanceScore(c: OrianeContent, terms: string[]): number {
   return score;
 }
 
+/** Share of the distinctive words of a described scene that the video's own text contains. Pure. */
+export function wordOverlap(c: OrianeContent, phrases: string[]): number {
+  const words = [...new Set(phrases.join(" ").toLowerCase().match(/[a-z]{4,}/g) ?? [])];
+  if (words.length === 0) return 0;
+  const text = ` ${[c.title ?? "", c.caption ?? "", transcriptOf(c)].join(" ").toLowerCase()} `;
+  const hits = words.filter((w) => new RegExp(`\\b${w}`).test(text)).length;
+  return hits / words.length;
+}
+
 export interface Ranked {
   content: OrianeContent;
   about: boolean;
@@ -104,12 +113,13 @@ export interface Ranked {
  */
 export function rankResults(results: OrianeContent[], u: Understanding): Ranked[] {
   const terms = u.name ? u.variants : u.keyPhrases;
-  const orderWeight = u.input === "image" ? 8 : 3;
+  const orderWeight = u.input === "image" || !u.name ? 8 : 3;
   const n = Math.max(results.length, 1);
   return results
     .map((content, index) => {
       const both = content.matchedQueries.includes("seen") && content.matchedQueries.includes("mentioned");
-      const score = orderWeight * ((n - index) / n) + relevanceScore(content, terms) + (both ? 2 : 0);
+      const score =
+        orderWeight * ((n - index) / n) + relevanceScore(content, terms) + (both ? 2 : 0) + (u.name ? 0 : 6 * wordOverlap(content, u.keyPhrases));
       return { content, about: u.name ? isAbout(content, u.variants) : false, score, index };
     })
     .sort((a, b) => b.score - a.score || a.index - b.index)
@@ -181,6 +191,9 @@ export function findMatchLine(c: OrianeContent, terms: string[]): MatchLine | nu
     if (c.caption && containsPhrase(c.caption, t)) {
       return { text: snippet(c.caption, t), source: "caption", startSeconds: null };
     }
+  }
+  if (c.caption && wordOverlap({ ...c, title: null, media: [] }, terms) >= 0.5) {
+    return { text: collapseWhitespace(c.caption).slice(0, 180), source: "caption", startSeconds: null };
   }
   return null;
 }
