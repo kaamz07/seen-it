@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "motion/react";
-import { useMemo, useState, type FormEvent } from "react";
+import { useMemo, useRef, useState, type FormEvent } from "react";
 import type { Platform, VideoMatch } from "@/lib/contract";
 import { USE_MOCK } from "@/lib/client/api";
 import { formatCount, formatTime, PLATFORM_LABEL } from "@/lib/client/format";
@@ -37,7 +37,12 @@ export function errorCopy(kind: ErrorKind, message: string | null): { title: str
 }
 
 export function Results({ state, onBack, onRetry, onRename }: Props) {
-  const [tab, setTab] = useState<Tab>("videos");
+  const [tab, setTabState] = useState<Tab>("videos");
+  const scroller = useRef<HTMLDivElement>(null);
+  const setTab = (next: Tab) => {
+    setTabState(next);
+    scroller.current?.scrollTo({ top: 0 });
+  };
   const [open, setOpen] = useState<VideoMatch | null>(null);
   const failedEarly = state.phase === "error" && !state.hasResults;
 
@@ -76,7 +81,7 @@ export function Results({ state, onBack, onRetry, onRename }: Props) {
         </div>
       </header>
 
-      <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto px-5 pb-[max(2rem,env(safe-area-inset-bottom))]">
+      <div ref={scroller} className="no-scrollbar min-h-0 flex-1 overflow-y-auto px-5 pb-[max(2rem,env(safe-area-inset-bottom))]">
         {USE_MOCK ? (
           <p className="mb-3 rounded-control border border-dashed border-line px-3 py-2 text-caption text-ink-2">
             Mock data: sample videos for &ldquo;Stanley Quencher&rdquo;, whatever you searched.
@@ -389,10 +394,10 @@ function GridCard({ video, onOpen }: { video: VideoMatch; onOpen: () => void }) 
         </span>
       </div>
       <p className="mt-2 truncate text-label text-ink">@{video.profileHandle}</p>
-      <p className="flex items-center gap-1.5 truncate text-caption text-ink-2">
+      <p className="flex flex-wrap items-center gap-x-1.5 whitespace-nowrap text-caption text-ink-2">
         {PLATFORM_LABEL[video.platform]}
         {views ? <span className="tabular">· {views} views</span> : null}
-        {video.sponsored ? <span className="text-sponsored">· Sponsored</span> : null}
+        {video.sponsored ? <span className="basis-full text-sponsored">Sponsored</span> : null}
       </p>
     </motion.button>
   );
