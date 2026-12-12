@@ -214,7 +214,7 @@ function Videos({
       <StateCard
         icon="search"
         title="No videos matched"
-        body="Nothing on TikTok, Instagram or YouTube showed or mentioned this. Try another photo, or fix the name above."
+        body="Nothing on TikTok, Instagram or YouTube showed or mentioned this. Try another photo, or describe it differently."
         action={{ label: "Search for something else", onClick: onBack }}
       />
     );

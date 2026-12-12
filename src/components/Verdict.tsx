@@ -49,6 +49,10 @@ export function VerdictView({
       </div>
     );
   }
+  const found = state.matches.length + (state.pinned ? 1 : 0);
+  if (verdict.status === "not_applicable" && found === 0) {
+    return <Insufficient verdict={{ status: "insufficient", totals: { videos: 0, views: 0 } }} found={0} onSeeVideos={onSeeVideos} />;
+  }
   if (verdict.status === "not_applicable") {
     return (
       <StateCard
@@ -59,7 +63,7 @@ export function VerdictView({
       />
     );
   }
-  if (verdict.status === "insufficient") return <Insufficient verdict={verdict} onSeeVideos={onSeeVideos} />;
+  if (verdict.status === "insufficient") return <Insufficient verdict={verdict} found={found} onSeeVideos={onSeeVideos} />;
   return <VerdictOk verdict={verdict} />;
 }
 
@@ -76,7 +80,16 @@ function Card({ children, className = "", index = 0 }: { children: ReactNode; cl
   );
 }
 
-function Insufficient({ verdict, onSeeVideos }: { verdict: Extract<Verdict, { status: "insufficient" }>; onSeeVideos: () => void }) {
+function Insufficient({
+  verdict,
+  found,
+  onSeeVideos,
+}: {
+  verdict: Extract<Verdict, { status: "insufficient" }>;
+  /** Videos shown under Videos, whether or not they count toward a verdict. */
+  found: number;
+  onSeeVideos: () => void;
+}) {
   const n = verdict.totals.videos;
   return (
     <div className="flex flex-col gap-4">
@@ -89,9 +102,11 @@ function Insufficient({ verdict, onSeeVideos }: { verdict: Extract<Verdict, { st
           &ndash;
         </p>
         <p className="mt-3 text-body text-ink">
-          {n === 0
+          {found === 0
             ? "No videos matched, so there is nothing to base a verdict on."
-            : `Only ${n} ${n === 1 ? "video" : "videos"} matched. A verdict needs at least 5.`}
+            : n === 0
+              ? `${found} ${found === 1 ? "video looks" : "videos look"} like this, but none of them name it, so there is nothing to weigh up. A verdict needs at least 5 that do.`
+              : `Only ${n} ${n === 1 ? "video is" : "videos are"} clearly about this. A verdict needs at least 5.`}
         </p>
         <Totals videos={verdict.totals.videos} views={verdict.totals.views} />
       </Card>
@@ -103,7 +118,7 @@ function Insufficient({ verdict, onSeeVideos }: { verdict: Extract<Verdict, { st
           </div>
         </Card>
       </div>
-      {n > 0 ? (
+      {found > 0 ? (
         <Pressable onClick={onSeeVideos} className="h-12 rounded-chip bg-ink text-label text-bg">
           See the videos
         </Pressable>
