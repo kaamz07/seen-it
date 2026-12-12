@@ -1,0 +1,6 @@
+{"operator":"or","queries":[
+{"name":"seen","operator":"and","filters":{"visualSimilarity":{"includes":{"values":[{"assetId":"ast_uaLv4EKNnB4rledax5qUnpKCZJoj","minScore":0.8}],"operator":"or"}}}},
+{"name":"mentioned","operator":"or","filters":{
+"transcript":{"includesExactly":{"values":["Stanley Quencher","Stanley cup"],"operator":"or"}},
+"caption":{"includesExactly":{"values":["Stanley Quencher","Stanley cup"],"operator":"or"}},
+"onScreenText":{"includesExactly":{"values":["Stanley Quencher","Stanley cup"],"operator":"or"}}}}]}
