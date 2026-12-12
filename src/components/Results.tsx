@@ -40,6 +40,7 @@ export function Results({ state, onBack, onRetry, onRename }: Props) {
   const [tab, setTabState] = useState<Tab>("videos");
   const scroller = useRef<HTMLDivElement>(null);
   const setTab = (next: Tab) => {
+    if (next === tab) return;
     setTabState(next);
     scroller.current?.scrollTo({ top: 0 });
   };
