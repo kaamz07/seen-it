@@ -350,6 +350,6 @@ test("ranking: a described video that covers more of the description ranks first
   const dino = video({ id: "dino", caption: "Pouring molten metal into a dinosaur pop it!" });
   assert.equal(wordCoverage(dino, phrases), 1);
   assert.equal(wordCoverage(ingots, phrases), 0.5);
-  const u = { input: "text" as const, name: null, brand: null, category: null, variants: [], visualDescription: null, isVideoHunt: true, keyPhrases: phrases };
+  const u: Understanding = { input: "text", name: null, brand: null, category: null, variants: [], visualDescription: "", isVideoHunt: true, keyPhrases: phrases };
   assert.equal(rankResults([ingots, ingots, ingots, dino], u)[0].content.id, "dino");
 });
