@@ -21,7 +21,7 @@ const VARIANTS: { id: Variant; label: string }[] = [
 
 export function App() {
   const { state, runChip, runLive, retry, reset } = useSearch();
-  const [variant, setVariant] = useState<Variant>(LAB ? "c" : "classic");
+  const [variant, setVariant] = useState<Variant>("c");
 
   useEffect(() => {
     if (!LAB) return;
