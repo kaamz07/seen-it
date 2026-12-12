@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+/* Tokens from DESIGN.md. Change values here only. */
+:root {
+  --bg: #f5f4f0;
+  --surface: #ffffff;
+  --surface-2: #eceae4;
+  --ink: #0b0b0c;
+  --ink-2: #5c5b57;
+  --ink-3: #9a9892;
+  --line: rgba(11, 11, 12, 0.08);
+  --accent: #4b3bff;
+  --on-accent: #ffffff;
+  --seen: #4b3bff;
+  --mentioned: #b25e00;
+  --good: #12805c;
+  --mixed: #b07a00;
+  --bad: #c2362b;
+  --sponsored: #8a8780;
+  --shadow-e1: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.06);
+  --shadow-e2: 0 -8px 40px rgba(0, 0, 0, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0a0b;
+    --surface: #151517;
+    --surface-2: #1f1f23;
+    --ink: #f5f4f0;
+    --ink-2: #a3a29d;
+    --ink-3: #6b6a66;
+    --line: rgba(245, 244, 240, 0.1);
+    --accent: #8478ff;
+    --on-accent: #0a0a0b;
+    --seen: #8478ff;
+    --mentioned: #f0a54a;
+    --good: #3dd6a0;
+    --mixed: #f2c14e;
+    --bad: #ff7a6e;
+    --sponsored: #77756f;
+    --shadow-e1: 0 0 0 1px var(--line);
+    --shadow-e2: 0 -8px 40px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--line);
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-seen: var(--seen);
+  --color-mentioned: var(--mentioned);
+  --color-good: var(--good);
+  --color-mixed: var(--mixed);
+  --color-bad: var(--bad);
+  --color-sponsored: var(--sponsored);
+
+  --text-display: 2.5rem;
+  --text-display--line-height: 2.75rem;
+  --text-display--letter-spacing: -0.03em;
+  --text-display--font-weight: 600;
+  --text-title: 1.75rem;
+  --text-title--line-height: 2rem;
+  --text-title--letter-spacing: -0.02em;
+  --text-title--font-weight: 600;
+  --text-heading: 1.25rem;
+  --text-heading--line-height: 1.625rem;
+  --text-heading--letter-spacing: -0.01em;
+  --text-heading--font-weight: 600;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5rem;
+  --text-label: 0.875rem;
+  --text-label--line-height: 1.25rem;
+  --text-label--font-weight: 500;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+  --text-caption--letter-spacing: 0.01em;
+  --text-caption--font-weight: 500;
+
+  --radius-chip: 999px;
+  --radius-control: 16px;
+  --radius-card: 24px;
+  --radius-sheet: 32px;
+  --radius-media: 16px;
+  --radius-tile: 10px;
+
+  --shadow-e1: var(--shadow-e1);
+  --shadow-e2: var(--shadow-e2);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
